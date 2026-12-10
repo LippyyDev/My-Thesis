@@ -14,6 +14,12 @@ Dua perintah:
            lagi ditandai GAGAL_FINAL untuk diperiksa manusia dari awal.
              python KODE/ANOTASI_BATCH.py periksa --batch 1 --model "Claude Opus 5.5"
 
+  gabung   Menggabungkan semua label LOLOS menjadi satu berkas JSON Lines, satu baris per
+           dokumen, urut batch lalu urutan dokumen di batch. Dokumen GAGAL_FINAL dan yang
+           belum diproses dicatat di berkas ringkasan, tidak dibuang diam-diam. Tidak ada
+           analisis isi label.
+             python KODE/ANOTASI_BATCH.py gabung
+
 Berkas KERJA tidak di-commit (memuat salinan panduan per dokumen). LABEL dan LOG di-commit.
 """
 
@@ -148,14 +154,47 @@ def periksa(arg):
             print("  ULANG", d)
 
 
+def gabung(arg):
+    berkas = sorted(BATCH.glob("BATCH_*.jsonl"))
+    versi = versi_panduan(PANDUAN.read_text(encoding="utf-8"))
+    nama = f"PILOT_LABEL_{versi.upper().replace('.', '_')}.jsonl"
+    keluar = KELUAR / nama
+    ringkas = {"LOLOS": 0, "GAGAL_FINAL": [], "BELUM_DIPROSES": []}
+    with open(keluar, "w", encoding="utf-8") as f:
+        for b in berkas:
+            n = int(b.stem.split("_")[1])
+            status = muat_status(n)
+            for r in muat_batch(n):
+                did = r["doc_id"]
+                hasil = status.get(did, {}).get("hasil")
+                lab = KELUAR / "LABEL" / f"{aman(did)}.json"
+                if hasil == "LOLOS" and lab.exists():
+                    isi = json.loads(lab.read_text(encoding="utf-8"))
+                    f.write(json.dumps({"batch": n, **isi}, ensure_ascii=False) + "\n")
+                    ringkas["LOLOS"] += 1
+                elif hasil == "GAGAL_FINAL":
+                    ringkas["GAGAL_FINAL"].append(did)
+                else:
+                    ringkas["BELUM_DIPROSES"].append(did)
+    (KELUAR / "RINGKASAN_GABUNG.json").write_text(json.dumps({
+        "waktu": datetime.datetime.now().isoformat(timespec="seconds"), "berkas": nama, "versi_panduan": versi,
+        "jumlah_lolos": ringkas["LOLOS"], "jumlah_gagal_final": len(ringkas["GAGAL_FINAL"]),
+        "jumlah_belum_diproses": len(ringkas["BELUM_DIPROSES"]), "sha256_berkas": sha(keluar.read_text(encoding="utf-8")),
+        "gagal_final": ringkas["GAGAL_FINAL"], "belum_diproses": ringkas["BELUM_DIPROSES"],
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{nama}: {ringkas['LOLOS']} lolos, {len(ringkas['GAGAL_FINAL'])} gagal final, "
+          f"{len(ringkas['BELUM_DIPROSES'])} belum diproses")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="perintah", required=True)
     s1 = sub.add_parser("siapkan"); s1.add_argument("--batch", type=int, required=True)
     s2 = sub.add_parser("periksa"); s2.add_argument("--batch", type=int, required=True)
     s2.add_argument("--model", required=True, help="Nama model persis seperti tampil di Claude desktop")
+    sub.add_parser("gabung")
     arg = ap.parse_args()
-    {"siapkan": siapkan, "periksa": periksa}[arg.perintah](arg)
+    {"siapkan": siapkan, "periksa": periksa, "gabung": gabung}[arg.perintah](arg)
 
 
 if __name__ == "__main__":

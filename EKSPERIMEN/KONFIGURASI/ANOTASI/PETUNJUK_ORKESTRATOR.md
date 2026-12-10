@@ -59,6 +59,19 @@ Setiap commit wajib atas nama Muhammad Alif Qadri <alifqadry@gmail.com> dan **ta
 
 6. Laporkan ke penulis cukup ringkasan dari langkah 3 (jumlah LOLOS, ULANG, GAGAL_FINAL). Jangan melaporkan isi label.
 
+## Setelah batch 40 selesai: gabungkan menjadi satu berkas
+
+```
+cd EKSPERIMEN
+python KODE/ANOTASI_BATCH.py gabung
+cd ..
+git add EKSPERIMEN/HASIL/ANOTASI/PILOT
+git commit -m "Anotasi pilot: gabungan label"
+git push origin main
+```
+
+Hasilnya `HASIL/ANOTASI/PILOT/PILOT_LABEL_V0_5.jsonl` (satu baris JSON per dokumen yang lolos) dan `RINGKASAN_GABUNG.json` (jumlah lolos, daftar GAGAL_FINAL, daftar yang belum diproses, dan sha256 berkas). Laporkan ke penulis isi `RINGKASAN_GABUNG.json` tanpa daftar `doc_id`.
+
 ## Bila ada masalah
 
 Berhenti dan laporkan ke penulis bila: validator gagal pada banyak dokumen dengan pesan yang sama (kemungkinan masalah panduan atau templat), sub-agen tidak bisa membaca atau menulis berkas, atau model yang tampil berubah.
