@@ -1,8 +1,8 @@
 # Panduan Anotasi NER Keluhan Penipuan Online Berbahasa Indonesia
 
-**Versi**: v0.3 (DRAF, **belum dikunci**) | **Tanggal**: 2 November 2026
+**Versi**: v0.4 (DRAF, **belum dikunci**) | **Tanggal**: 10 Desember 2026
 **Program Studi**: Teknik Informatika S2, Universitas Hasanuddin
-**Dokumen induk**: `DRAF/RENCANA_TESIS/RENCANA_SINGKAT_TESIS.md` rev8.4 (jika berbeda dengan set ini, dokumen induk menang, kecuali pada butir yang ditandai usulan, lihat `PROTOKOL_ANOTASI.md` Bagian 0.2)
+**Dokumen induk**: `DRAF/RENCANA_TESIS/RENCANA_SINGKAT_TESIS.md` rev8.6 (jika berbeda dengan set ini, dokumen induk menang, kecuali pada butir yang ditandai usulan, lihat `PROTOKOL_ANOTASI.md` Bagian 0.2)
 
 **Isi berkas ini**: aturan penandaan yang diberikan kepada anotator AI (seluruh isi berkas dipakai sebagai instruksi) dan menjadi rujukan dosen.
 
@@ -69,7 +69,7 @@ Angka dihitung dari `ULASAN_KORBAN_PENIPUAN.jsonl` (aturan pembersihan v1.4).
 4. **Konsisten pada permukaan.** Setiap kemunculan yang memenuhi aturan ditandai, termasuk bila disebut berulang.
 5. **Ragu pada keberadaan**: tandai entitasnya dan beri penanda `RAGU_ADA`. Alasannya, pemeriksa manusia lebih mudah menemukan label berlebih yang ditandai daripada label yang hilang.
 6. **Ragu pada batas**: ambil rentang terpendek yang masih memenuhi definisi dan beri penanda `RAGU_BATAS`.
-7. **Metadata bukan sumber label.** Kolom `source` (nama aplikasi yang diulas) hanya boleh dipakai untuk memutus kata ambigu (misalnya *dana*, Bagian 3.3). Jangan menandai nama yang hanya ada di metadata.
+7. **Metadata bukan sumber label.** Metadata, termasuk kolom `source` (nama aplikasi yang diulas), tidak diberikan kepada anotator AI (`PROTOKOL_ANOTASI.md` KP-10). Bila metadata terlihat, misalnya di alat pemeriksaan, ia **tidak boleh** dipakai untuk menentukan ada, tipe, atau batas entitas, termasuk untuk memutus kata ambigu seperti *dana* (Bagian 3.3). Alasannya, model hanya membaca teks, sehingga setiap label harus dapat diputuskan dari `nerText` saja. Jangan menandai nama yang hanya ada di metadata.
 8. **Jangan memaksa.** Dokumen tanpa entitas adalah keluaran sah (daftar kosong).
 
 ---
@@ -91,7 +91,7 @@ Istilah: **rentang** adalah potongan teks kontigu yang ditandai (dalam literatur
 | 2.8 | Hanya dokumen dengan `is_dup_rep` bernilai True yang dianotasi. Dokumen bukan perwakilan kelompok duplikat dilewati (9 dokumen: 1 Play Store dan 8 X, dihitung dari berkas yang sama) | |
 | 2.9 | Dokumen tanpa entitas menghasilkan `entitas: []` | `Mengecewakan banget, ditipu lagi` |
 | 2.10 | Teks pseudonim dipakai apa adanya: `@userNNNNN` untuk akun, `penggunaNNNN@contoh.com` untuk surel. Tanda kurung siku di dalam teks (`[THREAD]`, `[SCAMMER]`) adalah bagian teks asli, bukan penanda anotasi | |
-| 2.11 | Emoji, tagar, dan tautan tidak menjadi bagian rentang. Tagar (`#penipuan`) tidak ditandai. Tautan (URL) tidak ditandai pada v0.1; bila sering muncul, tandai `DI_LUAR_ATURAN` agar dicatat di pilot | |
+| 2.11 | Emoji, tagar, dan tautan tidak menjadi bagian rentang. Tagar (`#penipuan`) tidak ditandai. Tautan (URL) tidak ditandai pada versi ini; bila sering muncul, tandai `DI_LUAR_ATURAN` agar dicatat di pilot | |
 | 2.12 | Nomor telepon dan rekening ditandai **utuh**, termasuk spasi dan tanda hubung di dalam nomor serta awalan *+62*. Nama bank di depan nomor adalah PLATFORM terpisah dan tidak ikut | `+62 892-6355-4923` satu rentang; `BRI - 103462497414575` → `[BRI]{PLATFORM} - [103462497414575]{PELAKU}` |
 
 ---
@@ -178,8 +178,7 @@ Setiap tipe berisi: definisi, tabel keputusan, aturan batas, dan hubungannya den
 | Kalimat | Keputusan |
 |---|---|
 | `pengembalian dana belum masuk` | `dana` bukan PLATFORM (*dana* = uang) |
-| `saldo dana saya hilang` dan `source` = DANA | `[dana]{PLATFORM}` (kolom `source` boleh dipakai memutus ambigu) |
-| `saldo dana saya hilang` dan `source` bukan dompet digital, tanpa petunjuk lain | Tandai `[dana]{PLATFORM}` dengan `RAGU_TIPE` agar manusia yang memutuskan (prinsip 1.4 butir 5) |
+| `saldo dana saya hilang`, tanpa petunjuk lain di teks | Tandai `[dana]{PLATFORM}` dengan `RAGU_TIPE` agar manusia yang memutuskan (prinsip 1.4 butir 5). Jangan memakai kolom `source` (prinsip 1.4 butir 7) |
 | `akun dana saya dibobol` | `akun [dana]{PLATFORM}` |
 | `kirim link aja` | Bukan PLATFORM |
 | `saldo link aja` | `[link aja]{PLATFORM}` (varian spasi dari LinkAja) |
@@ -229,7 +228,7 @@ Setiap tipe berisi: definisi, tabel keputusan, aturan batas, dan hubungannya den
 
 ### 3.5 OBJEK
 
-> **Definisi ini usulan (KP-01), disempitkan pada v0.3.** Dokumen induk rev8.2 tidak mendefinisikan OBJEK. Penulis menyetujui uji tiga pertanyaan di bawah; persetujuan dosen masih ditunggu. Uji ini diperiksa dulu pada 30 dokumen sebelum dikunci (`PROTOKOL_ANOTASI.md` Bagian 9.1).
+> **Definisi ini usulan (KP-01), disempitkan pada v0.3.** Dokumen induk rev8.6 (Bagian 4.4) memuat ringkasan definisi yang sama dan merujuk ke bagian ini untuk aturan lengkap. Penulis menyetujui uji tiga pertanyaan di bawah; persetujuan dosen masih ditunggu. Uji ini diperiksa dulu pada 30 dokumen sebelum dikunci (`PROTOKOL_ANOTASI.md` Bagian 9.1).
 
 **Definisi.** Barang atau jasa yang dapat dijual, dipesan, atau dibeli secara terpisah, yang disebut dengan jenis, merek, atau model, dalam peristiwa yang diceritakan.
 
@@ -301,7 +300,7 @@ Hasil pilot menentukan apakah dua pola cukup. Bila `TUMPANG_LAIN` sering muncul,
 | 5.2 | Nama aplikasi yang diulas disebut di teks (`Shopee penipu`, `bukalapak tolong`) | Tandai PLATFORM (KP-04) |
 | 5.3 | Peringatan untuk orang lain (`hati2 akun @user123 jual tiket`) | Tandai seperti biasa. Apakah penulis korban tidak relevan |
 | 5.4 | Peristiwa gagal atau hampir terjadi | Tandai seperti biasa, termasuk NOMINAL |
-| 5.5 | Dokumen yang ternyata bukan penipuan online (sindiran politik, kiasan, daftar peristiwa pribadi, penipuan tatap muka seperti jual beli tanah atau uang palsu) atau berupa pertanyaan hipotetik (`aku ditipu ga ya?`) | Tandai hanya entitas yang memenuhi definisi, tanpa penanda khusus. Penyaringan dokumen dilakukan kemudian lewat label V/W/T/O, bukan oleh anotator NER |
+| 5.5 | Dokumen yang ternyata bukan penipuan online (sindiran politik, kiasan, daftar peristiwa pribadi, penipuan tatap muka seperti jual beli tanah atau uang palsu) atau berupa pertanyaan hipotetik (`aku ditipu ga ya?`) | Tandai hanya entitas yang memenuhi definisi, tanpa penanda khusus. Dokumen ini **tetap masuk** dataset NER. Label V/W/T/O hanya dipasang pada sampel cek untuk mengukur ketepatan seleksi (Lampiran A.1 dokumen induk), bukan untuk menyaring dokumen, dan bukan tugas anotator NER |
 | 5.6 | Akun `@userNNNNN` | PELAKU hanya bila akun itu dituduh sebagai pelaku. Akun penulis atau pihak penolong tidak ditandai |
 | 5.7 | Salah ketik pada kata inti (`penipum`, `ditipuu`) | Tandai seperti kata yang dimaksud bila maknanya jelas; beri `RAGU_BATAS` atau `RAGU_TIPE` bila perlu |
 | 5.8 | Huruf kapital semua (`HOKI_88`, `PENIPU`) | Tidak mengubah aturan |
@@ -373,7 +372,6 @@ Masukan (dari sistem, bukan keluaran):
 
 ```
 doc_id: CONTOH:0001
-source: Shopee
 nerText: Kemarin ada yang ngaku CS Shopee chat saya, kedok akun kena blokir, suruh transfer 500rb.
 ```
 
@@ -382,7 +380,7 @@ Keluaran:
 ```json
 {
   "doc_id": "CONTOH:0001",
-  "versi_panduan": "v0.1",
+  "versi_panduan": "v0.4",
   "tahap": "PILOT",
   "entitas": [
     {"id": "e1", "tipe": "PELAKU",   "mulai": 23, "akhir": 32, "teks": "CS Shopee",

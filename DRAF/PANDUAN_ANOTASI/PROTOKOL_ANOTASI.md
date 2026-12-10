@@ -1,8 +1,8 @@
 # Protokol Anotasi NER Keluhan Penipuan Online (untuk penulis)
 
-**Versi**: v0.3 (DRAF, **belum dikunci**) | **Tanggal**: 2 November 2026
+**Versi**: v0.4 (DRAF, **belum dikunci**) | **Tanggal**: 10 Desember 2026
 **Program Studi**: Teknik Informatika S2, Universitas Hasanuddin
-**Dokumen induk**: `DRAF/RENCANA_TESIS/RENCANA_SINGKAT_TESIS.md` rev8.4 (jika berbeda dengan set ini, dokumen induk menang, kecuali pada butir yang ditandai usulan, lihat `PROTOKOL_ANOTASI.md` Bagian 0.2)
+**Dokumen induk**: `DRAF/RENCANA_TESIS/RENCANA_SINGKAT_TESIS.md` rev8.6 (jika berbeda dengan set ini, dokumen induk menang, kecuali pada butir yang ditandai usulan, lihat `PROTOKOL_ANOTASI.md` Bagian 0.2)
 
 **Isi berkas ini**: status keputusan, prosedur anotasi oleh AI, pengukuran kualitas, pengendalian versi, dan log. Berkas ini **tidak** diberikan kepada anotator AI.
 
@@ -47,7 +47,7 @@ Lihat tabel "Peta berkas" di bagian atas berkas ini. Satu aturan, satu tempat: a
 | T4 | Anotasi per dokumen; teks tidak dinormalkan | Lampiran A.5, Bagian 8 |
 | T5 | Target MODUS 2 sampai 5 kata (batas keras 8); PELAKU berupa frasa nomina | Bagian 3.8 (rev8.3; rev8.2: "sekitar 5 kata; tanpa kata kerja") |
 | T6 | Pilot anotasi ganda 300 sampai 500 satuan, diukur sebelum eksperimen utama | Lampiran A.5, Bagian 8 |
-| T7 | Label AI hanya label awal; setiap dokumen diperiksa manusia; kesepakatan diukur | Bagian 11 |
+| T7 | Label AI hanya label awal; seluruh data uji diperiksa manusia, data latih diperiksa pada sampel acak dan sisanya berlabel perak; kesepakatan diukur | Bagian 11 (diselaraskan pada rev8.6 dengan `PANDUAN_DOSEN.md` 10.2) |
 | T8 | Metrik utama F1 *micro strict span* | Bagian 4.4 |
 | T9 | Pembagian data per kelompok duplikat, stratifikasi sumber; data uji tidak disentuh sebelum susunan dikunci | Bagian 8 |
 
@@ -55,7 +55,7 @@ Lihat tabel "Peta berkas" di bagian atas berkas ini. Satu aturan, satu tempat: a
 
 | ID | Isu | Usulan (rujukan ke `PANDUAN_ANOTASI.md`) | Dampak bila berubah | Status |
 |---|---|---|---|---|
-| KP-01 | **OBJEK tidak didefinisikan** di dokumen induk rev8.2; v0.3 memuat usulan penyempitan | Bagian 3.5: uji tiga pertanyaan (dapat dijual atau dipesan terpisah; jenis, merek, atau model disebut; disebut sebagai benda yang ditawarkan, dipesan, atau dibeli dalam peristiwa yang diceritakan). Istilah uang umum, kata benda generik, dan tema penipuan (`investasi`, `pinjaman`, `lowongan kerja`) bukan OBJEK | Mengubah jumlah dan batas OBJEK; label awal 254 OBJEK pada 1.000 dokumen X (Lampiran A.5 dokumen induk) memakai pola lain dan tidak sebanding lagi | BELUM (disetujui penulis, menunggu dosen) |
+| KP-01 | **OBJEK tidak didefinisikan** di dokumen induk rev8.2; v0.3 memuat usulan penyempitan | Bagian 3.5: uji tiga pertanyaan (dapat dijual atau dipesan terpisah; jenis, merek, atau model disebut; disebut sebagai benda yang ditawarkan, dipesan, dijanjikan, atau dibeli dalam peristiwa yang diceritakan). Istilah uang umum, kata benda generik, dan tema penipuan (`investasi`, `pinjaman`, `lowongan kerja`) bukan OBJEK | Mengubah jumlah dan batas OBJEK; label awal 254 OBJEK pada 1.000 dokumen X (Lampiran A.5 dokumen induk) memakai pola lain dan tidak sebanding lagi | BELUM (disetujui penulis, menunggu dosen) |
 | KP-02 | PELAKU "tanpa kata kerja" (Bagian 3.8 dokumen induk) bertentangan dengan contoh yang berisi kata kerja (lihat 0.3) | Rentang PELAKU berupa frasa nomina; kata isyarat penyamar di luar rentang; dua rujukan pelaku dalam satu kalimat menjadi dua rentang | Contoh di Bagian 7 dokumen induk disesuaikan pada rev8.3 (lihat 0.4) | BELUM (diterapkan, menunggu dosen) |
 | KP-03 | Cakupan PLATFORM | Termasuk *marketplace*, media sosial dan pesan, dompet digital, bank, pinjaman daring, transportasi daring, dan *game*. Institusi yang bukan layanan digital (kepolisian, dinas) tidak pernah PLATFORM | Jumlah PLATFORM dan jumlah tumpukan | BELUM |
 | KP-04 | Nama aplikasi yang diulas (muncul di 47% ulasan Play Store, Lampiran A.5 dokumen induk) | Tetap PLATFORM bila disebut di teks | Dominasi PLATFORM di Play Store; subset varian ejaan | BELUM |
@@ -64,7 +64,7 @@ Lihat tabel "Peta berkas" di bagian atas berkas ini. Satu aturan, satu tempat: a
 | KP-07 | Tumpukan di luar dua pola | Tahap PILOT merekam dengan penanda; tahap PRODUKSI dikunci pada dua pola | Angka tumpang tindih sejati (Bagian 3.6 dokumen induk) bisa terukur atau bias | BELUM |
 | KP-08 | Satuan pilot: dokumen induk menulis "per dokumen" dan "300 sampai 500 kalimat" | Satuan **dokumen**: 300 sampai 500 dokumen, kira-kira setengah Play Store dan setengah X, acak berstrata sumber dan kategori utama, diambil hanya dari data bukan uji | Ukuran dan komposisi pilot | BELUM |
 | KP-09 | Atribut tambahan PLATFORM | `varian` dan `kanonik` (Bagian 8), hanya untuk analisis subset | Kemampuan menghitung F1 subset varian ejaan (H2) | BELUM |
-| KP-10 | Bidang yang diberikan ke AI | Hanya `nerText` dan `source`. `evidence`, `kw_hits`, `tierDetail`, `primaryCategory`, `categories`, `victimRelation` **tidak** diberikan | Risiko sirkularitas (Lampiran A.3 dokumen induk) | BELUM |
+| KP-10 | Bidang yang diberikan ke AI | Hanya `doc_id` dan `nerText`. `source` (sejak v0.4), `evidence`, `kw_hits`, `tierDetail`, `primaryCategory`, `categories`, `victimRelation` **tidak** diberikan | Risiko sirkularitas (Lampiran A.3 dokumen induk); label yang tidak dapat diputuskan dari teks, padahal model hanya membaca teks (prinsip 1.4 butir 7 `PANDUAN_ANOTASI.md`) | BELUM |
 | KP-11 | Ambang penerimaan kesepakatan | Angka ditetapkan penulis bersama dosen **sebelum** pilot; panduan ini tidak mengusulkan angka | Kriteria lulus pilot | BELUM |
 | KP-12 | Alat anotasi untuk dosen | Dipilih penulis. Syarat: mendukung rentang bertumpuk dan impor label awal. Label Studio, doccano, dan INCEpTION adalah kandidat yang **belum diuji** dalam penyusunan panduan ini; periksa dulu dukungan rentang bertumpuk | Cara dosen bekerja | BELUM |
 | KP-13 | Persona yang hanya nama platform (`menyamar sebagai OVO`) | PLATFORM saja, tanpa PELAKU (Bagian 3.1 dan 5.15), karena rentang identik dua tipe tidak diizinkan pada PRODUKSI | Pola ini cocok pada 91 dokumen (79 Play Store, 12 X) menurut `AUDIT_PANDUAN_DATA.py`; PELAKU akan kurang terhitung pada dokumen peniruan platform. Alternatif: izinkan pola ketiga (PLATFORM identik PELAKU) | BELUM |
@@ -80,11 +80,11 @@ Temuan ini ditulis langsung karena memengaruhi aturan anotasi.
 | 1 | Pada rev8.2, Bagian 3.8 dokumen induk menyatakan PELAKU tanpa kata kerja. Namun contoh alur di Bagian 7 dokumen induk menandai *ngaku CS buka lapak* sebagai PELAKU, dan Lampiran A.5 dokumen induk menyebut *oknum yang mengaku CS*. Keduanya memuat kata kerja | Tanpa keputusan, dua anotator akan menarik batas berbeda. Usulan: KP-02 |
 | 2 | Pada rev8.2, pilot ditulis "300 sampai 500 kalimat" padahal anotasi dilakukan per dokumen | KP-08 |
 | 3 | Pada rev8.2, OBJEK disebut sebagai tipe kelima tetapi tidak didefinisikan di bagian mana pun, termasuk Lampiran A dokumen induk | KP-01. Ini butir paling mendesak, karena OBJEK adalah tipe paling subjektif |
-| 4 | Berkas label awal 1.000 dokumen X (sumber angka 2.586 entitas dan 107 pasangan bertumpuk) tidak ada di repositori. Angka itu tidak dapat diperiksa ulang dari repo | Mohon berkas itu ditambahkan, atau angkanya ditandai belum terverifikasi. Definisi OBJEK dan PELAKU yang dipakai saat itu perlu dicatat |
+| 4 | Berkas label awal 1.000 dokumen X (sumber angka 2.586 entitas dan 107 pasangan bertumpuk) tidak ada di repositori. Angka itu tidak dapat diperiksa ulang dari repo | Mohon berkas itu ditambahkan, atau angkanya ditandai belum terverifikasi. Definisi OBJEK dan PELAKU yang dipakai saat itu perlu dicatat. Sejak rev8.6, dokumen induk menandai angka 107 pasangan sebagai ilustrasi, bukan bukti |
 | 5 | Dokumen induk di repo memakai "keluhan penipuan", sedangkan instruksi proyek dan nama folder memakai "kandidat korban" | Panduan memakai istilah netral **dokumen kandidat**. Sampai pelabelan V/W/T/O selesai, tidak ada dokumen yang disebut "korban terverifikasi" |
 
 
-### 0.4 Penyelarasan dokumen induk (rev8.3 dan rev8.4)
+### 0.4 Penyelarasan dokumen induk (rev8.3 sampai rev8.6)
 
 Permintaan penulis: panduan, dokumen induk, dan data harus saling cocok. Perubahan berikut dibuat pada `RENCANA_SINGKAT_TESIS.md`. Semuanya masih **menunggu persetujuan dosen**; bila ditolak, panduan dan dokumen induk dikembalikan bersama.
 
@@ -97,6 +97,12 @@ Permintaan penulis: panduan, dokumen induk, dan data harus saling cocok. Perubah
 | 5 | Lampiran A.5, tabel | Tidak ada | Baris "Audit pola untuk panduan" yang menunjuk `AUDIT_PANDUAN_DATA.py`, berstatus hitungan pola | Kesesuaian data dengan panduan |
 | 6 | Header | rev8.2 | rev8.3 | Pelacakan |
 | 7 | Lampiran A.5, baris entitas bertumpuk | Angka OBJEK 254 tanpa catatan | Diberi catatan bahwa angka memakai pola OBJEK sebelum penyempitan | KP-01 |
+| 8 | Bagian 3.1, 11, dan Lampiran A.5 (rev8.6) | 107 pasangan bertumpuk dipakai sebagai bukti | Ditandai ilustrasi karena dihitung dengan aturan sebelum v0.3; dasar kuantitatif EGP adalah pilot | KP-07, KP-13 |
+| 9 | Bagian 7 dan Tahap 3 (rev8.6) | Leksikon memuat "singkatan umum seperti *tokped*, *wa*, *ig*" | Hanya sumber eksternal yang dapat diaudit, dibekukan dengan tanggal dan *hash* sebelum pembagian data | Mencegah kebocoran (12.6) |
+| 10 | Lampiran A.1 (rev8.6) | Peran V/W/T/O tidak dinyatakan | V/W/T/O hanya mengukur ketepatan seleksi; dokumen bukan penipuan tetap di dataset | Selaras dengan `PANDUAN_ANOTASI.md` 5.5 |
+| 11 | Bagian 4.4 (rev8.6) | OBJEK tanpa "dijanjikan"; `SAMA_RENTANG` tidak dibahas | Disamakan dengan `PANDUAN_ANOTASI.md` 3.5 dan 4.3 | KP-01, KP-07 |
+| 12 | Tahap 3 (rev8.6) | Pembanding normalisasi dijanjikan di 4.5, tidak ada di tabel | Susunan A-Norm dengan aturan keputusan sebelum *run* | Konsistensi internal |
+| 13 | Bagian 11, "Label dari AI?" (rev8.6) | "Setiap dokumen diperiksa anotator manusia" | Data uji diperiksa penuh; data latih sampel acak, sisanya berlabel perak | Selaras dengan T7 dan `PANDUAN_DOSEN.md` 10.2 |
 
 Tidak ada angka hasil anotasi yang ditambahkan ke dokumen induk.
 ---
@@ -106,10 +112,10 @@ Tidak ada angka hasil anotasi yang ditambahkan ke dokumen induk.
 
 ### 9.1 Prasyarat, berurutan
 
-1. Semua butir KP-01 sampai KP-12 berstatus DISETUJUI atau secara sadar diubah, dan panduan dinaikkan versinya.
+1. Semua butir KP-01 sampai KP-15 berstatus DISETUJUI atau secara sadar diubah, dan panduan dinaikkan versinya.
 2. **Bekukan pembagian** latih, validasi, dan uji (benih acak dicatat, pembagian per kelompok duplikat `dup_group`, stratifikasi sumber). Pilot diambil hanya dari data **bukan uji**. Alasannya, aturan akan disetel dengan data pilot; bila dokumen pilot ikut menjadi data uji, itu kebocoran.
-3. **Samarkan data pribadi** (nomor telepon, rekening, nama asli) dengan format setara, lalu jadikan teks tersamarkan itu satu-satunya teks yang dianotasi dan dilatihkan. Hitungan pola `EKSPERIMEN/KODE/AUDIT_PANDUAN_DATA.py` menemukan nomor telepon atau deret angka panjang (rekening) yang tampak pada 227 dari 2.501 dokumen X (9,1%) dan 0 dokumen Play Store; kolom `pii` menandai PHONE pada 180 dokumen X (seluruhnya sama dengan telepon yang tampak menurut pola), tetapi hanya menandai dan tidak menyamarkan teks; 45 dokumen memuat deret angka 9 digit atau lebih tanpa tanda PHONE (kemungkinan rekening, belum dipastikan). Karena itu kolom `pii` tidak boleh dijadikan satu-satunya dasar penyamaran. Lampiran A.5 dokumen induk juga mencatat teks X masih memuat nomor HP dan rekening asli, dan data dikirim ke layanan pihak ketiga. Posisi karakter hanya valid terhadap teks yang persis sama.
-4. Periksa kebijakan layanan AI yang dipakai terkait penyimpanan dan penggunaan data untuk pelatihan, dan pilih pengaturan tanpa penyimpanan bila tersedia. Panduan ini tidak memverifikasi kebijakan layanan tertentu.
+3. **Samarkan data pribadi** (nomor telepon, rekening, nama asli) dengan format setara, lalu jadikan teks tersamarkan itu satu-satunya teks yang dianotasi dan dilatihkan. Hitungan pola `EKSPERIMEN/KODE/AUDIT_PANDUAN_DATA.py` menemukan nomor telepon atau deret angka panjang (rekening) yang tampak pada 227 dari 2.501 dokumen X (9,1%) dan 0 dokumen Play Store; kolom `pii` menandai PHONE pada 180 dokumen X (seluruhnya sama dengan telepon yang tampak menurut pola), tetapi hanya menandai dan tidak menyamarkan teks; 45 dokumen memuat deret angka 9 digit atau lebih tanpa tanda PHONE (kemungkinan rekening, belum dipastikan). Karena itu kolom `pii` tidak boleh dijadikan satu-satunya dasar penyamaran. Lampiran A.5 dokumen induk juga mencatat teks X masih memuat nomor HP dan rekening asli, dan data dikirim ke layanan pihak ketiga. Posisi karakter hanya valid terhadap teks yang persis sama. **Status (10 Desember 2026): selesai.** Tahap 1 (`KODE/SAMARKAN_DATA_PRIBADI.py`) mengganti nomor telepon dan rekening dengan format setara tanpa mengubah panjang teks; tahap 2 (`KODE/SAMARKAN_NAMA_AKUN.py`) mengganti nama orang hasil tinjauan manual, akun `@userNNNNN`, surel, alamat, dan tanggal lahir dengan rekaan yang beragam. **Satu-satunya berkas sumber anotasi, latih, validasi, dan uji adalah `ULASAN_KORBAN_PENIPUAN_SAMAR_FINAL.jsonl`.** Kunci `SAMAR_KUNCI` dan daftar tinjauan `PRIBADI_LOKAL/` tidak disimpan di repo. Nama yang tidak didahului kata pengantar (misalnya *si tania*) belum tentu tertangkap; anotator menandainya dengan `DATA_PRIBADI_TERLIHAT` (`PANDUAN_ANOTASI.md` 5.12) dan dokumen itu disamarkan ulang sebelum dipakai.
+4. *(Dihapus pada v0.4 atas keputusan penulis, 10 Desember 2026.)* Pemeriksaan kebijakan penyimpanan data layanan AI tidak lagi menjadi prasyarat, karena teks yang dikirim ke AI sudah disamarkan (butir 3). Nomor butir dipertahankan agar rujukan butir 5 dan 6 tidak bergeser.
 5. Tetapkan ambang penerimaan (KP-11) dan catat dengan tanggal **sebelum** pilot dijalankan.
 6. **Uji definisi OBJEK (KP-01)**: setelah pembagian data dibekukan (butir 2), ambil 30 dokumen acak dari data **latih** yang memuat kata beli, pesan, jual, atau tawar. Penulis dan satu orang lain menandai OBJEK dengan uji tiga pertanyaan (3.5), terpisah. Bandingkan, lalu perketat uji bila banyak yang berbeda. Sampel ini hanya menguji definisi: tidak diukur sebagai kesepakatan, tidak berasal dari data uji, dan **dikeluarkan dari sampel pilot** supaya kesepakatan pilot tidak terlalu bagus karena definisi disetel pada dokumen yang sama.
 
@@ -128,7 +134,7 @@ Tidak ada angka hasil anotasi yang ditambahkan ke dokumen induk.
 
 1. **Satu dokumen per panggilan.** Jangan menumpuk beberapa dokumen dalam satu panggilan agar label tidak saling memengaruhi.
 2. **Instruksi sistem** = seluruh isi `PANDUAN_ANOTASI.md`, apa adanya. Tambahkan nilai `tahap` dan `versi_panduan`.
-3. **Masukan** = `doc_id`, `source`, dan `nerText` tersamarkan. **Bidang lain tidak diberikan** (KP-10): `evidence` dan `kw_hits` memuat kata yang dipakai aturan seleksi dan akan menjadi jangkar bagi AI.
+3. **Masukan** = `doc_id` dan `nerText` tersamarkan. **Bidang lain tidak diberikan** (KP-10): `source` tidak diberikan karena label harus dapat diputuskan dari teks saja (prinsip 1.4 butir 7 `PANDUAN_ANOTASI.md`); `evidence` dan `kw_hits` memuat kata yang dipakai aturan seleksi dan akan menjadi jangkar bagi AI.
 4. **Contoh (*few-shot*)** hanya dari Bagian 7 `PANDUAN_ANOTASI.md`.
 5. **Catat per proses**: nama dan versi model, tanggal, suhu dan parameter lain, hash SHA256 instruksi, versi panduan, tahap, dan waktu mulai dan selesai. Simpan sebagai berkas JSON berversi di `EKSPERIMEN/`. Tanpa catatan ini, data tidak dapat direproduksi.
 6. Jalankan validator (Bagian 8.3 `PANDUAN_ANOTASI.md`). Gagal: ulangi sekali. Masih gagal: tandai dokumen gagal.
@@ -200,12 +206,12 @@ Penulis dan dosen mengisi tabel ini dan mencatat tanggalnya **sebelum** pilot. P
 
 | No | Aturan |
 |---|---|
-| 12.1 | **Versi**: `v0.x` draf; `v1.0` dikunci setelah pilot selesai dan KP-01 sampai KP-12 diputuskan. Setiap perubahan mencatat tanggal, alasan, dan dampaknya pada label di Bagian 13 |
+| 12.1 | **Versi**: `v0.x` draf; `v1.0` dikunci setelah pilot selesai dan KP-01 sampai KP-15 diputuskan. Setiap perubahan mencatat tanggal, alasan, dan dampaknya pada label di Bagian 13 |
 | 12.2 | **Penguncian**: panduan dikunci **sebelum** anotasi penuh. Setelah v1.0, perubahan hanya berupa erata yang tidak mengubah label. Bila suatu perubahan akan mengubah label, buat versi baru dan anotasi ulang seluruh data yang terdampak |
 | 12.3 | **Pilot bukan uji**: dokumen pilot tidak boleh masuk data uji. Pembagian dibekukan sebelum pilot (9.1) |
 | 12.4 | **Tidak menyetel pada data uji**: dilarang melihat kesalahan pada data uji lalu merevisi aturan, instruksi, atau leksikon. Itu *leakage* dan *HARKing* |
 | 12.5 | **Hipotesis dan ambang ditetapkan lebih dulu**: ambang 11.5 dan daftar subset F1 (varian ejaan nama, nominal informal, entitas bertumpuk, entitas di luar data latih, kata ambigu) ditetapkan sebelum melihat hasil model |
-| 12.6 | **`kanonik` bukan sumber leksikon**: Leksikon Toleran dibangun dari sumber eksternal dan dibekukan sebelum menyentuh data uji (Bagian 7 dokumen induk) |
+| 12.6 | **Leksikon beku V1 (10 Desember 2026)**: `KONFIGURASI/LEKSIKON/LEKSIKON_TOLERAN_V1.json`, 118 entri, sha256 `84d1d3fd…`, dibangun oleh `KODE/BANGUN_LEKSIKON.py` dari Direktori LPBBTI OJK Juli 2026 dan 27 aplikasi Play Store. Bank umum dan PSE belum tercakup; bila ditambahkan, wajib menjadi V2 **sebelum** pembagian data. **`kanonik` dan contoh varian bukan sumber leksikon**: Leksikon Toleran hanya dibangun dari sumber eksternal yang dapat diaudit dan dibekukan dengan tanggal dan *hash* berkas **sebelum pembagian data** (Bagian 7 dokumen induk). Atribut `kanonik` dan contoh varian di Lampiran A.5 `PANDUAN_ANOTASI.md` tidak boleh dipakai |
 | 12.7 | **Anotasi ulang**: bila panduan naik versi sesudah anotasi penuh, seluruh label yang terdampak diulang dan hasil lama diarsipkan, tidak ditimpa |
 | 12.8 | **Jejak**: catatan proses AI (9.3 butir 5) dan lembar putusan dosen disimpan bersama versi panduannya |
 
@@ -221,6 +227,7 @@ Penulis dan dosen mengisi tabel ini dan mencatat tanggalnya **sebelum** pilot. P
 | v0.1 | 2 November 2026 | Draf awal. Semua usulan KP-01 sampai KP-12 belum diputuskan |
 | v0.2 | 2 November 2026 | Uji terhadap korpus (`AUDIT_PANDUAN_DATA.py`). Koreksi: teman atau keluarga boleh menjadi PELAKU bila teks menyatakan ia menipu (sebelumnya selalu bukan PELAKU; 16 dokumen X berpola ini). Usulan baru: KP-13 persona hanya platform, KP-14 awalan menempel, KP-15 angka tanpa satuan. Aturan nomor telepon dan rekening (2.12). Contoh 14 sampai 17. Penjelasan 5.5 untuk dokumen luar topik. Dokumen induk diselaraskan ke rev8.3 (0.4) |
 | v0.3 | 6 November 2026 | OBJEK disempitkan: uji tiga pertanyaan menggantikan kata "spesifik" (Bagian 3.5). Produk keuangan abstrak dan lowongan kerja bukan OBJEK. Uji 3 tidak mensyaratkan peristiwanya penipuan, supaya selaras dengan 5.5. Contoh 18 dan 19. Langkah uji definisi 30 dokumen (9.1 butir 6). Dokumen induk rev8.4 |
+| v0.4 | 10 Desember 2026 | Penyelarasan empat berkas dengan dokumen induk rev8.6. `source` tidak lagi diberikan ke AI dan tidak boleh dipakai memutus kata ambigu (KP-10; `PANDUAN_ANOTASI.md` 1.4 butir 7, 3.3, 8.1). Dokumen bukan penipuan tetap masuk dataset; V/W/T/O hanya untuk sampel cek (5.5). T7 diselaraskan: data uji diperiksa penuh, data latih sampel. Rujukan KP diperluas sampai KP-15 (9.1, 12.1). Aturan leksikon 12.6 diperketat. Prasyarat 9.1 butir 4 (kebijakan layanan AI) dihapus atas keputusan penulis. Penyamaran tahap 1 dan 2 selesai (9.1 butir 3). Leksikon V1 dibekukan (12.6). Catatan: tanggal v0.3 di log ini (6 November) berbeda dengan kepala berkas v0.3 (2 November); tanggal yang benar belum dipastikan |
 
 ### 13.2 Putusan kasus (diisi saat pilot)
 
