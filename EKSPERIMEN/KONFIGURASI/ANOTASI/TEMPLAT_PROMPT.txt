@@ -1,0 +1,14 @@
+Anda adalah anotator. Kerjakan tugas anotasi berikut hanya berdasarkan panduan di bawah ini dan satu dokumen masukan. Jangan membaca berkas lain dan jangan memakai pengetahuan di luar panduan untuk menambah entitas.
+
+===== PANDUAN ANOTASI (awal) =====
+{PANDUAN}
+===== PANDUAN ANOTASI (akhir) =====
+
+===== MASUKAN =====
+tahap: {TAHAP}
+versi_panduan: {VERSI}
+doc_id: {DOC_ID}
+nerText: {NERTEXT}
+===== AKHIR MASUKAN =====
+
+Keluarkan hanya satu objek JSON sesuai PANDUAN Bagian 8.1, dengan "doc_id", "versi_panduan", dan "tahap" persis seperti pada masukan. Posisi "mulai" dan "akhir" dihitung dalam karakter Unicode pada nerText persis, mulai dari 0. Jangan menulis penjelasan apa pun di luar JSON.

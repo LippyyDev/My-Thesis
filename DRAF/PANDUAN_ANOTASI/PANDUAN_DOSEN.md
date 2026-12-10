@@ -53,7 +53,7 @@ Anotator AI memberi label awal pada teks keluhan. Bapak atau Ibu diminta memerik
 
 | Tahap | Data | Pemeriksa | Bentuk |
 |---|---|---|---|
-| I | Pilot (300 sampai 500 dokumen) | Dosen **dan** penulis, masing-masing independen | Sebagian pilot (usulan: sepertiga) dilabeli **dari awal** tanpa label AI; sisanya memeriksa label AI |
+| I | Pilot (1.000 dokumen, `PROTOKOL_ANOTASI.md` KP-08) | Dosen **dan** penulis, masing-masing independen | Sebagian pilot (usulan: sepertiga) dilabeli **dari awal** tanpa label AI; sisanya memeriksa label AI |
 | II | Hasil pilot | Penulis dan dosen | Rapat putusan kasus beda pendapat; panduan direvisi; hasil dicatat di `PROTOKOL_ANOTASI.md` Bagian 13 |
 | III | **Seluruh data uji** | Manusia penuh | Label AI diperiksa dokumen demi dokumen. Bila dosen tidak sanggup semuanya, penulis memeriksa seluruhnya dan dosen memeriksa sampel acak hasil periksa penulis; pembagian ini **dinyatakan terbuka** di tesis |
 | IV | Data latih | Sampel acak per sumber | Tingkat koreksi dilaporkan. Sisa data latih berlabel perak dan dinyatakan sebagai keterbatasan |
