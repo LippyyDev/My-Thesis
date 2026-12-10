@@ -1,6 +1,6 @@
 # Panduan Anotasi NER Keluhan Penipuan Online Berbahasa Indonesia
 
-**Versi**: v0.4 (DRAF, **belum dikunci**) | **Tanggal**: 10 Desember 2026
+**Versi**: v0.5 (DRAF, **belum dikunci**) | **Tanggal**: 10 Desember 2026
 **Program Studi**: Teknik Informatika S2, Universitas Hasanuddin
 **Dokumen induk**: `DRAF/RENCANA_TESIS/RENCANA_SINGKAT_TESIS.md` rev8.6 (jika berbeda dengan set ini, dokumen induk menang, kecuali pada butir yang ditandai usulan, lihat `PROTOKOL_ANOTASI.md` Bagian 0.2)
 
@@ -236,7 +236,9 @@ Setiap tipe berisi: definisi, tabel keputusan, aturan batas, dan hubungannya den
 
 1. Dapatkah ia dijual, dibeli, atau dipesan secara terpisah sebagai satu benda atau satu jasa?
 2. Apakah teks menyebut jenis, merek, atau model, bukan kata generik?
-3. Apakah ia disebut sebagai benda yang ditawarkan, dipesan, dijanjikan, atau dibeli dalam peristiwa yang diceritakan? Peristiwanya tidak harus penipuan (lihat 5.5).
+3. Apakah ia disebut sebagai benda yang ditawarkan, dipesan, dijanjikan, atau dibeli dalam peristiwa yang diceritakan? Peristiwanya tidak harus penipuan (lihat 5.5). **Barang yang dikirim atau diterima sebagai ganti barang yang dibeli tidak lolos uji ini** (`beli GPS yang datang sandal`: hanya *GPS*), karena barang itu tidak ditawarkan, dipesan, dijanjikan, maupun dibeli.
+
+**Kemunculan ulang.** Setiap kemunculan barang yang dibeli tetap ditandai (2.6), termasuk ketika disebut lagi saat menceritakan barang yang datang (`mukena nya bukan mukena yang dipesan`: kedua *mukena* menunjuk barang yang dipesan, keduanya ditandai). Kata yang menunjuk barang pengganti tidak ditandai, walaupun jenisnya sama dengan barang yang dibeli (`beli baju, yang datang baju butut`: hanya *baju* pertama). Bila rujukannya tidak dapat dipastikan, tandai dengan `RAGU_ADA`.
 
 | Tandai | Contoh |
 |---|---|
@@ -244,6 +246,7 @@ Setiap tipe berisi: definisi, tabel keputusan, aturan batas, dan hubungannya den
 | Pulsa, voucher, paket data | `[pulsa]{OBJEK}`, `[voucher]{OBJEK}` |
 | Jasa yang dipesan | `[jasa joki]{OBJEK}` |
 | Aset digital yang dijual | `[diamond]{OBJEK}`, `[bitcoin]{OBJEK}` |
+| Akun atau langganan digital yang jenisnya disebut | `jualan sharing [akun prem]{OBJEK}`, `beli [akun premium]{OBJEK}`. Rentang dimulai dari kata inti *akun* atau *langganan*; kata sebelum inti yang menyebut cara transaksi (*sharing*, *jual*, *jasa*) tidak masuk. *Akun* tanpa penjelas jenis tetap bukan OBJEK. Bila yang disebut hanya nama layanannya (`beli netflix`, `langganan spotify`), tandai PLATFORM saja, bukan OBJEK |
 
 **Bukan OBJEK**:
 
@@ -254,6 +257,7 @@ Setiap tipe berisi: definisi, tabel keputusan, aturan batas, dan hubungannya den
 | Tema penipuan | `investasi`, `pinjaman`, `lowongan kerja` | Gagal uji 1: bukan benda yang dijual terpisah, lebih dekat ke tema atau dalih. Bila menjadi dalih pelaku, pertimbangkan MODUS (3.4) |
 | Frasa yang memuat nama platform | `akun Instagram`, `saldo DANA` | OBJEK tidak boleh memuat entitas lain (Bagian 4). Tandai PLATFORM saja, dan lewati OBJEK |
 | Frasa yang memuat nominal | `voucher 50rb` | Pisahkan: `[voucher]{OBJEK} [50rb]{NOMINAL}` |
+| Barang pengganti yang dikirim atau diterima | `yang dateng sandal`, `dikirim sisir`, `isinya casing hp` | Gagal uji 3: tidak ditawarkan, dipesan, dijanjikan, atau dibeli. Penipuannya ditangkap MODUS bila ada frasa caranya |
 
 **Aturan batas.** 1 sampai 4 kata; ambil frasa nomina tanpa kata sifat penilaian (`iphone 13 pro`, bukan `iphone 13 pro murah banget`). Kata sifat ukuran atau tipe yang membentuk jenis ikut (`tiket konser`, `sepatu bekas`).
 
@@ -358,6 +362,9 @@ Semua contoh di bagian ini **dibuat untuk panduan** (ilustrasi buatan), bukan ku
 | 17 | `Dia [minta dp [400]{NOMINAL}]{MODUS} dulu` | Angka tanpa satuan langsung setelah *dp*: NOMINAL dengan `RAGU_ADA`. `dia` kata ganti, tidak ditandai |
 | 18 | `Kena tipu beli [album kpop]{OBJEK} lewat [twitter]{PLATFORM}` | `album kpop` jenis barang yang dibeli: lolos uji 3.5 |
 | 19 | `Ditawari investasi dengan modal [5 juta]{NOMINAL}` | `investasi` tema penipuan, gagal uji 1: bukan OBJEK. `5 juta` NOMINAL |
+| 20 | `Saya beli [GPS]{OBJEK} yang dateng sandal` | Barang pengganti (`sandal`) gagal uji 3: bukan OBJEK |
+| 21 | `Beli [baju]{OBJEK} sama [mukena]{OBJEK}, [mukena]{OBJEK} nya bukan [mukena]{OBJEK} yang dipesan, yang datang baju butut` | Kemunculan ulang barang yang dipesan ditandai; `baju butut` barang pengganti, tidak ditandai |
+| 22 | `Hampir beli [netflix]{PLATFORM} di dia, ada yang jualan sharing [akun prem]{OBJEK}` | Nama layanan saja: PLATFORM. Jenis akun disebut: OBJEK dari kata *akun* |
 
 ---
 
@@ -380,7 +387,7 @@ Keluaran:
 ```json
 {
   "doc_id": "CONTOH:0001",
-  "versi_panduan": "v0.4",
+  "versi_panduan": "v0.5",
   "tahap": "PILOT",
   "entitas": [
     {"id": "e1", "tipe": "PELAKU",   "mulai": 23, "akhir": 32, "teks": "CS Shopee",

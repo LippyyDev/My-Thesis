@@ -1,6 +1,6 @@
 # Panduan Pemeriksaan Label untuk Dosen
 
-**Versi**: v0.4 (DRAF, **belum dikunci**) | **Tanggal**: 10 Desember 2026
+**Versi**: v0.5 (DRAF, **belum dikunci**) | **Tanggal**: 10 Desember 2026
 **Program Studi**: Teknik Informatika S2, Universitas Hasanuddin
 **Dokumen induk**: `DRAF/RENCANA_TESIS/RENCANA_SINGKAT_TESIS.md` rev8.6 (jika berbeda dengan set ini, dokumen induk menang, kecuali pada butir yang ditandai usulan, lihat `PROTOKOL_ANOTASI.md` Bagian 0.2)
 
@@ -37,7 +37,7 @@ Untuk memeriksa dengan cepat. **Aturan lengkap ada di `PANDUAN_ANOTASI.md`**; bi
 | NOMINAL | Semua ungkapan jumlah uang, termasuk bentuk tidak baku: *2jt*, *500rb*, *100k*, *sejuta*, *jutaan*; angka tanpa satuan tepat setelah *dp/tf* diberi tanda ragu (KP-15) | Nomor telepon atau rekening, tanggal, jumlah barang, bunga, poin | Bagian 3.2 |
 | PLATFORM | Nama aplikasi, situs, atau layanan digital (termasuk bank dan dompet digital), dalam bentuk baku, singkatan, terpisah spasi, atau salah ketik; awalan *di-/ke-* yang menempel (*dishopeepay*) tidak ikut rentang (KP-14) | Kata jenis umum (*aplikasi*, *bank*), nama akun, kata *dana* yang berarti uang | Bagian 3.3 |
 | MODUS | Cara, dalih, atau perbuatan inti pelaku; boleh memuat kata kerja; target 2 sampai 5 kata, paling banyak 8 | Akibat (*uang hilang*), pernyataan umum (*ditipu*), tindakan penulis, kata isyarat (*ngaku*, *kedok*) | Bagian 3.4 |
-| OBJEK | Benda atau jasa yang dapat dijual atau dipesan terpisah, disebut dengan jenis, merek, atau model, dan ditawarkan, dipesan, dijanjikan, atau dibeli dalam peristiwa yang diceritakan (*iphone 13*, *album kpop*, *pulsa*). **Definisi ini belum disetujui dosen** | Istilah uang umum, kata benda generik (*barang*, *pesanan*), tema penipuan (*investasi*, *pinjaman*, *lowongan kerja*) | Bagian 3.5 |
+| OBJEK | Benda atau jasa yang dapat dijual atau dipesan terpisah, disebut dengan jenis, merek, atau model, dan ditawarkan, dipesan, dijanjikan, atau dibeli dalam peristiwa yang diceritakan (*iphone 13*, *album kpop*, *pulsa*). **Definisi ini belum disetujui dosen** | Istilah uang umum, kata benda generik (*barang*, *pesanan*), tema penipuan (*investasi*, *pinjaman*, *lowongan kerja*), barang pengganti yang diterima korban (*beli GPS yang datang sandal*: hanya *GPS*) | Bagian 3.5 |
 
 Tumpukan yang diizinkan hanya dua: PLATFORM di dalam PELAKU (`[CS [Shopee]{PLATFORM}]{PELAKU}`) dan NOMINAL di dalam MODUS (`[suruh tf [2jt]{NOMINAL}]{MODUS}`). Aturan lengkap: Bagian 4 `PANDUAN_ANOTASI.md`.
 
