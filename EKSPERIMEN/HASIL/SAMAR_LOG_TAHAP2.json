@@ -1,0 +1,26 @@
+{
+  "versi_skrip": "2.0",
+  "waktu": "2026-12-10T17:32:58",
+  "sidik_kunci": "67ceee76204e",
+  "jumlah_entri_daftar": 191,
+  "sumber": {
+    "PLAYSTORE": {
+      "dokumen": 3531,
+      "dokumen_berubah": 31,
+      "akun_seragam": 10,
+      "surel_seragam": 0,
+      "NAMA": 25,
+      "AKUN": 0,
+      "LAIN": 0
+    },
+    "X": {
+      "dokumen": 2501,
+      "dokumen_berubah": 400,
+      "akun_seragam": 458,
+      "surel_seragam": 5,
+      "NAMA": 176,
+      "AKUN": 9,
+      "LAIN": 4
+    }
+  }
+}
