@@ -1,0 +1,27 @@
+{
+  "versi_skrip": "1.0",
+  "waktu": "2026-12-10T17:27:39",
+  "sidik_kunci": "67ceee76204e",
+  "sumber": {
+    "PLAYSTORE": {
+      "dokumen": 3531,
+      "dokumen_disamarkan": 0,
+      "rentang": {},
+      "dilewati_nominal": 0,
+      "kandidat_nama": 90,
+      "sisa_setelah_samar": 0
+    },
+    "X": {
+      "dokumen": 2501,
+      "dokumen_disamarkan": 227,
+      "rentang": {
+        "ANGKA_PANJANG": 96,
+        "TELEPON": 223,
+        "ANGKA_TERPISAH": 3
+      },
+      "dilewati_nominal": 0,
+      "kandidat_nama": 181,
+      "sisa_setelah_samar": 0
+    }
+  }
+}
