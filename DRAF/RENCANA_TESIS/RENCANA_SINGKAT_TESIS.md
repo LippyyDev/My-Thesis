@@ -3,7 +3,7 @@
 **Program Studi**: Teknik Informatika S2, Universitas Hasanuddin
 **Versi**: rev8.6 | **Tanggal**: 10 Desember 2026
 
-> **Perubahan rev8.6 (penyelarasan dengan panduan anotasi v0.4).** (1) Angka 107 pasangan bertumpuk diturunkan menjadi ilustrasi karena dihitung dengan aturan sebelum panduan v0.3. (2) Sumber Leksikon Toleran dipersempit ke daftar eksternal yang dapat diaudit; contoh singkatan dari korpus dihapus. (3) Peran label V/W/T/O ditegaskan: hanya mengukur ketepatan seleksi, bukan menyaring korpus. (4) Definisi OBJEK dan entitas bertumpuk diselaraskan dengan panduan. (5) Susunan A-Norm ditambahkan di Tahap 3. (6) Klaim pemeriksaan manusia diselaraskan dengan panduan dosen: data uji diperiksa penuh, data latih diperiksa pada sampel acak dan sisanya berlabel perak.
+> **Perubahan rev8.6 (penyelarasan dengan panduan anotasi v0.4).** (1) Angka 107 pasangan bertumpuk diturunkan menjadi ilustrasi karena dihitung dengan aturan sebelum panduan v0.3. (2) Sumber Leksikon Toleran dipersempit ke daftar eksternal yang dapat diaudit; contoh singkatan dari korpus dihapus. (3) Peran label V/W/T/O ditegaskan: hanya mengukur ketepatan seleksi, bukan menyaring korpus. (4) Definisi OBJEK dan entitas bertumpuk diselaraskan dengan panduan. (5) Susunan A-Norm ditambahkan di Tahap 3. (6) Klaim pemeriksaan manusia diselaraskan dengan panduan dosen: data uji diperiksa penuh, data latih diperiksa pada sampel acak dan sisanya berlabel perak. (7) Leksikon V2: setiap kecocokan membawa label jenis cocok dan label risiko entri, ditambah *dropout* leksikon, untuk menekan salah cocok pada nama yang berupa kata umum (Bagian 7); susunan cadangan A-Lex-Khas ditambahkan.
 
 ---
 
@@ -369,12 +369,13 @@ Teks keluhan → IndoBERTweet lapisan 1 → [CharCNN (huruf dalam kata) + Leksik
 
 Lapisan proyeksi diinisialisasi nol, sehingga keluaran awal model sama dengan IndoBERTweet + EGP. Dengan begitu, perbedaan hasil berasal dari apa yang dipelajari CharCNN.
 
-**3. Leksikon Toleran.** Daftar nama dibangun hanya dari **sumber eksternal yang dapat diaudit**: daftar penyelenggara *fintech* dan bank berizin OJK, daftar Penyelenggara Sistem Elektronik terdaftar di Kemkomdigi (alamat dan cara unduh diverifikasi sebelum dipakai), dan nama aplikasi Play Store. Singkatan hanya diambil dari kamus eksternal yang terbit sebelum korpus ini (misalnya Salsabila dkk., 2018, bila memuatnya). Daftar **dibekukan dengan tanggal dan *hash* berkas sebelum pembagian data**. Nama atau singkatan tidak boleh ditambahkan karena terlihat di korpus, termasuk contoh varian di panduan anotasi (Lampiran A.5) dan atribut `kanonik`. Penulis sudah melihat korpus saat prapenelitian, dan hal ini diakui di bab metode. **Status V1 (dibekukan 10 Desember 2026):** 118 entri dari Direktori LPBBTI OJK Juli 2026 (94 nama sistem elektronik) dan 27 aplikasi Play Store pengumpulan data, sha256 `84d1d3fd…`. Kamus Salsabila dkk. (2018) ternyata **tidak memuat singkatan nama platform**, sehingga leksikon tidak berisi *tokped*, *wa*, atau *ig*; varian singkatan hanya dapat ditangkap oleh pencocokan toleran (bila kemiripan *trigram* cukup) atau oleh CharCNN dan konteks *encoder*, dan hal ini wajib dibaca saat menafsirkan H2 pada subset singkatan. Bank umum belum tercakup karena daftar resmi OJK terbaru berformat xlsx belum terbaca; bila ditambahkan, menjadi V2 sebelum pembagian data. Langkahnya:
+**3. Leksikon Toleran.** Daftar nama dibangun hanya dari **sumber eksternal yang dapat diaudit**: daftar penyelenggara *fintech* dan bank berizin OJK, daftar Penyelenggara Sistem Elektronik terdaftar di Kemkomdigi (alamat dan cara unduh diverifikasi sebelum dipakai), dan nama aplikasi Play Store. Singkatan hanya diambil dari kamus eksternal yang terbit sebelum korpus ini (misalnya Salsabila dkk., 2018, bila memuatnya). Daftar **dibekukan dengan tanggal dan *hash* berkas sebelum pembagian data**. Nama atau singkatan tidak boleh ditambahkan karena terlihat di korpus, termasuk contoh varian di panduan anotasi (Lampiran A.5) dan atribut `kanonik`. Penulis sudah melihat korpus saat prapenelitian, dan hal ini diakui di bab metode. **Status V2 (dibekukan 10 Desember 2026, menggantikan V1):** 118 entri dari Direktori LPBBTI OJK Juli 2026 (94 nama sistem elektronik) dan 27 aplikasi Play Store pengumpulan data, sha256 `ebe161eb…`. Setiap entri diberi label risiko menurut batas kata pada nama resminya dan daftar kata KBBI edisi 3: 67 NAMA_KHAS (misalnya *Bukalapak*, *Kredivo*), 21 KATA_UMUM (misalnya *cicil*, *singa*, *DANA*), dan 30 FRASA_UMUM (misalnya *AdaKami* = *ada* + *kami*, *PinjamDuit* = *pinjam* + *duit*). Kamus Salsabila dkk. (2018) ternyata **tidak memuat singkatan nama platform**, sehingga leksikon tidak berisi *tokped*, *wa*, atau *ig*; varian singkatan hanya dapat ditangkap oleh pencocokan toleran (bila kemiripan *trigram* cukup) atau oleh CharCNN dan konteks *encoder*, dan hal ini wajib dibaca saat menafsirkan H2 pada subset singkatan. Bank umum belum tercakup karena daftar resmi OJK terbaru berformat xlsx belum terbaca; bila ditambahkan, menjadi V2 sebelum pembagian data. Langkahnya:
 
 1. Setiap kalimat dinormalkan untuk pencocokan: huruf kecil, spasi dibuang, huruf berulang diringkas (*shoppee* → *shope*).
 2. Jendela 1 sampai 3 kata dicocokkan dengan entri. Cocok bila hasil normalisasinya sama **atau** kemiripan *trigram* huruf (Jaccard) ≥ 0,7. Dengan cara ini *buka lapak* (dua kata) cocok dengan entri *bukalapak*.
-3. Setiap token dalam jendela yang cocok menerima vektor entri: *embedding* entri berasal dari rata-rata *subword* IndoBERTweet yang dibekukan, diproyeksikan ke dimensi encoder (proyeksi diinisialisasi nol), lalu **ditambahkan** ke representasi token di antara lapisan 1 dan 2.
-4. Token tanpa kecocokan tidak berubah.
+3. Setiap token dalam jendela yang cocok menerima vektor entri: *embedding* entri berasal dari rata-rata *subword* IndoBERTweet yang dibekukan, **ditambah** *embedding* jenis cocok (PERSIS, GABUNG_SPASI, atau TRIGRAM) dan *embedding* label risiko entri (NAMA_KHAS, KATA_UMUM, atau FRASA_UMUM), diproyeksikan ke dimensi encoder (proyeksi diinisialisasi nol), lalu **ditambahkan** ke representasi token di antara lapisan 1 dan 2. Alasannya: pencocokan toleran tidak dapat membedakan *buka lapak* (nama) dari *ada kami* (frasa biasa), karena keduanya sama-sama dua kata yang bila digabung menjadi nama entri. Literatur tidak membuang entri seperti ini, tetapi memberi tahu model seberapa andal kecocokannya: Peshterliev dkk. (2020) memberi tanda berbeda untuk kecocokan multi-token yang presisinya tinggi dan kecocokan satu token yang *recall*-nya tinggi, dan Dingwall & Gao (2021) menambahkan dimensi bias "bukan entitas" agar model dapat belajar bahwa suatu kecocokan mungkin salah.
+4. ***Dropout* leksikon** saat pelatihan: vektor leksikon suatu token dinolkan secara acak dengan peluang *p*, supaya model tidak bergantung berlebihan pada leksikon dan tetap membaca konteks (Yang dkk., 2016; Peshterliev dkk., 2020 memilih *p* = 0,1 dari rentang 0,05 sampai 0,6 di data validasi). Nilai *p* dipilih di data validasi dengan anggaran penalaan yang sama dengan susunan lain.
+5. Token tanpa kecocokan tidak berubah.
 
 Ambang 0,7 dan panjang jendela adalah nilai awal dari uji simulasi dan ditetapkan di data validasi, bukan data uji. Rincian implementasi dikunci pada saat kode ditulis.
 
@@ -406,7 +407,7 @@ Dua cabang dipilih karena masing-masing diharapkan menutup kelemahan yang lain. 
 | Salah ketik (*shoppe*, *shopie*) | Diharapkan kuat | Diharapkan kuat (kemiripan trigram) |
 | Nominal informal (*2jt*, *100k*) | Diharapkan kuat | Tidak relevan |
 | **Dipisah spasi (*buka lapak*)** | **Diharapkan lemah** (membaca per kata) | **Diharapkan kuat** (spasi dinormalkan) |
-| Singkatan (*tokped*, *wa*) | Sebagian | Diharapkan kuat bila singkatan ada di daftar |
+| Singkatan (*tokped*, *wa*) | Sebagian | **Tidak tercakup**: tidak ada sumber eksternal yang memuat singkatan nama platform (Status V2) |
 | Nama baru di luar daftar | Sebagian | **Tidak membantu**, bahkan berisiko |
 | Kata ambigu (*dana*) | Tidak membantu | **Berisiko**: kata biasa ikut ditandai sebagai nama |
 
@@ -499,6 +500,7 @@ B-Softmax dan B-CRF hanya memberi satu label per token. Entitas bertumpuk dirata
 | **Usulan** | **B-Tweet + CharCNN + Leksikon Toleran** | **Apakah gabungan lebih baik daripada *baseline* uji dan daripada masing-masing komponen?** | **H1** |
 | R-MGBERT | B-Tweet + CA + LA persis (MGBERT-Pointer tanpa EA) | Apakah Usulan lebih baik daripada rakitan model rujukan? | Pembanding akhir, dilaporkan tanpa kriteria keputusan |
 | A-Konstan (cadangan) | Usulan dengan gerbang konstan pada leksikon | Dijalankan hanya bila H5 gagal | H5 |
+| A-Lex-Khas (cadangan) | Usulan dengan leksikon hanya berisi entri NAMA_KHAS | Dijalankan hanya bila H4 gagal. Setara dengan menyaring entri ambigu (Dingwall & Gao, 2021), tetapi penyaringnya ditetapkan sebelum melihat data | H4 |
 
 **Catatan CA.** A-CA dan R-MGBERT dijalankan setelah implementasi CA diperiksa dan diperbaiki, karena penurunan F1 besar pada uji pendahuluan IndoBERTweet lebih mungkin cacat implementasi daripada temuan. Keduanya memakai inisialisasi dan penalaan adaptor yang sama dengan CharCNN (aturan bersama). Bila CA ternyata sama baik atau lebih baik daripada CharCNN, CA dipertahankan dan klaim penggantian dicabut.
 
@@ -516,7 +518,7 @@ Leksikon dibangun dari sumber eksternal yang dapat diaudit (Bagian 7) dan dibeku
 
 ### Ringkasan susunan
 
-Susunan wajib berjumlah 14: 3 *encoder* (B-mBERT, B-Indo, B-Tweet), 4 kepala tambahan (B-Softmax, B-CRF, B-GP, B-Biaffine), dan 7 susunan Tahap 3 (A-Char, A-Lex, A-LAp, A-CA, A-Norm, Usulan, R-MGBERT). Susunan opsional atau bersyarat: B-XLMR, B-CNNNER, A-Konstan. Sebelum CharCNN diaktifkan, penyebab lambatnya (23 kali lebih lambat dari *baseline* pada uji pendahuluan) didiagnosis dulu, karena itu menentukan kelayakan komputasi seluruh Tahap 3.
+Susunan wajib berjumlah 14: 3 *encoder* (B-mBERT, B-Indo, B-Tweet), 4 kepala tambahan (B-Softmax, B-CRF, B-GP, B-Biaffine), dan 7 susunan Tahap 3 (A-Char, A-Lex, A-LAp, A-CA, A-Norm, Usulan, R-MGBERT). Susunan opsional atau bersyarat: B-XLMR, B-CNNNER, A-Konstan, A-Lex-Khas. Sebelum CharCNN diaktifkan, penyebab lambatnya (23 kali lebih lambat dari *baseline* pada uji pendahuluan) didiagnosis dulu, karena itu menentukan kelayakan komputasi seluruh Tahap 3.
 
 ---
 
@@ -600,6 +602,7 @@ Kontribusi lintas domain: data terstruktur dari keluhan penipuan (pelaku, platfo
 | **Kenapa tidak pakai LC-Gate?** | Gerbang kontekstual gugur pada uji konfirmasi dengan data simulasi: tidak lebih baik dari gerbang konstan (−0,30). Karena itu fusi dibuat aditif dan risiko ditangani lewat H5. |
 | **Kalau IndoBERTweet + EGP saja sudah cukup?** | Itu diuji langsung (B-Tweet vs Usulan). Bila CharCNN tidak signifikan, hasil itu dilaporkan apa adanya, klaim arsitektur dicabut atau dipersempit, dan yang tersisa adalah dataset dan evaluasi (K1, K2) beserta temuan negatifnya. |
 | **CharCNN gagal pada *buka lapak*?** | Benar, karena CharCNN membaca per kata. Karena itu Leksikon Toleran ditambahkan, yang menormalkan spasi. Varian berspasi sebagian besar ada di Play Store; hasilnya diukur di subset varian ejaan (H2). |
+| **Bagaimana leksikon menghindari salah cocok pada nama yang berupa kata umum, seperti *AdaKami* (*ada kami*) atau *cicil*?** | Entri tidak dibuang secara subjektif. Setiap entri diberi label risiko secara mekanis dari batas kata nama resminya dan KBBI edisi 3, setiap kecocokan diberi label jenis cocok, dan keduanya masuk sebagai fitur sehingga model belajar mana yang andal (mengikuti Peshterliev dkk., 2020 dan Dingwall & Gao, 2021). *Dropout* leksikon mencegah ketergantungan berlebihan (Yang dkk., 2016). Bila H4 tetap gagal, susunan cadangan A-Lex-Khas yang hanya memakai entri NAMA_KHAS dijalankan; aturan itu ditetapkan sebelum *run*. |
 | **Bagaimana kata *dana*?** | Ditangani konteks encoder. CharCNN tidak membantu karena hurufnya sama, dan leksikon justru berisiko menandainya sebagai nama (LA persis −3,28 poin di simulasi). Akurasi kata ambigu diukur sebagai H4. |
 | **Apa kebaruannya kalau semua komponen sudah ada?** | Kebaruan komponen tidak diklaim. Fokus tesis adalah pengujian gabungan CharCNN, leksikon toleran, dan EGP di atas *encoder* tweet pada teks informal Indonesia, sebagai hipotesis bersyarat ablasi (H1). Objek dan data (keluhan penipuan berbahasa Indonesia) serta skema entitas bersifat pendukung, dengan klaim ketiadaan karya lain hanya "sejauh penelusuran terbatas". Bila H1 gagal, klaim arsitektur dicabut dan hasil negatif dilaporkan. |
 | **Bukankah IndoBERTweet sudah diuji pada NER?** | Ya. Koto dkk. (2021, Tabel 2) menguji NER pada data Munarko: pada tweet informal IndoBERTweet 85,4 dan IndoBERT 86,9, pada tweet formal 88,1 dan 88,0, angka tunggal tanpa simpangan baku. IndoBERTweet karena itu tidak diasumsikan terbaik; B-Indo vs B-Tweet diuji ulang pada keluhan penipuan yang tidak dinormalkan, dan arah hasilnya tidak dijanjikan. |
@@ -819,6 +822,14 @@ Format IEEE. Dokumen ini memakai sitasi nama dan tahun di dalam teks, sehingga d
 [62] Y. Zhang and J. Yang, "Chinese NER using lattice LSTM," in *Proc. 56th Annu. Meeting Assoc. Comput. Linguistics (ACL)*, Melbourne, Australia, 2018, pp. 1554–1564, doi: 10.18653/v1/P18-1144.
 
 [63] D. Zheng, R. Han, F. Yu, and Y. Li, "Biomedical named entity recognition based on multi-cross attention feature fusion," *PLOS ONE*, vol. 19, no. 5, Art. no. e0304329, 2024, doi: 10.1371/journal.pone.0304329.
+
+[64] N. Dingwall and V. R. Gao, "Enhancing gazetteers for named entity recognition in conversational recommender systems," *CEUR Workshop Proc.*, vol. 2960, 2021. [Online]. Available: https://ceur-ws.org/Vol-2960/paper8.pdf (Nama lokakarya belum diverifikasi; lengkapi dari halaman volume sebelum dikutip.)
+
+[65] S. Peshterliev, C. Dupuy, and I. Kiss, "Self-attention gazetteer embeddings for named-entity recognition," arXiv:2004.04060, 2020.
+
+[66] E. Yang, Y.-B. Kim, R. Sarikaya, and Y.-S. Kim, "Drop-out conditional random fields for Twitter with huge mined gazetteer," in *Proc. NAACL-HLT*, San Diego, CA, USA, 2016. (Halaman dan DOI belum diverifikasi; ACL Anthology N16-1032.)
+
+*Catatan rev8.6.* Entri [64] sampai [66] ditambahkan di akhir dan belum diurutkan menurut abjad.
 
 *Catatan.* Munarko dkk. (2018) dan Wilie dkk. (2020) hanya muncul pada Bagian 12 lama (Referensi Kunci), bukan di teks bagian lain. Keduanya tetap dimasukkan karena dokumen merujuk IndoBERT dan data NERP. Hapus keduanya dari daftar bila tidak dikutip di naskah akhir.
 

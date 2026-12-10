@@ -1,0 +1,1166 @@
+{
+ "versi": "V2",
+ "status": "BEKU",
+ "tanggal_beku": "2026-12-10",
+ "aturan": "Dibekukan sebelum pembagian data. Perubahan apa pun wajib versi baru, sebelum split.",
+ "sumber": {
+  "S1": {
+   "nama": "Direktori LPBBTI OJK per 31 Juli 2026",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/Direktori%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi%20Juli%202026.pdf",
+   "jumlah": 94
+  },
+  "S2": {
+   "nama": "27 aplikasi Play Store pengumpulan data",
+   "jumlah": 27,
+   "id_paket": {
+    "BLIBLI.MOBILE.COMMERCE": "Blibli",
+    "COM.ADAKAMI.DANA.KREDIT.PINJAMAN": "AdaKami",
+    "COM.BUKALAPAK.ANDROID": "Bukalapak",
+    "COM.FACEBOOK.KATANA": "Facebook",
+    "COM.FACEBOOK.LITE": "Facebook Lite",
+    "COM.FINACCEL.ANDROID": "Kredivo",
+    "COM.FINTOPIA.IDNEASYCASH.GOOGLE": "Easycash",
+    "COM.GOJEK.GOPAY": "GoPay",
+    "COM.INDODANA.APP": "Indodana",
+    "COM.INSTAGRAM.ANDROID": "Instagram",
+    "COM.LAZADA.ANDROID": "Lazada",
+    "COM.MICHAT.MESSENGER": "MiChat",
+    "COM.OLX.SOUTHASIA": "OLX",
+    "COM.SHOPEE.ID": "Shopee",
+    "COM.SHOPEEPAY.ID": "ShopeePay",
+    "COM.TELKOM.MWALLET": "LinkAja",
+    "COM.THECAROUSELL.CAROUSELL": "Carousell",
+    "COM.TIKTOK.SELLER": "TikTok Shop",
+    "COM.TOKOPEDIA.TKPD": "Tokopedia",
+    "COM.TWITTER.ANDROID": "X (Twitter)",
+    "COM.WHATSAPP": "WhatsApp Messenger",
+    "COM.WHATSAPP.W4B": "WhatsApp Business",
+    "COM.ZHILIAOAPP.MUSICALLY": "TikTok",
+    "ID.DANA": "DANA",
+    "IO.SILVRR.INSTALLMENT": "Akulaku",
+    "ORG.TELEGRAM.MESSENGER": "Telegram",
+    "OVO.ID": "OVO"
+   }
+  },
+  "S3": {
+   "nama": "colloquial-indonesian-lexicon (Salsabila dkk., 2018)",
+   "url": "https://github.com/nasalsabila/kamus-alay",
+   "komit": "c710fa9f3f8d8727c24f3209f4f6a4b6ecaf6d8b",
+   "pasangan_slang_cocok": 3,
+   "catatan": "Tidak ada singkatan nama platform (tokped, wa, ig, dsb.) di kamus ini; pasangan yang cocok hanya varian kata alami dan ikut dikeluarkan R3"
+  },
+  "S4": {
+   "nama": "Daftar kata KBBI edisi 3 (2001)",
+   "url": "https://github.com/geovedi/indonesian-wordlist",
+   "komit": "77f0b96fe5b4897a45b9e080a8b4b8582af7ba47",
+   "berkas": "01-kbbi3-2001-sort-alpha.lst"
+  }
+ },
+ "risiko": {
+  "NAMA_KHAS": 67,
+  "KATA_UMUM": 21,
+  "FRASA_UMUM": 30
+ },
+ "belum_tercakup": [
+  "Bank umum: daftar resmi OJK Juni 2026 berformat xlsx belum terbaca; versi PDF yang terbaca adalah data lama (sekitar 2015) dan tidak dipakai",
+  "Daftar PSE Kemkomdigi",
+  "Singkatan nama platform: tidak ada sumber eksternal yang memuatnya",
+  "Penyaring R3 hanya mengenal kata baku yang ada di kolom formal S3, sehingga nama yang juga kata umum (misalnya cicil, singa, mekar, pijar) tetap masuk; risikonya diukur lewat H4"
+ ],
+ "jumlah_entri": 118,
+ "sha256_entri": "ebe161eb5c549ce745c8e96518c400283456ee806e174aaa248107d07d666a92",
+ "entri": [
+  {
+   "entri": "AdaKami",
+   "normal": "adakami",
+   "kanonik": "AdaKami",
+   "sumber": [
+    "S1",
+    "S2"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "AdaModal",
+   "normal": "adamodal",
+   "kanonik": "AdaModal",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "AdaPundi",
+   "normal": "adapundi",
+   "kanonik": "AdaPundi",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Akseleran",
+   "normal": "akseleran",
+   "kanonik": "Akseleran",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Aktivaku",
+   "normal": "aktivaku",
+   "kanonik": "Aktivaku",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Akulaku",
+   "normal": "akulaku",
+   "kanonik": "Akulaku",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Ammana",
+   "normal": "amana",
+   "kanonik": "Ammana",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Amartha",
+   "normal": "amartha",
+   "kanonik": "Amartha",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Asetku",
+   "normal": "asetku",
+   "kanonik": "Asetku",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Avantee",
+   "normal": "avante",
+   "kanonik": "Avantee",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "AwanTunai",
+   "normal": "awantunai",
+   "kanonik": "AwanTunai",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "BantuFazz",
+   "normal": "bantufaz",
+   "kanonik": "BantuFazz",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "BantuSaku",
+   "normal": "bantusaku",
+   "kanonik": "BantuSaku",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "BATUMBU",
+   "normal": "batumbu",
+   "kanonik": "BATUMBU",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Blibli",
+   "normal": "blibli",
+   "kanonik": "Blibli",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Boost",
+   "normal": "bost",
+   "kanonik": "Boost",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Bukalapak",
+   "normal": "bukalapak",
+   "kanonik": "Bukalapak",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Cairin",
+   "normal": "cairin",
+   "kanonik": "Cairin",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Carousell",
+   "normal": "carousel",
+   "kanonik": "Carousell",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Cashcepat",
+   "normal": "cashcepat",
+   "kanonik": "Cashcepat",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "cicil",
+   "normal": "cicil",
+   "kanonik": "cicil",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Crowdo",
+   "normal": "crowdo",
+   "kanonik": "Crowdo",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "DANA",
+   "normal": "dana",
+   "kanonik": "DANA",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "DanaBagus",
+   "normal": "danabagus",
+   "kanonik": "DanaBagus",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "danabijak",
+   "normal": "danabijak",
+   "kanonik": "danabijak",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Danacita",
+   "normal": "danacita",
+   "kanonik": "Danacita",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Danai.id",
+   "normal": "danaid",
+   "kanonik": "Danai.id",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Danain",
+   "normal": "danain",
+   "kanonik": "Danain",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "DanaKredi",
+   "normal": "danakredi",
+   "kanonik": "DanaKredi",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Danaku",
+   "normal": "danaku",
+   "kanonik": "Danaku",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Danamas",
+   "normal": "danamas",
+   "kanonik": "Danamas",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Danamerdeka",
+   "normal": "danamerdeka",
+   "kanonik": "Danamerdeka",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "DANA SYARIAH",
+   "normal": "danasyariah",
+   "kanonik": "DANA SYARIAH",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Dompet Kilat",
+   "normal": "dompetkilat",
+   "kanonik": "Dompet Kilat",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Duha SYARIAH",
+   "normal": "duhasyariah",
+   "kanonik": "Duha SYARIAH",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "DUMI",
+   "normal": "dumi",
+   "kanonik": "DUMI",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Easycash",
+   "normal": "easycash",
+   "kanonik": "Easycash",
+   "sumber": [
+    "S1",
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "EDUFUND",
+   "normal": "edufund",
+   "kanonik": "EDUFUND",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Esta Kapital",
+   "normal": "estakapital",
+   "kanonik": "Esta Kapital",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "ETHIS",
+   "normal": "ethis",
+   "kanonik": "ETHIS",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Facebook",
+   "normal": "facebok",
+   "kanonik": "Facebook",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Facebook Lite",
+   "normal": "faceboklite",
+   "kanonik": "Facebook Lite",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Findaya",
+   "normal": "findaya",
+   "kanonik": "Findaya",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Finmas",
+   "normal": "finmas",
+   "kanonik": "Finmas",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Finplus",
+   "normal": "finplus",
+   "kanonik": "Finplus",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "FINTAG",
+   "normal": "fintag",
+   "kanonik": "FINTAG",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "GandengTangan",
+   "normal": "gandengtangan",
+   "kanonik": "GandengTangan",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "GoPay",
+   "normal": "gopay",
+   "kanonik": "GoPay",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Gradana",
+   "normal": "gradana",
+   "kanonik": "Gradana",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "iGrow",
+   "normal": "igrow",
+   "kanonik": "iGrow",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Indodana",
+   "normal": "indodana",
+   "kanonik": "Indodana",
+   "sumber": [
+    "S1",
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Indofund.id",
+   "normal": "indofundid",
+   "kanonik": "Indofund.id",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Indosaku",
+   "normal": "indosaku",
+   "kanonik": "Indosaku",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Instagram",
+   "normal": "instagram",
+   "kanonik": "Instagram",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Invoila",
+   "normal": "invoila",
+   "kanonik": "Invoila",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Ivoji",
+   "normal": "ivoji",
+   "kanonik": "Ivoji",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "JULO",
+   "normal": "julo",
+   "kanonik": "JULO",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "KawanCicil",
+   "normal": "kawancicil",
+   "kanonik": "KawanCicil",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "KlikA2C",
+   "normal": "klika2c",
+   "kanonik": "KlikA2C",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "KLIK KAMI",
+   "normal": "klikami",
+   "kanonik": "KLIK KAMI",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "KlikCair",
+   "normal": "klikcair",
+   "kanonik": "KlikCair",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "klikUMKM",
+   "normal": "klikumkm",
+   "kanonik": "klikUMKM",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "KoinP2P",
+   "normal": "koinp2p",
+   "kanonik": "KoinP2P",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Komunal",
+   "normal": "komunal",
+   "kanonik": "Komunal",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "KrediFazz",
+   "normal": "kredifaz",
+   "kanonik": "KrediFazz",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Kredinesia",
+   "normal": "kredinesia",
+   "kanonik": "Kredinesia",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "KrediOne",
+   "normal": "kredione",
+   "kanonik": "KrediOne",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "KREDITO",
+   "normal": "kredito",
+   "kanonik": "KREDITO",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "KreditOK",
+   "normal": "kreditok",
+   "kanonik": "KreditOK",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Kredit Pintar",
+   "normal": "kreditpintar",
+   "kanonik": "Kredit Pintar",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "KreditPro",
+   "normal": "kreditpro",
+   "kanonik": "KreditPro",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Kredivo",
+   "normal": "kredivo",
+   "kanonik": "Kredivo",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "KTA Kilat",
+   "normal": "ktakilat",
+   "kanonik": "KTA Kilat",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "LAHAN SIKAM",
+   "normal": "lahansikam",
+   "kanonik": "LAHAN SIKAM",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Lazada",
+   "normal": "lazada",
+   "kanonik": "Lazada",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Lentera Dana Nusantara",
+   "normal": "lenteradananusantara",
+   "kanonik": "Lentera Dana Nusantara",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "LinkAja",
+   "normal": "linkaja",
+   "kanonik": "LinkAja",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Mekar",
+   "normal": "mekar",
+   "kanonik": "Mekar",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "MiChat",
+   "normal": "michat",
+   "kanonik": "MiChat",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Modalku",
+   "normal": "modalku",
+   "kanonik": "Modalku",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Modal Nasional",
+   "normal": "modalnasional",
+   "kanonik": "Modal Nasional",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "ModalRakyat",
+   "normal": "modalrakyat",
+   "kanonik": "ModalRakyat",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "OLX",
+   "normal": "olx",
+   "kanonik": "OLX",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "OVO",
+   "normal": "ovo",
+   "kanonik": "OVO",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "OVO Finansial",
+   "normal": "ovofinansial",
+   "kanonik": "OVO Finansial",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "PAPITUPI SYARIAH",
+   "normal": "papitupisyariah",
+   "kanonik": "PAPITUPI SYARIAH",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Pijar",
+   "normal": "pijar",
+   "kanonik": "Pijar",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "PinjamanGo",
+   "normal": "pinjamango",
+   "kanonik": "PinjamanGo",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "PinjamDuit",
+   "normal": "pinjamduit",
+   "kanonik": "PinjamDuit",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Pinjam Gampang",
+   "normal": "pinjamgampang",
+   "kanonik": "Pinjam Gampang",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Pinjamin",
+   "normal": "pinjamin",
+   "kanonik": "Pinjamin",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "PinjamModal",
+   "normal": "pinjamodal",
+   "kanonik": "PinjamModal",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "Pinjamyuk",
+   "normal": "pinjamyuk",
+   "kanonik": "Pinjamyuk",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Pintek",
+   "normal": "pintek",
+   "kanonik": "Pintek",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Pohondana",
+   "normal": "pohondana",
+   "kanonik": "Pohondana",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "qazwa.id",
+   "normal": "qazwaid",
+   "kanonik": "qazwa.id",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Restock.ID",
+   "normal": "restockid",
+   "kanonik": "Restock.ID",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "RpDana",
+   "normal": "rpdana",
+   "kanonik": "RpDana",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "RupiahCepat",
+   "normal": "rupiahcepat",
+   "kanonik": "RupiahCepat",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "SamaKita",
+   "normal": "samakita",
+   "kanonik": "SamaKita",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "SAMIR",
+   "normal": "samir",
+   "kanonik": "SAMIR",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Sanders One Stop Solution",
+   "normal": "sandersonestopsolution",
+   "kanonik": "Sanders One Stop Solution",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Shopee",
+   "normal": "shope",
+   "kanonik": "Shopee",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "ShopeePay",
+   "normal": "shopepay",
+   "kanonik": "ShopeePay",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Singa",
+   "normal": "singa",
+   "kanonik": "Singa",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "SOLUSIKU",
+   "normal": "solusiku",
+   "kanonik": "SOLUSIKU",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "Telegram",
+   "normal": "telegram",
+   "kanonik": "Telegram",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "TikTok",
+   "normal": "tiktok",
+   "kanonik": "TikTok",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "FRASA_UMUM"
+  },
+  {
+   "entri": "TikTok Shop",
+   "normal": "tiktokshop",
+   "kanonik": "TikTok Shop",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Tokomodal",
+   "normal": "tokomodal",
+   "kanonik": "Tokomodal",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Tokopedia",
+   "normal": "tokopedia",
+   "kanonik": "Tokopedia",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Twitter",
+   "normal": "twiter",
+   "kanonik": "Twitter",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "Uangme",
+   "normal": "uangme",
+   "kanonik": "Uangme",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "UATAS",
+   "normal": "uatas",
+   "kanonik": "UATAS",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "UKU",
+   "normal": "uku",
+   "kanonik": "UKU",
+   "sumber": [
+    "S1"
+   ],
+   "risiko": "KATA_UMUM"
+  },
+  {
+   "entri": "WhatsApp",
+   "normal": "whatsap",
+   "kanonik": "WhatsApp",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "WhatsApp Business",
+   "normal": "whatsapbusines",
+   "kanonik": "WhatsApp Business",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  },
+  {
+   "entri": "WhatsApp Messenger",
+   "normal": "whatsapmesenger",
+   "kanonik": "WhatsApp Messenger",
+   "sumber": [
+    "S2"
+   ],
+   "risiko": "NAMA_KHAS"
+  }
+ ],
+ "dikeluarkan": [
+  {
+   "teks": "Alami",
+   "sumber": "S1",
+   "alasan": "R3: sama dengan kata baku di kamus S3"
+  },
+  {
+   "teks": "X",
+   "sumber": "S2",
+   "alasan": "R2: kurang dari 3 huruf"
+  },
+  {
+   "teks": "alaami",
+   "sumber": "S3",
+   "alasan": "R3: sama dengan kata baku di kamus S3"
+  },
+  {
+   "teks": "alamii",
+   "sumber": "S3",
+   "alasan": "R3: sama dengan kata baku di kamus S3"
+  },
+  {
+   "teks": "alamiii",
+   "sumber": "S3",
+   "alasan": "R3: sama dengan kata baku di kamus S3"
+  }
+ ]
+}

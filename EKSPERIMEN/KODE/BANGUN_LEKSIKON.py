@@ -14,12 +14,21 @@ Sumber:
       kosong, karena kamus tidak memuat singkatan nama platform; (b) penyaring: entri
       yang sama dengan kata baku umum di kolom `formal` dikeluarkan, karena akan
       menandai kata biasa sebagai nama.
+  S4  Daftar kata KBBI edisi 3 (2001), berkas 01-kbbi3-2001-sort-alpha.lst dari
+      https://github.com/geovedi/indonesian-wordlist commit 77f0b96f (domain publik).
+      Dipakai hanya untuk aturan R5.
 
 Aturan:
   R1  Normalisasi pencocokan: huruf kecil, spasi dan tanda baca dibuang, huruf
       berulang diringkas (sama dengan langkah 1 Leksikon Toleran di RENCANA Bagian 7).
   R2  Entri dengan normalisasi kurang dari 3 huruf dikeluarkan (misalnya "X").
   R3  Entri yang normalisasinya sama dengan kata baku di kolom `formal` S3 dikeluarkan.
+  R5  Setiap entri diberi label risiko menurut batas kata yang tertulis pada nama
+      resminya (spasi dan huruf kapital tengah, misalnya Ada|Kami): KATA_UMUM bila
+      satu bagian dan bagian itu kata KBBI (S4), boleh dengan akhiran -ku/-mu/-in/-nya;
+      FRASA_UMUM bila dua bagian atau lebih dan semuanya kata KBBI; selain itu
+      NAMA_KHAS. Label ini tidak membuang entri. Ia menjadi fitur yang memberi tahu
+      model bahwa kecocokan entri itu berisiko salah (RENCANA Bagian 7).
   R4  Nama aplikasi S2 juga dimasukkan dalam bentuk dasarnya, dengan membuang kata
       penjelas "Business", "Messenger", "Lite" dan isi tanda kurung dipecah.
 
@@ -40,7 +49,7 @@ import re
 import sys
 from pathlib import Path
 
-VERSI = "V1"
+VERSI = "V2"
 
 S1_URL = ("https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/"
           "Direktori%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi%20Juli%202026.pdf")
@@ -97,6 +106,33 @@ def normal(s):
     return re.sub(r"(.)\1+", r"\1", s)
 
 
+AKHIRAN = ("ku", "mu", "in", "nya")
+
+
+def bagian_resmi(teks):
+    """Pecah nama pada batas kata yang tertulis: spasi, titik, dan huruf kapital tengah."""
+    teks = re.sub(r"\.(id|co)$", "", teks, flags=re.I)
+    keluar = []
+    for w in re.split(r"[\s._-]+", teks):
+        if not w:
+            continue
+        keluar += [w] if w.isupper() else re.findall(r"[A-Z]?[a-z]+|[A-Z]+(?![a-z])|\d+", w)
+    return [x.lower() for x in keluar if x]
+
+
+def label_risiko(teks, kbbi):
+    def umum(x):
+        if x in kbbi:
+            return True
+        return any(x.endswith(a) and len(x) - len(a) >= 3 and x[:-len(a)] in kbbi for a in AKHIRAN)
+    b = bagian_resmi(teks)
+    if len(b) == 1 and umum(b[0]):
+        return "KATA_UMUM"
+    if len(b) >= 2 and all(umum(x) for x in b):
+        return "FRASA_UMUM"
+    return "NAMA_KHAS"
+
+
 def bentuk_s2(label):
     """R4: pecah isi tanda kurung dan buang kata penjelas."""
     keluar = [label]
@@ -115,11 +151,14 @@ def bentuk_s2(label):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--kamus", required=True, help="Path colloquial-indonesian-lexicon.csv (S3)")
+    ap.add_argument("--kbbi", required=True, help="Path 01-kbbi3-2001-sort-alpha.lst (S4)")
     arg = ap.parse_args()
     akar = Path(__file__).resolve().parents[1]
 
     kamus = list(csv.DictReader(open(arg.kamus, encoding="utf-8")))
     kata_baku = {normal(r["formal"]) for r in kamus if r["formal"].strip()}
+    kbbi = {b.strip().lower() for b in open(arg.kbbi, encoding="utf-8", errors="ignore")
+            if re.fullmatch(r"[a-z]{2,}", b.strip().lower())}
     kanon_target = {normal(x) for x in S1_OJK_LPBBTI} | {normal(y) for v in S2_PLAYSTORE.values() for y in bentuk_s2(v)}
     singkatan = sorted({(r["slang"], r["formal"]) for r in kamus if normal(r["formal"]) in kanon_target})
 
@@ -141,12 +180,12 @@ def main():
         if n in lihat:
             lihat[n]["sumber"] = sorted(set(lihat[n]["sumber"]) | {sumber})
             continue
-        e = {"entri": teks, "normal": n, "kanonik": kanonik, "sumber": [sumber]}
+        e = {"entri": teks, "normal": n, "kanonik": kanonik, "sumber": [sumber], "risiko": label_risiko(teks, kbbi)}
         lihat[n] = e
         entri.append(e)
     entri.sort(key=lambda e: e["normal"])
 
-    isi = json.dumps([[e["entri"], e["normal"]] for e in entri], ensure_ascii=False, separators=(",", ":"))
+    isi = json.dumps([[e["entri"], e["normal"], e["risiko"]] for e in entri], ensure_ascii=False, separators=(",", ":"))
     sidik = hashlib.sha256(isi.encode("utf-8")).hexdigest()
     hasil = {
         "versi": VERSI,
@@ -161,6 +200,9 @@ def main():
                    "pasangan_slang_cocok": len(singkatan),
                    "catatan": "Tidak ada singkatan nama platform (tokped, wa, ig, dsb.) di kamus ini; pasangan yang cocok hanya varian kata alami dan ikut dikeluarkan R3"},
         },
+        "S4": {"nama": "Daftar kata KBBI edisi 3 (2001)", "url": "https://github.com/geovedi/indonesian-wordlist",
+               "komit": "77f0b96fe5b4897a45b9e080a8b4b8582af7ba47", "berkas": "01-kbbi3-2001-sort-alpha.lst"},
+        "risiko": {k: sum(1 for e in entri if e["risiko"] == k) for k in ("NAMA_KHAS", "KATA_UMUM", "FRASA_UMUM")},
         "belum_tercakup": [
             "Bank umum: daftar resmi OJK Juni 2026 berformat xlsx belum terbaca; versi PDF yang terbaca adalah data lama (sekitar 2015) dan tidak dipakai",
             "Daftar PSE Kemkomdigi",
@@ -172,6 +214,7 @@ def main():
         "entri": entri,
         "dikeluarkan": keluar,
     }
+    hasil["sumber"]["S4"] = hasil.pop("S4")
     folder = akar / "KONFIGURASI" / "LEKSIKON"
     folder.mkdir(parents=True, exist_ok=True)
     (folder / f"LEKSIKON_TOLERAN_{VERSI}.json").write_text(json.dumps(hasil, ensure_ascii=False, indent=1), encoding="utf-8")
