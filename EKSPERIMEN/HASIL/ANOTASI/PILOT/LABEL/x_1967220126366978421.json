@@ -1,0 +1,97 @@
+{
+ "doc_id": "x:1967220126366978421",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 73,
+   "akhir": 94,
+   "teks": "refund belanja La**da",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Dalih refund memuat nama platform, sehingga pada tahap PILOT tidak dipotong."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 88,
+   "akhir": 94,
+   "teks": "La**da",
+   "varian": "LAINNYA",
+   "kanonik": "Lazada",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Nama platform yang disensor ini berada di dalam rentang MODUS."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 103,
+   "akhir": 109,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 115,
+   "akhir": 119,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar pembayaran digital, sehingga statusnya sebagai nama layanan belum pasti."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 138,
+   "akhir": 143,
+   "teks": "103jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 153,
+   "akhir": 155,
+   "teks": "BR",
+   "varian": "LAINNYA",
+   "kanonik": "BRI",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tanda bintang sensor di akhir token tidak dimasukkan karena rentang tidak boleh diakhiri tanda baca."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 260,
+   "akhir": 266,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (MODUS) bukan pola yang diizinkan"
+ ]
+}

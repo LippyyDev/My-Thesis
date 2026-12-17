@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1998790626880757818",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 22,
+   "akhir": 26,
+   "teks": "user",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata user menunjuk akun yang diperingatkan penulis sebagai penipu, tetapi merupakan sebutan yang cukup umum."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 70,
+   "akhir": 74,
+   "teks": "157k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 149,
+   "akhir": 155,
+   "teks": "yunita",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama ini dimaki setelah cerita penipuan sehingga tampak sebagai pelaku, tetapi teks tidak menyatakannya secara tegas."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

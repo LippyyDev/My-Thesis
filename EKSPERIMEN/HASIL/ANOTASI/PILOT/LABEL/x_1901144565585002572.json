@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1901144565585002572",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 104,
+   "akhir": 112,
+   "teks": "NINJAVAN",
+   "varian": "LAINNYA",
+   "kanonik": "Ninja Van",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Nama jasa ekspedisi yang dituduh atau dicatut, sehingga ditandai PLATFORM saja, tetapi belum pasti termasuk layanan digital atau persona PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 120,
+   "akhir": 136,
+   "teks": "paketnya ketuker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 154,
+   "akhir": 174,
+   "teks": "disuruh scan barcode",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

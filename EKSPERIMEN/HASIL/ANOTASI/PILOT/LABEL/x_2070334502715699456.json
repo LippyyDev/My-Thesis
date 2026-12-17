@@ -1,0 +1,76 @@
+{
+ "doc_id": "x:2070334502715699456",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 19,
+   "akhir": 28,
+   "teks": "carousell",
+   "varian": "BAKU",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 30,
+   "akhir": 38,
+   "teks": "950 RIBU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 46,
+   "akhir": 52,
+   "teks": "SEJUTA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 100,
+   "akhir": 108,
+   "teks": "1,4 JUTA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 224,
+   "akhir": 231,
+   "teks": "seabank",
+   "varian": "BAKU",
+   "kanonik": "SeaBank",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 264,
+   "akhir": 270,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

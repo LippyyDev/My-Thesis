@@ -1,0 +1,60 @@
+{
+ "doc_id": "playstore:7ea24283-b2c8-4eee-b580-14a3e1efc755",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 15,
+   "akhir": 22,
+   "teks": "phising",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata ini menyebut cara penipuan, tetapi hanya satu kata dan muncul dalam pernyataan umum."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 34,
+   "akhir": 42,
+   "teks": "15 jt an",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 104,
+   "akhir": 111,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata pihak di depan penjual bersifat umum sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 112,
+   "akhir": 130,
+   "teks": "gasak uang pembeli",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan inti pelaku, tetapi dekat dengan uraian akibat atau kerugian korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:0f744723-a345-4279-bd21-0450903317bd",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 45,
+   "akhir": 47,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 48,
+   "akhir": 54,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 74,
+   "akhir": 88,
+   "teks": "kirim kan link",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal dapat juga mencakup kata tawarkan dengan, sehingga diambil rentang terpendek yang masih menyebut cara."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 106,
+   "akhir": 112,
+   "teks": "BliBli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
