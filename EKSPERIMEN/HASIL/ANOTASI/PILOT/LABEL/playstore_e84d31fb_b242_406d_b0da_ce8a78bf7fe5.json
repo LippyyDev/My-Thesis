@@ -1,0 +1,71 @@
+{
+ "doc_id": "playstore:e84d31fb-b242-406d-b0da-ce8a78bf7fe5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 23,
+   "akhir": 29,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 38,
+   "akhir": 42,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata dana ambigu (uang atau dompet digital) dan tidak ada petunjuk lain di teks, sehingga manusia perlu memutuskan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 72,
+   "akhir": 81,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 281,
+   "akhir": 295,
+   "teks": "thyta nofianti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama pemilik profil akun yang disebut memakai akun penulis; tidak jelas apakah dituduh sebagai pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 419,
+   "akhir": 425,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Predikat penipu pada akun yang mengatasnamakan penulis; dapat dibaca sebagai pelaku atau sekadar predikat akun."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

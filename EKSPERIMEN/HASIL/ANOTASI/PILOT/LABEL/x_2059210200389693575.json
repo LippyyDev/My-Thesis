@@ -1,0 +1,350 @@
+{
+ "doc_id": "x:2059210200389693575",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 129,
+   "akhir": 142,
+   "teks": "Rp335 triliun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 158,
+   "akhir": 168,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG diperjualbelikan sebagai slot atau akses, sehingga tidak pasti lolos uji tiga pertanyaan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 184,
+   "akhir": 192,
+   "teks": "Sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 194,
+   "akhir": 209,
+   "teks": "Miliaran rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 457,
+   "akhir": 467,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG diperjualbelikan sebagai slot atau akses, sehingga tidak pasti lolos uji tiga pertanyaan."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 476,
+   "akhir": 486,
+   "teks": "Rp400 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 529,
+   "akhir": 541,
+   "teks": "Rp1,9 miliar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 730,
+   "akhir": 736,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 753,
+   "akhir": 776,
+   "teks": "orang dekat pejabat BGN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 805,
+   "akhir": 816,
+   "teks": "pejabat BGN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "MODUS",
+   "mulai": 822,
+   "akhir": 860,
+   "teks": "menawarkan jasa pendaftaran titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK titik SPPG berada di dalam frasa MODUS, tumpukan di luar dua pola pada tahap PILOT."
+  },
+  {
+   "id": "e12",
+   "tipe": "OBJEK",
+   "mulai": 850,
+   "akhir": 860,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Titik SPPG tidak pasti lolos uji OBJEK dan berada di dalam rentang MODUS e11."
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 868,
+   "akhir": 889,
+   "teks": "meminta sejumlah uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "PELAKU",
+   "mulai": 917,
+   "akhir": 942,
+   "teks": "orang-orang tidak dikenal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kutipan pejabat tentang pelaku penjualan titik; penjelas tidak dikenal membuatnya boleh, tetapi tetap kabur."
+  },
+  {
+   "id": "e15",
+   "tipe": "OBJEK",
+   "mulai": 1173,
+   "akhir": 1183,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG diperjualbelikan sebagai slot atau akses, sehingga tidak pasti lolos uji tiga pertanyaan."
+  },
+  {
+   "id": "e16",
+   "tipe": "PELAKU",
+   "mulai": 1261,
+   "akhir": 1267,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "NOMINAL",
+   "mulai": 1330,
+   "akhir": 1342,
+   "teks": "Rp1,9 miliar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "OBJEK",
+   "mulai": 1439,
+   "akhir": 1449,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG diperjualbelikan sebagai slot atau akses, sehingga tidak pasti lolos uji tiga pertanyaan."
+  },
+  {
+   "id": "e19",
+   "tipe": "NOMINAL",
+   "mulai": 2079,
+   "akhir": 2092,
+   "teks": "Rp335 triliun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e20",
+   "tipe": "PELAKU",
+   "mulai": 2286,
+   "akhir": 2294,
+   "teks": "sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e21",
+   "tipe": "NOMINAL",
+   "mulai": 2963,
+   "akhir": 2972,
+   "teks": "Rp250.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e22",
+   "tipe": "NOMINAL",
+   "mulai": 2980,
+   "akhir": 2989,
+   "teks": "Rp400.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e23",
+   "tipe": "PELAKU",
+   "mulai": 3041,
+   "akhir": 3049,
+   "teks": "sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e24",
+   "tipe": "OBJEK",
+   "mulai": 3063,
+   "akhir": 3073,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG diperjualbelikan sebagai slot atau akses, sehingga tidak pasti lolos uji tiga pertanyaan."
+  },
+  {
+   "id": "e25",
+   "tipe": "NOMINAL",
+   "mulai": 3092,
+   "akhir": 3104,
+   "teks": "Rp1,9 miliar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e26",
+   "tipe": "NOMINAL",
+   "mulai": 3233,
+   "akhir": 3242,
+   "teks": "triliunan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perkiraan jumlah uang tanpa angka pada kata duit triliunan, tetapi konteksnya anggaran program."
+  },
+  {
+   "id": "e27",
+   "tipe": "PELAKU",
+   "mulai": 3687,
+   "akhir": 3695,
+   "teks": "sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e28",
+   "tipe": "NOMINAL",
+   "mulai": 3744,
+   "akhir": 3756,
+   "teks": "ratusan juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e29",
+   "tipe": "NOMINAL",
+   "mulai": 3764,
+   "akhir": 3779,
+   "teks": "miliaran rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e12 (OBJEK) di dalam e11 (MODUS) bukan pola yang diizinkan"
+ ]
+}

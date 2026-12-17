@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1902183462876098825",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 23,
+   "akhir": 31,
+   "teks": "impostor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Impostor menunjuk pihak yang menyamar sebagai akun lain, tetapi tidak jelas apakah dituduh menipu penulis."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 35,
+   "akhir": 41,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 175,
+   "akhir": 181,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
