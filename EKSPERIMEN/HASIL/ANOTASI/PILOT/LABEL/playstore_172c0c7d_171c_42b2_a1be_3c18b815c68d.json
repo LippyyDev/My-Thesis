@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:172c0c7d-171c-42b2-a1be-3c18b815c68d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 33,
+   "akhir": 71,
+   "teks": "uang saldo yg ditarik tdk dikembalikan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dibaca sebagai perbuatan pihak yang dikeluhkan (tidak mengembalikan uang) atau sebagai akibat di sisi korban."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 101,
+   "akhir": 106,
+   "teks": "bedak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 113,
+   "akhir": 135,
+   "teks": "dikasih bedak yg murah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

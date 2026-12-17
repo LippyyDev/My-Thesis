@@ -1,0 +1,79 @@
+{
+ "doc_id": "playstore:67e5e7a8-7ec1-41c4-ab63-8d460a7eb091",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 27,
+   "akhir": 30,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 43,
+   "akhir": 46,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 90,
+   "akhir": 93,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 106,
+   "akhir": 114,
+   "teks": "236 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 196,
+   "akhir": 198,
+   "teks": "XL",
+   "varian": "BAKU",
+   "kanonik": "XL",
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "XL adalah operator seluler yang disebut sebagai asal transaksi sehingga belum pasti termasuk layanan digital, dan belum pasti apakah kata prepaid bagian dari nama layanan."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 253,
+   "akhir": 256,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

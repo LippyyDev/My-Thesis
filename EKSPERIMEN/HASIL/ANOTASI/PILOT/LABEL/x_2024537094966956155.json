@@ -1,0 +1,470 @@
+{
+ "doc_id": "x:2024537094966956155",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 61,
+   "akhir": 66,
+   "teks": "kost2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 67,
+   "akhir": 70,
+   "teks": "400",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan dalam frasa dp, tetapi tidak langsung mengikuti kata dp karena disela objeknya."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 77,
+   "akhir": 94,
+   "teks": "gak ada kost2 nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Ketiadaan kos dapat dibaca sebagai perbuatan inti atau sebagai akibat, dan rentang ini memuat OBJEK."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 85,
+   "akhir": 90,
+   "teks": "kost2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang MODUS."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 159,
+   "akhir": 168,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 189,
+   "akhir": 200,
+   "teks": "google maps",
+   "varian": "BAKU",
+   "kanonik": "Google Maps",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 243,
+   "akhir": 251,
+   "teks": "WhatsApp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 268,
+   "akhir": 279,
+   "teks": "google maps",
+   "varian": "BAKU",
+   "kanonik": "Google Maps",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 332,
+   "akhir": 344,
+   "teks": "pemilik kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat OBJEK."
+  },
+  {
+   "id": "e10",
+   "tipe": "OBJEK",
+   "mulai": 340,
+   "akhir": 344,
+   "teks": "kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang PELAKU."
+  },
+  {
+   "id": "e11",
+   "tipe": "OBJEK",
+   "mulai": 387,
+   "akhir": 396,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 401,
+   "akhir": 418,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat OBJEK."
+  },
+  {
+   "id": "e13",
+   "tipe": "OBJEK",
+   "mulai": 409,
+   "akhir": 418,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang PELAKU."
+  },
+  {
+   "id": "e14",
+   "tipe": "MODUS",
+   "mulai": 419,
+   "akhir": 440,
+   "teks": "mengirimkan foto-foto",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pengiriman foto dapat dibaca sebagai sarana memikat korban atau sekadar jawaban atas permintaan."
+  },
+  {
+   "id": "e15",
+   "tipe": "OBJEK",
+   "mulai": 515,
+   "akhir": 524,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e16",
+   "tipe": "PELAKU",
+   "mulai": 549,
+   "akhir": 566,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat OBJEK."
+  },
+  {
+   "id": "e17",
+   "tipe": "OBJEK",
+   "mulai": 557,
+   "akhir": 566,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang PELAKU."
+  },
+  {
+   "id": "e18",
+   "tipe": "MODUS",
+   "mulai": 584,
+   "akhir": 622,
+   "teks": "kost-kost sudah disewa oleh orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang dalih ini memuat OBJEK."
+  },
+  {
+   "id": "e19",
+   "tipe": "OBJEK",
+   "mulai": 584,
+   "akhir": 593,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang MODUS."
+  },
+  {
+   "id": "e20",
+   "tipe": "MODUS",
+   "mulai": 649,
+   "akhir": 674,
+   "teks": "membayar DP secara online",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e21",
+   "tipe": "OBJEK",
+   "mulai": 689,
+   "akhir": 698,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e22",
+   "tipe": "NOMINAL",
+   "mulai": 746,
+   "akhir": 756,
+   "teks": "Rp 400.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e23",
+   "tipe": "PELAKU",
+   "mulai": 789,
+   "akhir": 806,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat OBJEK."
+  },
+  {
+   "id": "e24",
+   "tipe": "OBJEK",
+   "mulai": 797,
+   "akhir": 806,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang PELAKU."
+  },
+  {
+   "id": "e25",
+   "tipe": "OBJEK",
+   "mulai": 902,
+   "akhir": 907,
+   "teks": "kost2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e26",
+   "tipe": "PELAKU",
+   "mulai": 940,
+   "akhir": 952,
+   "teks": "pemilik kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat OBJEK."
+  },
+  {
+   "id": "e27",
+   "tipe": "OBJEK",
+   "mulai": 948,
+   "akhir": 952,
+   "teks": "kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang PELAKU."
+  },
+  {
+   "id": "e28",
+   "tipe": "OBJEK",
+   "mulai": 975,
+   "akhir": 984,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e29",
+   "tipe": "PELAKU",
+   "mulai": 993,
+   "akhir": 1010,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat OBJEK."
+  },
+  {
+   "id": "e30",
+   "tipe": "OBJEK",
+   "mulai": 1001,
+   "akhir": 1010,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang PELAKU."
+  },
+  {
+   "id": "e31",
+   "tipe": "MODUS",
+   "mulai": 1028,
+   "akhir": 1060,
+   "teks": "harus ada kwitansi secara online",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e32",
+   "tipe": "MODUS",
+   "mulai": 1097,
+   "akhir": 1122,
+   "teks": "mengirim kan uang 800.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e33",
+   "tipe": "NOMINAL",
+   "mulai": 1115,
+   "akhir": 1122,
+   "teks": "800.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e34",
+   "tipe": "PELAKU",
+   "mulai": 1167,
+   "akhir": 1184,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat OBJEK."
+  },
+  {
+   "id": "e35",
+   "tipe": "OBJEK",
+   "mulai": 1175,
+   "akhir": 1184,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang PELAKU."
+  },
+  {
+   "id": "e36",
+   "tipe": "PLATFORM",
+   "mulai": 1199,
+   "akhir": 1207,
+   "teks": "WhatsApp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e37",
+   "tipe": "MODUS",
+   "mulai": 1214,
+   "akhir": 1236,
+   "teks": "tidak aktif/ di blokir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nomor yang mati atau memblokir dapat dibaca sebagai perbuatan pelaku menghilang atau sebagai akibat."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan",
+  "V7: e10 (OBJEK) di dalam e9 (PELAKU) bukan pola yang diizinkan",
+  "V7: e13 (OBJEK) di dalam e12 (PELAKU) bukan pola yang diizinkan",
+  "V7: e17 (OBJEK) di dalam e16 (PELAKU) bukan pola yang diizinkan",
+  "V7: e19 (OBJEK) di dalam e18 (MODUS) bukan pola yang diizinkan",
+  "V7: e24 (OBJEK) di dalam e23 (PELAKU) bukan pola yang diizinkan",
+  "V7: e27 (OBJEK) di dalam e26 (PELAKU) bukan pola yang diizinkan",
+  "V7: e30 (OBJEK) di dalam e29 (PELAKU) bukan pola yang diizinkan",
+  "V7: e35 (OBJEK) di dalam e34 (PELAKU) bukan pola yang diizinkan"
+ ]
+}

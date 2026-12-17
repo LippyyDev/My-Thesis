@@ -1,0 +1,95 @@
+{
+ "doc_id": "playstore:9d34b473-4d50-42d4-ba9f-dbc794925805",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 71,
+   "akhir": 77,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Umpatan penipu tidak menyebut dengan jelas pihak yang dirujuk."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 131,
+   "akhir": 138,
+   "teks": "tokonya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Toko tersirat sebagai pihak yang dituduh tidak berniat mengirim, tetapi tidak disebut penipu secara langsung."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 187,
+   "akhir": 194,
+   "teks": "buahnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 234,
+   "akhir": 240,
+   "teks": "blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 252,
+   "akhir": 263,
+   "teks": "belum kirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa berada dalam kalimat pengandaian sehingga bisa dibaca sebagai keadaan, bukan perbuatan inti pelaku."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 277,
+   "akhir": 297,
+   "teks": "kesalahan pengiriman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini tampak sebagai dalih pihak yang dikeluhkan, tetapi teks tidak menyatakannya dengan tegas."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 308,
+   "akhir": 323,
+   "teks": "gak niat ngirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
