@@ -1,0 +1,150 @@
+{
+ "doc_id": "playstore:3157ca4d-d467-4959-8f03-a809a41057be",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 38,
+   "akhir": 55,
+   "teks": "botol susu piegon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 71,
+   "akhir": 83,
+   "teks": "admin shopey",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 77,
+   "akhir": 83,
+   "teks": "shopey",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 109,
+   "akhir": 130,
+   "teks": "mengaktifkan s pinjam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa perintah pelaku memuat nama layanan, tumpukan di luar dua pola yang diizinkan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 122,
+   "akhir": 130,
+   "teks": "s pinjam",
+   "varian": "SPASI",
+   "kanonik": "SPinjam",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Nama layanan berada di dalam rentang MODUS."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 186,
+   "akhir": 194,
+   "teks": "shopepay",
+   "varian": "SALAH_KETIK",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 233,
+   "akhir": 242,
+   "teks": "3.750.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 247,
+   "akhir": 256,
+   "teks": "2.500.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 277,
+   "akhir": 284,
+   "teks": "credivo",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 291,
+   "akhir": 298,
+   "teks": "adminya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 333,
+   "akhir": 348,
+   "teks": "shopeypay later",
+   "varian": "SALAH_KETIK",
+   "kanonik": "ShopeePayLater",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 358,
+   "akhir": 376,
+   "teks": "mengosongkan limit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata sesudahnya (saya dl) mungkin juga bagian frasa perintah, sehingga diambil rentang terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

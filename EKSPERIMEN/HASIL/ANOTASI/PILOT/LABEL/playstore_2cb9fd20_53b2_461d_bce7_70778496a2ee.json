@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:2cb9fd20-53b2-461d-bce7-70778496a2ee",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 13,
+   "akhir": 20,
+   "teks": "151.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 73,
+   "akhir": 85,
+   "teks": "Grab Merchan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merchant disebut sebagai penerima transfer yang tidak diakui penulis, tetapi teks tidak secara tegas menuduhnya menipu."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 73,
+   "akhir": 77,
+   "teks": "Grab",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

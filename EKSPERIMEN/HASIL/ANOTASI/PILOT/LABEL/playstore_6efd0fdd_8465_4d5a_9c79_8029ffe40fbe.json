@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:6efd0fdd-8465-4d5a-9c79-8029ffe40fbe",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 10,
+   "akhir": 18,
+   "teks": "ada kami",
+   "varian": "SPASI",
+   "kanonik": "AdaKami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 97,
+   "akhir": 105,
+   "teks": "ada kami",
+   "varian": "SPASI",
+   "kanonik": "AdaKami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 115,
+   "akhir": 125,
+   "teks": "orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menunjuk pihak yang mencatut nama platform, tetapi penjelas 'lain' membuatnya masih dekat dengan kata terlalu umum 'orang'."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 146,
+   "akhir": 154,
+   "teks": "ada kami",
+   "varian": "SPASI",
+   "kanonik": "AdaKami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 167,
+   "akhir": 170,
+   "teks": "9jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

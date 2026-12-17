@@ -1,0 +1,104 @@
+{
+ "doc_id": "playstore:b9d4dd86-bbb5-49b7-88e9-fab60c327dbc",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 5,
+   "akhir": 9,
+   "teks": "Dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 47,
+   "akhir": 51,
+   "teks": "Dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 68,
+   "akhir": 79,
+   "teks": "pihak kedua",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata umum pihak diberi penjelas kedua dan dituduh membobol akun, tetapi penjelas itu tidak banyak mengidentifikasi."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 99,
+   "akhir": 103,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 137,
+   "akhir": 141,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa dana cicil mungkin satu nama sub layanan, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 211,
+   "akhir": 220,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 240,
+   "akhir": 244,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata dana pada frasa dana aman dapat berarti layanan DANA atau uang."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 311,
+   "akhir": 315,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

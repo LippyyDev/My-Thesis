@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:1997596965325127905",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 28,
+   "akhir": 42,
+   "teks": "paketan all in",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata inti paketan cenderung generik, tetapi penjelas all in menyebut jenis paket yang diambil."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 72,
+   "akhir": 75,
+   "teks": "mua",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 76,
+   "akhir": 81,
+   "teks": "venue",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 82,
+   "akhir": 90,
+   "teks": "catering",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 114,
+   "akhir": 116,
+   "teks": "wo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata wo dapat dibaca sebagai jasa yang dipesan atau sebagai pihak penyedia yang mengurus sisanya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:50185242-460b-427d-ae09-f17ab891fd62",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 63,
+   "akhir": 74,
+   "teks": "jasa rekber",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Jasa rekber disebut sebagai jasa yang dipakai dalam peristiwa, tetapi tidak jelas apakah ditawarkan atau dipesan sebagai objek."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 85,
+   "akhir": 91,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 97,
+   "akhir": 110,
+   "teks": "membajak akun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang terpendek yang masih menyebut perbuatan pelaku diambil tanpa kata saya."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 166,
+   "akhir": 174,
+   "teks": "14,25 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 199,
+   "akhir": 208,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

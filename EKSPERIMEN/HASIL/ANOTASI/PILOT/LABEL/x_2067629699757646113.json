@@ -1,0 +1,98 @@
+{
+ "doc_id": "x:2067629699757646113",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 58,
+   "akhir": 61,
+   "teks": "shm",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dokumen sertifikat yang diurus dengan biaya, belum pasti termasuk barang atau jasa yang dapat dipesan."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 67,
+   "akhir": 70,
+   "teks": "50k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 90,
+   "akhir": 94,
+   "teks": "4 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 105,
+   "akhir": 120,
+   "teks": "orang developer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata perumku dapat dipandang bagian dari frasa peran pelaku, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 129,
+   "akhir": 146,
+   "teks": "ga kelar2 IMB nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa perbuatan pelaku ini memuat OBJEK IMB di dalamnya."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 139,
+   "akhir": 142,
+   "teks": "IMB",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "IMB berada di dalam rentang MODUS dan belum pasti termasuk jasa pengurusan yang dapat dipesan."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 163,
+   "akhir": 178,
+   "teks": "kabur ga beres2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (OBJEK) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}
