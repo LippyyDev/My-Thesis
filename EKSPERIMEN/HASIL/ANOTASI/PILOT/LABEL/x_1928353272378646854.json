@@ -1,0 +1,109 @@
+{
+ "doc_id": "x:1928353272378646854",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 26,
+   "akhir": 37,
+   "teks": "tiket wishh",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tidak pasti apakah wishh bagian dari nama tiket atau hanya seruan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 76,
+   "akhir": 80,
+   "teks": "Xnya",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 81,
+   "akhir": 91,
+   "teks": "@fitrishop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 97,
+   "akhir": 100,
+   "teks": "bca",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 101,
+   "akhir": 111,
+   "teks": "9982800949",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 115,
+   "akhir": 126,
+   "teks": "Eko Hidayat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 145,
+   "akhir": 157,
+   "teks": "X ku diblock",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Pemblokiran setelah transfer dibaca sebagai perbuatan pelaku, tetapi bisa juga dianggap akibat, dan frasanya memuat nama platform."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 145,
+   "akhir": 146,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Nama platform berada di dalam frasa MODUS, di luar dua pola tumpukan."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e8 (PLATFORM) di dalam e7 (MODUS) bukan pola yang diizinkan"
+ ]
+}

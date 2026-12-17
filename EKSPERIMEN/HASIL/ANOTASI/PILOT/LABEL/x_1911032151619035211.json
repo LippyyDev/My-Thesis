@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1911032151619035211",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 112,
+   "akhir": 127,
+   "teks": "website pishing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyebut sarana tipuan, tetapi muncul sebagai tempat penulis melakukan tindakannya sendiri."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 252,
+   "akhir": 260,
+   "teks": "3,8 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

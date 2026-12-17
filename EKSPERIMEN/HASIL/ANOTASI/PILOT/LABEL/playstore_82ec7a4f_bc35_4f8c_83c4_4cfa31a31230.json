@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:82ec7a4f-bc35-4f8c-83c4-4cfa31a31230",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 98,
+   "akhir": 115,
+   "teks": "pengiriman fiktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 153,
+   "akhir": 157,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata toko di sini menunjuk toko yang kemudian dituduh menipu, tetapi disebut dalam konteks permintaan konfirmasi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 213,
+   "akhir": 220,
+   "teks": "tokonya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 271,
+   "akhir": 280,
+   "teks": "malingnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata ini dipakai dalam perumpamaan yang mengibaratkan toko penipu sebagai maling."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

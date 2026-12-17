@@ -1,0 +1,49 @@
+{
+ "doc_id": "playstore:41791139-eee0-49c6-a884-11073b7f6e7b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 55,
+   "akhir": 66,
+   "teks": "harus bayar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tagihan atas pinjaman yang menurut penulis tidak pernah diambil dibaca sebagai permintaan bayar, tetapi tidak dinyatakan tegas sebagai cara menipu."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 140,
+   "akhir": 160,
+   "teks": "suruh bayar pinjaman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata pinjaman diikutkan sebagai sasaran perintah bayar, sedangkan keterangan waktu sesudahnya dikeluarkan."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 219,
+   "akhir": 230,
+   "teks": "suruh bayar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perintah bayar atas pinjaman yang tidak pernah diambil dibaca sebagai perbuatan pelaku, tetapi tidak dinyatakan tegas sebagai cara menipu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

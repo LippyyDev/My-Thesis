@@ -1,0 +1,54 @@
+{
+ "doc_id": "x:2025148879180890393",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 4,
+   "akhir": 10,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 72,
+   "akhir": 75,
+   "teks": "twt",
+   "varian": "SINGKATAN",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 110,
+   "akhir": 122,
+   "teks": "shopee later",
+   "varian": "LAINNYA",
+   "kanonik": "ShopeePayLater",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 123,
+   "akhir": 134,
+   "teks": "500 ribu an",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
