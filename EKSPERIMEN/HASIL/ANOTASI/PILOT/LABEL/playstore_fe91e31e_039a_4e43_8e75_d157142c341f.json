@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:fe91e31e-039a-4e43-8e75-d157142c341f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 181,
+   "akhir": 190,
+   "teks": "curi data",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan mengambil data yang dituduhkan pada aplikasi, tetapi berupa tuduhan umum tanpa cara yang jelas."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

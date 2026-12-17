@@ -1,0 +1,37 @@
+{
+ "doc_id": "playstore:d99815c4-ebf2-4f2f-b0ab-ea419d7e326e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata penipu di awal kalimat dapat menunjuk penjual sebagai pelaku, tetapi bisa juga hanya predikat umum."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 20,
+   "akhir": 57,
+   "teks": "belum sampai statusnya sudah diterima",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Perbuatan inti penipuan berupa status diterima padahal barang belum sampai, tetapi bisa dianggap akibat di sisi korban dan batas awalnya tidak pasti."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

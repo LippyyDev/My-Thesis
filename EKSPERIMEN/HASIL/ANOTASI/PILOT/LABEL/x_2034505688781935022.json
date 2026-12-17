@@ -1,0 +1,49 @@
+{
+ "doc_id": "x:2034505688781935022",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 3,
+   "akhir": 9,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Judul peringatan yang tampaknya menunjuk penyedia jasa sebagai pelaku, tetapi bisa juga hanya label umum untuk peristiwa."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 98,
+   "akhir": 116,
+   "teks": "jasa cetak stempel",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Jasa yang dipesan; kata instan tidak diikutkan karena bisa dinilai sebagai sifat, bukan jenis."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 211,
+   "akhir": 225,
+   "teks": "langsung ilang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan pelaku menghilang setelah transfer, mirip kabur setelah dp, tetapi bisa dibaca sebagai akibat."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

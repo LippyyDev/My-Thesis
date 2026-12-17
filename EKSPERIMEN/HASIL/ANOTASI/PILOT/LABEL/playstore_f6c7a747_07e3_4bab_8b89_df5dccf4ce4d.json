@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:f6c7a747-07e3-4bab-8b89-df5dccf4ce4d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 22,
+   "akhir": 29,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 42,
+   "akhir": 61,
+   "teks": "barang belum datang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan penjual yang tidak mengirim barang pesanan, tetapi bisa juga dibaca sebagai akibat di sisi korban."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 146,
+   "akhir": 152,
+   "teks": "tablet",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 199,
+   "akhir": 201,
+   "teks": "HP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 410,
+   "akhir": 421,
+   "teks": "toko penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut dalam harapan umum agar tidak ada toko penipu, bukan menunjuk toko tertentu yang dituduh."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

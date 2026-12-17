@@ -1,0 +1,78 @@
+{
+ "doc_id": "playstore:aa749596-ef9f-452b-b3ba-9e8d61cde67c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 6,
+   "akhir": 12,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 13,
+   "akhir": 19,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Keluhan umum terhadap seller pada kalimat ini tanpa tuduhan penipuan eksplisit, tetapi seller yang sama dituduh menipu di kalimat berikutnya."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 232,
+   "akhir": 237,
+   "teks": "200rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 303,
+   "akhir": 309,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 394,
+   "akhir": 400,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 484,
+   "akhir": 490,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
