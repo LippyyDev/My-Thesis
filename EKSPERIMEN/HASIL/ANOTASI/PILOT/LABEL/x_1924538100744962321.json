@@ -1,0 +1,105 @@
+{
+ "doc_id": "x:1924538100744962321",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 151,
+   "akhir": 156,
+   "teks": "motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Motor disewa, bukan dibeli, sehingga belum pasti memenuhi uji OBJEK."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 165,
+   "akhir": 169,
+   "teks": "maps",
+   "varian": "SINGKATAN",
+   "kanonik": "Google Maps",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 215,
+   "akhir": 223,
+   "teks": "minta dp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 229,
+   "akhir": 237,
+   "teks": "motornya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Motor yang disewa dan dijanjikan dikirim, tetapi transaksinya sewa, bukan beli."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 263,
+   "akhir": 276,
+   "teks": "uang asuransi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Permintaan uang asuransi tertulis secara elips tanpa kata kerja permintaan."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 409,
+   "akhir": 427,
+   "teks": "minta uang auransi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 433,
+   "akhir": 455,
+   "teks": "dimintai uang alat gps",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 619,
+   "akhir": 623,
+   "teks": "maps",
+   "varian": "SINGKATAN",
+   "kanonik": "Google Maps",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

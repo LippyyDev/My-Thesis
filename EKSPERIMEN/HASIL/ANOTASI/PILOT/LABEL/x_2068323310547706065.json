@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2068323310547706065",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 196,
+   "akhir": 202,
+   "teks": "200 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 237,
+   "akhir": 250,
+   "teks": "Dimas Kanjeng",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama orang yang dikaitkan dengan kasus penipuan yang menimpa korban, tetapi disebut sebagai nama kasus, bukan secara eksplisit sebagai penipu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
