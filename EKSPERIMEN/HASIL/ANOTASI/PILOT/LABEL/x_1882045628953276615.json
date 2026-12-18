@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1882045628953276615",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 31,
+   "akhir": 41,
+   "teks": "disuruh dp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan dp dari pihak kos disebut dalam pertanyaan umum, belum jelas sebagai cara penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:ed716013-e1d0-40fc-8bc0-09113ed7fa29",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 28,
+   "akhir": 35,
+   "teks": "dinlaza",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Lazada",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Token tampak salah ketik dari 'di Lazada' dan awalan di- tidak dapat dipisahkan dengan bersih, sehingga seluruh token diambil."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 68,
+   "akhir": 73,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 95,
+   "akhir": 100,
+   "teks": "kurir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Persona 'kurir dari pihak lazada' memuat kata 'pihak' di antara 'dari' dan platform sehingga pola tumpukan tidak terpenuhi; diambil rentang terpendek 'kurir' dan PLATFORM berdiri sendiri."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 112,
+   "akhir": 118,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

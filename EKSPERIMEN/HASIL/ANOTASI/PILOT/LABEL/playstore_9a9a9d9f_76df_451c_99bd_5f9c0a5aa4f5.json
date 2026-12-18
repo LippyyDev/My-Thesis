@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:9a9a9d9f-76df-451c-99bd-5f9c0a5aa4f5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 91,
+   "akhir": 106,
+   "teks": "shopee paylater",
+   "varian": "BAKU",
+   "kanonik": "Shopee PayLater",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 111,
+   "akhir": 124,
+   "teks": "shopee pinjam",
+   "varian": "BAKU",
+   "kanonik": "Shopee Pinjam",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 229,
+   "akhir": 234,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 262,
+   "akhir": 277,
+   "teks": "memakai id saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan pelaku memakai identitas penulis dapat menjadi inti penipuan, tetapi tidak jelas apakah termasuk cara atau hanya pernyataan umum."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

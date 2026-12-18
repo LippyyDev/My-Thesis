@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2065384810634486049",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 115,
+   "akhir": 128,
+   "teks": "nyantumin ktp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Akun mencantumkan KTP entah milik siapa sebagai sarana meyakinkan, tetapi teks tidak menyebut dengan jelas bahwa itu cara menipu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

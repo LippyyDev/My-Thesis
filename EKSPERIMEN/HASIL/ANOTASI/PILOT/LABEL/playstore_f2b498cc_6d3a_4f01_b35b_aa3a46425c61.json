@@ -1,0 +1,60 @@
+{
+ "doc_id": "playstore:f2b498cc-6d3a-4f01-b35b-aa3a46425c61",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 48,
+   "akhir": 61,
+   "teks": "iPhone 15 pro",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata hp di depan merek bisa ikut rentang, tetapi diambil rentang terpendek yang memuat merek dan model."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 62,
+   "akhir": 86,
+   "teks": "harganya murah cuma 500k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Harga murah tampak sebagai iming-iming pelaku, tetapi bisa juga hanya keterangan harga oleh penulis."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 82,
+   "akhir": 86,
+   "teks": "500k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 91,
+   "akhir": 130,
+   "teks": "datangnya malah hp limbah merek welcome",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Perbuatan pelaku mengirim barang pengganti, tetapi batas frasa bisa dipendekkan menjadi malah hp limbah."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

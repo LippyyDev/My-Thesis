@@ -1,0 +1,26 @@
+{
+ "doc_id": "playstore:15d588c3-ff9e-42f2-ad3f-75ca326bed66",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 28,
+   "teks": "gift arena",
+   "varian": "LAINNYA",
+   "kanonik": "gift arena",
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tampak nama layanan tempat kejadian, tetapi tidak pasti apakah 'Ruby' bagian dari nama atau jenis hadiah, sehingga diambil rentang terpendek."
+  }
+ ],
+ "penanda_dokumen": [
+  "DI_LUAR_ATURAN"
+ ],
+ "catatan": "Kata 'classic.app' di akhir teks tampak seperti nama domain atau tautan sehingga tidak ditandai (2.11); 'WDP' tidak jelas maknanya dan tidak ditandai.",
+ "peringatan_validator": []
+}
