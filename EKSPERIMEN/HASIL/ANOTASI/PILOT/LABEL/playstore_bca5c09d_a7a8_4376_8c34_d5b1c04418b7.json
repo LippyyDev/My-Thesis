@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:bca5c09d-a7a8-4376-8c34-d5b1c04418b7",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 208,
+   "akhir": 213,
+   "teks": "1.9jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 297,
+   "akhir": 299,
+   "teks": "DC",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 309,
+   "akhir": 327,
+   "teks": "diancam sebar data",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ancaman penyebaran data adalah perbuatan pelaku, tetapi bukan penipuan dalam arti sempit sehingga keberadaan MODUS diragukan."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 431,
+   "akhir": 438,
+   "teks": "adakami",
+   "varian": "BAKU",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

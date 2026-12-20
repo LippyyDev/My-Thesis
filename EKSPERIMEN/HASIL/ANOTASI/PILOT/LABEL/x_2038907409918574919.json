@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2038907409918574919",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 27,
+   "akhir": 44,
+   "teks": "+62 879-6792-3661",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nomor disebut sebagai nomor WA akun yang diperingatkan, tetapi teks tidak menyatakan secara eksplisit bahwa pemilik nomor menipu."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 52,
+   "akhir": 54,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:3f6baa77-d5a2-4fa4-b1ce-f4fb75931dbd",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 12,
+   "akhir": 17,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

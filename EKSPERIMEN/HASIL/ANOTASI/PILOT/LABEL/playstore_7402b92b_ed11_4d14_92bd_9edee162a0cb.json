@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:7402b92b-ed11-4d14-92bd-9edee162a0cb",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 111,
+   "akhir": 132,
+   "teks": "tagihan disuruh bayar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perintah membayar tagihan yang muncul tiba-tiba bisa dibaca sebagai permintaan pihak lain, tetapi bisa juga hanya akibat transaksi tak dikenal."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

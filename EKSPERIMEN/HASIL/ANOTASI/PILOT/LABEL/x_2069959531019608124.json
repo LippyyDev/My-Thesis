@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2069959531019608124",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 10,
+   "akhir": 20,
+   "teks": "be my eyes",
+   "varian": "BAKU",
+   "kanonik": "Be My Eyes",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Aplikasi disebut sebagai tempat penulis membantu orang, belum jelas sebagai tempat kejadian penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 117,
+   "akhir": 128,
+   "teks": "pedagangnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

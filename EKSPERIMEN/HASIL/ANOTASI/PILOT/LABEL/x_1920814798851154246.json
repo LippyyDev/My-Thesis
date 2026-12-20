@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1920814798851154246",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 90,
+   "akhir": 94,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 160,
+   "akhir": 162,
+   "teks": "cs",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata palsu tampaknya menjelaskan cs dan dana kaget sekaligus sehingga cs dibaca sebagai persona pelaku, tetapi teks tidak menyebut penyamaran secara eksplisit."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 167,
+   "akhir": 177,
+   "teks": "dana kaget",
+   "varian": "LAINNYA",
+   "kanonik": "DANA Kaget",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Dana kaget adalah nama fitur layanan DANA sehingga ditandai PLATFORM, tetapi bisa juga dibaca sebagai iming-iming (MODUS)."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

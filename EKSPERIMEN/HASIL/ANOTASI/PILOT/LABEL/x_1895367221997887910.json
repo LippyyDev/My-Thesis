@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1895367221997887910",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 16,
+   "akhir": 28,
+   "teks": "cleaner/maid",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penulis hanya bertanya apakah ini penipuan, sehingga belum jelas apakah pihak ini dituduh sebagai pelaku."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 129,
+   "akhir": 164,
+   "teks": "ada emergency takleh datang on time",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dalih pihak jasa tidak datang bisa dianggap dalih palsu, tetapi teks belum menyatakannya sebagai penipuan."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 249,
+   "akhir": 253,
+   "teks": "rm30",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
