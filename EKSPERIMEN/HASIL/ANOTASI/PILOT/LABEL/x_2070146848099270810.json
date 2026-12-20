@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:2070146848099270810",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 5,
+   "akhir": 11,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 58,
+   "akhir": 70,
+   "teks": "berjuta juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 134,
+   "akhir": 152,
+   "teks": "+62 846-2727-70454",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 155,
+   "akhir": 168,
+   "teks": "0865563744987",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 171,
+   "akhir": 186,
+   "teks": "0822-5853-77892",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:345b029d-bc3a-4618-96f8-0de7e0faa215",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 45,
+   "akhir": 65,
+   "teks": "barang tidak dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:2028486359552520227",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 143,
+   "teks": "spaylatter",
+   "varian": "SALAH_KETIK",
+   "kanonik": "SPayLater",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 144,
+   "akhir": 151,
+   "teks": "spinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 191,
+   "akhir": 197,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penipu disebut secara umum sebagai pihak pembuat modus, bukan pelaku tertentu pada peristiwa penulis."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 222,
+   "akhir": 227,
+   "teks": "200rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 260,
+   "akhir": 271,
+   "teks": "sedot limit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut cara penipuan pinjaman daring yang menguras limit, tetapi bisa dibaca sebagai akibat dan bukan cara."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

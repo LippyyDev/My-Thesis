@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:2004830865277464582",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 20,
+   "akhir": 31,
+   "teks": "COWO BUMBLE",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pihak yang hampir menipu dan mengancam disebut sebagai cowo dari Bumble, tetapi tindakan penipuannya tidak dinyatakan jelas."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 25,
+   "akhir": 31,
+   "teks": "BUMBLE",
+   "varian": "BAKU",
+   "kanonik": "Bumble",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 36,
+   "akhir": 58,
+   "teks": "diancem mau disamperin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ancaman untuk menekan penulis agar mentransfer, tetapi tidak jelas apakah termasuk cara penipuan."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 106,
+   "akhir": 120,
+   "teks": "GUILT TRIPPING",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Manipulasi emosional oleh pelaku, tetapi tidak jelas apakah termasuk cara atau dalih penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

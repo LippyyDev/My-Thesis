@@ -1,0 +1,100 @@
+{
+ "doc_id": "playstore:2a2fbe64-2b55-49f9-bc48-5efc66230b28",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 17,
+   "akhir": 22,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 30,
+   "akhir": 36,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 110,
+   "akhir": 115,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 116,
+   "akhir": 122,
+   "teks": "33.500",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 132,
+   "akhir": 165,
+   "teks": "diskon menjadi hanya bayar 30.700",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Iming-iming diskon harga ini mungkin hanya keterangan harga di aplikasi, bukan cara pelaku memperdaya."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 159,
+   "akhir": 165,
+   "teks": "30.700",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 174,
+   "akhir": 194,
+   "teks": "DIKIRIM CUMAN 30.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 188,
+   "akhir": 194,
+   "teks": "30.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": "Kata 'penipu' di awal ulasan menunjuk aplikasi (predikat pada aplikasi), sehingga tidak ditandai PELAKU (3.1).",
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1970028302577623377",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "Twitter",
+   "varian": "LAINNYA",
+   "kanonik": "X",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Twitter disebut sebagai tempat meminta bantuan, bukan tempat kejadian penipuan, sehingga belum pasti memenuhi definisi PLATFORM."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
