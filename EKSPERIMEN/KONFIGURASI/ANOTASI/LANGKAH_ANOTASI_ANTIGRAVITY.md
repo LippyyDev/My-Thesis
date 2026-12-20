@@ -30,7 +30,8 @@ Pilot sebelumnya (Claude, batch 1 sampai 12) sudah dihapus dari versi terbaru re
 | Berkas | Fungsi | Diubah penulis? |
 |---|---|---|
 | `EKSPERIMEN/KONFIGURASI/ANOTASI/LANGKAH_ANOTASI_ANTIGRAVITY.md` | Panduan ini | Tidak |
-| `EKSPERIMEN/KONFIGURASI/ANOTASI/PESAN_PEMBUKA_ANTIGRAVITY.md` | Teks yang ditempel di awal setiap percakapan | Isi nama model dan nomor batch saat menempel |
+| `.agents/rules/ORKESTRATOR_ANOTASI.md` | Aturan orkestrator, dimuat otomatis di setiap giliran (`always_on`) | Tidak |
+| `EKSPERIMEN/KONFIGURASI/ANOTASI/PESAN_PEMBUKA_ANTIGRAVITY.md` | Pesan singkat di awal setiap percakapan: nama model dan nomor batch | Isi saat mengirim |
 | `EKSPERIMEN/KONFIGURASI/ANOTASI/PETUNJUK_ORKESTRATOR_ANTIGRAVITY.md` | Prosedur yang dibaca orkestrator | Tidak |
 | `.agents/agents/ANOTATOR_NER.md` | Definisi sub-agen anotator | Tidak |
 | `EKSPERIMEN/KONFIGURASI/ANOTASI/TEMPLAT_PROMPT.txt` | Templat berkas tugas | Tidak |
@@ -85,7 +86,13 @@ Pilot sebelumnya (Claude, batch 1 sampai 12) sudah dihapus dari versi terbaru re
 
 1. Buka percakapan baru di project ANOTASI PILOT.
 2. Pastikan model yang terpilih sesuai 2.2.
-3. Salin teks dari `PESAN_PEMBUKA_ANTIGRAVITY.md`, isi nama model, ganti baris terakhir menjadi `Kerjakan batch 1.`, lalu kirim.
+3. Kirim pesan singkat sesuai `PESAN_PEMBUKA_ANTIGRAVITY.md`:
+   ```
+   Model yang kupakai: Gemini Neon High
+
+   Kerjakan batch 1.
+   ```
+   Aturan orkestrator tidak perlu ditempel; aplikasi memuatnya otomatis dari `.agents/rules/ORKESTRATOR_ANOTASI.md`.
 4. Tunggu laporannya, lalu periksa:
 
 | Cek | Harus |
@@ -99,7 +106,7 @@ Pilot sebelumnya (Claude, batch 1 sampai 12) sudah dihapus dari versi terbaru re
 
 ### 3.2 Batch 2 sampai 40
 
-| Percakapan | Pesan terakhir di pesan pembuka |
+| Percakapan | Baris permintaan di pesan pembuka |
 |---|---|
 | 1 | Kerjakan batch 2 sampai 5, laporkan per batch. |
 | 2 | Kerjakan batch 6 sampai 10, laporkan per batch. |
@@ -107,7 +114,7 @@ Pilot sebelumnya (Claude, batch 1 sampai 12) sudah dihapus dari versi terbaru re
 | ... | ... |
 | 8 | Kerjakan batch 36 sampai 40, laporkan per batch, lalu jalankan gabung. |
 
-* Setiap percakapan baru dimulai dengan menempel `PESAN_PEMBUKA_ANTIGRAVITY.md` lagi.
+* Setiap percakapan baru dimulai dengan pesan pembuka singkat (nama model dan batch).
 * Pembagian 5 batch per percakapan hanya patokan. Buka percakapan baru lebih cepat bila agen mulai melanggar aturan atau respons melambat.
 * Bila kuota habis di tengah batch, lanjutkan nanti dengan batch yang sama. Skrip hanya menyiapkan dokumen yang belum lolos.
 
@@ -151,7 +158,7 @@ Tumpukan yang sah: PLATFORM di dalam PELAKU dan NOMINAL di dalam MODUS. Tumpukan
 | Banyak dokumen gagal dengan kode validator sama | Berhenti dan laporkan kodenya. Jangan ubah panduan di tengah pilot |
 | Model berubah | Berhenti. Batch dengan model berbeda harus diulang |
 | `git push` ditolak | Jalankan `git pull`, lalu push lagi. Bila tetap gagal, laporkan |
-| Agen membuka `DRAF/` atau menampilkan isi label | Hentikan percakapan, buka percakapan baru, tempel pesan pembuka lagi |
+| Agen membuka `DRAF/`, menampilkan isi label, atau menganotasi sendiri | Hentikan percakapan, pastikan `.agents/rules/ORKESTRATOR_ANOTASI.md` ada dan folder dipercaya, lalu buka percakapan baru |
 
 ---
 
@@ -170,7 +177,11 @@ Ambang KP-11 (Protokol 11.5): F1 penulis dan dosen per tipe ≥ 0,80 lulus, 0,67
 
 ---
 
-## 7. Larangan selama pilot
+## 7. Setelah pilot selesai
+
+Aturan `ORKESTRATOR_ANOTASI.md` aktif di setiap percakapan Antigravity di repo ini. Setelah batch 40 dan `gabung` selesai, ubah `trigger: always_on` menjadi `trigger: manual` (atau hapus berkasnya) supaya aturan ini tidak ikut berlaku untuk pekerjaan lain, misalnya eksperimen model.
+
+## 8. Larangan selama pilot
 
 1. Jangan mengubah panduan, templat, skrip, atau `.agents/` tanpa menaikkan versi dan mengulang seluruh putaran.
 2. Jangan memperbaiki JSON sub-agen dengan tangan dan jangan mengulang dokumen lebih dari sekali.
@@ -178,7 +189,7 @@ Ambang KP-11 (Protokol 11.5): F1 penulis dan dosen per tipe ≥ 0,80 lulus, 0,67
 4. Jangan mengubah ambang KP-11 setelah F1 pertama terlihat.
 5. Jangan menyebut dokumen sebagai "korban"; gunakan "kandidat korban" sampai pelabelan V/W/T/O selesai.
 
-## 8. Daftar periksa
+## 9. Daftar periksa
 
 - [ ] Git dan Python terpasang, repo terbaru di komputer
 - [ ] Identitas Git: Muhammad Alif Qadri, alifqadry@gmail.com
@@ -186,6 +197,7 @@ Ambang KP-11 (Protokol 11.5): F1 penulis dan dosen per tipe ≥ 0,80 lulus, 0,67
 - [ ] Project ANOTASI PILOT dibuat, hanya folder repo, folder dipercaya
 - [ ] Batch 1 lolos cek 3.1
 - [ ] Batch 2 sampai 40 selesai
+- [ ] Aturan `ORKESTRATOR_ANOTASI.md` diubah ke `manual` setelah pilot
 - [ ] `gabung` dijalankan, `RINGKASAN_GABUNG.json` diperiksa
 - [ ] KP-11 dikonfirmasi dosen, KP-12 dipilih
 - [ ] Label ganda 150 dokumen selesai
