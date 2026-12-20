@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:d15b84bb-a181-4fe0-b824-41002b2b1196",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 26,
+   "akhir": 33,
+   "teks": "voucher",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Voucher disebut sebagai promo yang ditawarkan, tetapi tidak jelas apakah dibeli atau dipesan secara terpisah."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 46,
+   "akhir": 66,
+   "teks": "ada potongan lumayan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Iming-iming potongan harga, tetapi bisa juga hanya deskripsi promo dan bukan cara pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,120 @@
+{
+ "doc_id": "playstore:d822cbc2-0a45-49b6-83c4-4fdc67d3e82e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 48,
+   "akhir": 55,
+   "teks": "tik tok",
+   "varian": "SPASI",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 76,
+   "akhir": 83,
+   "teks": "tik tok",
+   "varian": "SPASI",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 115,
+   "akhir": 118,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 142,
+   "akhir": 145,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 159,
+   "akhir": 162,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 209,
+   "akhir": 212,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 314,
+   "akhir": 321,
+   "teks": "tik tok",
+   "varian": "SPASI",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 341,
+   "akhir": 344,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 370,
+   "akhir": 373,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 436,
+   "akhir": 439,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

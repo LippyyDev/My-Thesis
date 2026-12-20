@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:94d7bcbf-1626-441d-8b9d-4438162cb9b4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 67,
+   "akhir": 75,
+   "teks": "penjahat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penjahat disebut sebagai pihak yang dilindungi platform, kemungkinan menunjuk pelaku penipuan tetapi tidak dinyatakan jelas."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

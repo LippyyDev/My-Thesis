@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:2104592049748263404",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 39,
+   "akhir": 50,
+   "teks": "gmitranesia",
+   "varian": "LAINNYA",
+   "kanonik": "gmitranesia",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Nama yang dikeluhkan ini bisa layanan digital (PLATFORM) atau pihak penipu (PELAKU); dipilih PLATFORM karena tampak sebagai nama layanan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 83,
+   "akhir": 97,
+   "teks": "suruh deposito",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 135,
+   "akhir": 139,
+   "teks": "tele",
+   "varian": "SINGKATAN",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

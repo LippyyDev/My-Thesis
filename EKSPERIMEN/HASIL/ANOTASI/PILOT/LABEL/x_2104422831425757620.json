@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:2104422831425757620",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 10,
+   "akhir": 17,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 51,
+   "akhir": 64,
+   "teks": "akun kosongan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Akun disertai penjelas kosongan yang mungkin menyebut jenis akun, tetapi jenisnya tidak pasti."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 207,
+   "akhir": 219,
+   "teks": "@gita14house",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Akun disebut di akhir setelah umpatan kepada pelaku, sehingga kemungkinan akun yang dituduh, tetapi tidak dinyatakan eksplisit."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

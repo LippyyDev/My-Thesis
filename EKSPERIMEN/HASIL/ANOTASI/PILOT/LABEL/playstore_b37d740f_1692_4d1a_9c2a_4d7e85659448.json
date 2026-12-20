@@ -1,0 +1,60 @@
+{
+ "doc_id": "playstore:b37d740f-1692-4d1a-9c2a-4d7e85659448",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 49,
+   "akhir": 65,
+   "teks": "bandar judi slot",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menyebut penipuan oleh bandar judi slot, tetapi tidak ada korban atau peristiwa penipuan yang jelas."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 195,
+   "akhir": 197,
+   "teks": "fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 218,
+   "akhir": 234,
+   "teks": "bandar asal cina",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bandar disebut mempromosikan judi online, belum jelas apakah dituduh menipu."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 377,
+   "akhir": 383,
+   "teks": "bandar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bandar disebut mengambil kekayaan, belum jelas apakah dituduh menipu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
