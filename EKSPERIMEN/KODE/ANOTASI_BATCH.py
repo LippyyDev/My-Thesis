@@ -142,7 +142,7 @@ def periksa(arg):
             status[did] = {"percobaan": n, "hasil": keputusan}
             log.write(json.dumps({
                 "waktu": datetime.datetime.now().isoformat(timespec="seconds"), "batch": arg.batch, "doc_id": did,
-                "percobaan": n, "hasil": keputusan, "model": arg.model, "antarmuka": "Claude desktop, sub-agen per dokumen",
+                "percobaan": n, "hasil": keputusan, "model": arg.model, "antarmuka": arg.antarmuka,
                 "tahap": TAHAP, "versi_panduan": versi, "sha256_panduan": sha(panduan), "sha256_templat": sha(templat),
                 "gagal": gagal, "peringatan": warn,
             }, ensure_ascii=False) + "\n")
@@ -192,6 +192,8 @@ def main():
     s1 = sub.add_parser("siapkan"); s1.add_argument("--batch", type=int, required=True)
     s2 = sub.add_parser("periksa"); s2.add_argument("--batch", type=int, required=True)
     s2.add_argument("--model", required=True, help="Nama model persis seperti tampil di Claude desktop")
+    s2.add_argument("--antarmuka", default="Claude desktop, sub-agen per dokumen",
+                    help="Antarmuka yang dipakai, dicatat ke LOG_PROSES.jsonl")
     sub.add_parser("gabung")
     arg = ap.parse_args()
     {"siapkan": siapkan, "periksa": periksa, "gabung": gabung}[arg.perintah](arg)
