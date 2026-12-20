@@ -33,10 +33,10 @@ Larangan: jangan memilih pilihan otomatis yang dapat berganti model sendiri (mis
 
 ### Perbandingan jalur
 
-| Hal | A. Antigravity | B. Gemini API |
+| Hal | A. Aplikasi Antigravity | B. Gemini API |
 |---|---|---|
 | Cara kerja | Agen orkestrator, satu sub-agen per dokumen | Skrip `ANOTASI_GEMINI_API.py`, satu panggilan API per dokumen |
-| Model tercatat persis | Hanya nama yang tampil; belum pasti sub-agen memakai model yang sama | Ya, API melaporkan versi model per panggilan |
+| Model tercatat persis | Hanya nama yang tampil; sub-agen mewarisi model orkestrator lewat `model: inherit` | Ya, API melaporkan versi model per panggilan |
 | Suhu dapat diatur | Tidak | Ya (bawaan 0) |
 | Biaya | Kuota paket Google AI | Bayar per token atau kuota gratis AI Studio (belum diperiksa) |
 | Kekuatan untuk bab metode | Sedang, sama seperti Claude desktop | **Paling kuat**, karena dapat diulang |
@@ -74,21 +74,29 @@ Minta di Project TESIS TERCINTA: "Catat perpindahan anotator ke Gemini di Protok
 
 ## 4. Jalur A: Antigravity
 
-### 4.1 Siapkan workspace (sekali)
+### 4.1 Siapkan project di aplikasi Antigravity (sekali)
 
-1. *Clone* repo ke komputer Anda dan buka foldernya di Antigravity.
-2. Tempel teks dari `ATURAN_ANTIGRAVITY.md` ke pengaturan aturan (*Rules*) workspace.
-3. Buka `PETUNJUK_ORKESTRATOR_ANTIGRAVITY.md`, ganti semua `<MODEL>` dengan nama model K2, lalu commit:
+Jalur ini memakai **aplikasi Antigravity**, bukan IDE atau CLI.
+
+1. *Clone* repo ke komputer Anda dan jalankan `git pull` supaya folder `.agents/agents/ANOTATOR_NER.md` ikut terunduh.
+2. Di aplikasi Antigravity, buat project baru, misalnya **ANOTASI PILOT GEMINI**, lalu tambahkan **hanya** folder repo itu.
+3. **Percayai folder** saat diminta (*workspace trust*). Selama folder masih *Restricted Mode*, sub-agen khusus seperti `ANOTATOR_NER` diblokir.
+4. Jangan memilih preset izin yang membuka akses ke seluruh komputer (misalnya *Turbo*). Akses cukup di folder repo.
+5. Buka `PETUNJUK_ORKESTRATOR_ANTIGRAVITY.md`, ganti semua `<MODEL>` dengan nama model K2, lalu commit:
    ```
    git add EKSPERIMEN/KONFIGURASI/ANOTASI/PETUNJUK_ORKESTRATOR_ANTIGRAVITY.md
    git commit -m "Petunjuk Antigravity: model <MODEL>"
    git push origin main
    ```
-4. Pilih model K2 di *model picker*. Jangan ganti sampai batch 40.
+6. Pilih model K2 di pemilih model (Ctrl + /). Jangan ganti sampai batch 40.
+
+**Kenapa ada sub-agen khusus.** Berkas `.agents/agents/ANOTATOR_NER.md` membatasi sub-agen hanya pada `read_file` dan `write_file`, mematikan perintah terminal (`commandExecutionPolicy: off`), membuang alat bawaan (`excludeDefaultComponents: true`), dan mewarisi model orkestrator (`model: inherit`). Dengan begitu penyimpangan seperti di batch 3 Claude (sub-agen memakai terminal) tidak bisa terjadi, dan model sub-agen sama dengan model yang Anda pilih.
+
+**Belum teruji:** nama alat `read_file` dan `write_file` diambil dari contoh di dokumentasi Antigravity; dokumentasinya memperingatkan bahwa nama alat yang salah dapat membuat sub-agen macet. Batch 1 adalah ujiannya.
 
 ### 4.2 Uji batch 1
 
-Ketik di Antigravity:
+Buka percakapan baru di project itu, tempel teks dari `ATURAN_ANTIGRAVITY.md`, lalu tambahkan di baris terakhir:
 
 > Kerjakan batch 1.
 
@@ -96,7 +104,7 @@ Periksa laporannya:
 
 | Cek | Harus |
 |---|---|
-| Sub-agen memakai model K2 | Disebut jelas; bila agen tidak dapat memastikan, **berhenti** dan pindah ke jalur B |
+| Sub-agen yang dipakai | `ANOTATOR_NER`, bukan sub-agen lain; bila tidak tersedia atau macet, **berhenti** dan pindah ke jalur B |
 | Commit | Atas nama Anda, tanpa Co-Authored-By |
 | Laporan | Hanya angka, kode validator, model, penyimpangan |
 | `LOG_PROSES.jsonl` | `model` = K2, `antarmuka` = "Antigravity, sub-agen per dokumen" |
@@ -104,7 +112,7 @@ Periksa laporannya:
 ### 4.3 Batch 2 sampai 40
 
 1. Ketik "Kerjakan batch 2 sampai 5, laporkan per batch".
-2. Buka percakapan baru sekitar setiap 5 batch.
+2. Buka percakapan baru sekitar setiap 5 batch, dan tempel lagi teks `ATURAN_ANTIGRAVITY.md` di awal.
 3. Setelah batch 40: "Jalankan gabung."
 
 ---
@@ -190,7 +198,7 @@ Format JSON sama persis dengan contoh di `ALUR_ANOTASI_PILOT.md`.
 - [ ] K1, K2, K3 diisi
 - [ ] Hasil Claude diarsipkan ke `PILOT_ARSIP_CLAUDE/`
 - [ ] Protokol 9.3 dan log diperbarui
-- [ ] Jalur A: aturan ditempel, `<MODEL>` diganti, batch 1 lolos cek 4.2
+- [ ] Jalur A: folder dipercaya, `<MODEL>` diganti, batch 1 lolos cek 4.2 dengan `ANOTATOR_NER`
 - [ ] Jalur B: kunci API diatur, uji kering lolos dan dihapus
 - [ ] Batch 1 sampai 40 selesai
 - [ ] `gabung` dijalankan

@@ -1,6 +1,6 @@
 # Petunjuk Orkestrator Anotasi Pilot (Antigravity, Gemini)
 
-Berkas ini dibaca oleh agen di Google Antigravity yang membuka folder repo `My-Thesis`. Agen itu disebut **orkestrator**: ia tidak menganotasi sendiri, melainkan menyiapkan tugas, menjalankan satu sub-agen per dokumen, memeriksa hasil dengan validator, dan menyimpan hasil ke repo.
+Berkas ini dibaca oleh agen di aplikasi Google Antigravity (bukan IDE atau CLI) yang project-nya memuat folder repo `My-Thesis`. Agen itu disebut **orkestrator**: ia tidak menganotasi sendiri, melainkan menyiapkan tugas, menjalankan satu sub-agen per dokumen, memeriksa hasil dengan validator, dan menyimpan hasil ke repo.
 
 Dasar: `DRAF/PANDUAN_ANOTASI/PROTOKOL_ANOTASI.md` Bagian 9.3. Isi berkas ini sama dengan `PETUNJUK_ORKESTRATOR.md` kecuali bagian antarmuka dan model.
 
@@ -11,7 +11,7 @@ Dasar: `DRAF/PANDUAN_ANOTASI/PROTOKOL_ANOTASI.md` Bagian 9.3. Isi berkas ini sam
 3. **Jangan menganotasi sendiri dan jangan memperbaiki JSON sub-agen dengan tangan.** Hasil yang gagal validasi diulang lewat sub-agen baru, bukan dibetulkan.
 4. **Jangan menganalisis atau meringkas isi label.**
 5. **Jangan mengubah panduan, templat, atau skrip.** Bila ada yang perlu diubah, berhenti dan laporkan ke penulis.
-6. **Model:** orkestrator dan setiap sub-agen memakai model yang sama, yaitu `<MODEL>` (diisi penulis). Bila model sub-agen tidak dapat dipilih atau tidak dapat dipastikan, **berhenti dan laporkan**. Jangan memakai sub-agen bawaan dengan model lain.
+6. **Model:** orkestrator memakai `<MODEL>` (diisi penulis), dan sub-agen `ANOTATOR_NER` mewarisinya (`model: inherit`). Jangan mengganti model di tengah batch.
 
 ## Persiapan sekali
 
@@ -32,13 +32,12 @@ Setiap commit wajib atas nama Muhammad Alif Qadri <alifqadry@gmail.com> dan **ta
    ```
    Keluarannya berupa daftar baris `doc_id <TAB> berkas_tugas <TAB> berkas_keluaran`.
 
-2. Untuk **setiap** baris, jalankan **satu sub-agen baru** dengan model `<MODEL>` dan perintah persis berikut, mengganti dua path:
+2. Untuk **setiap** baris, panggil **satu sub-agen baru** `ANOTATOR_NER` (berkas `.agents/agents/ANOTATOR_NER.md`) dengan `invoke_subagent`, mode workspace `inherit`, dan pesan pembuka persis berikut, mengganti dua path:
    ```
-   Baca berkas <berkas_tugas> dan kerjakan instruksi di dalamnya.
-   Tulis jawabanmu, berupa satu objek JSON saja, ke berkas <berkas_keluaran>.
-   Jangan membaca, mencari, atau membuka berkas lain apa pun, dan jangan menjalankan perintah terminal.
+   Berkas tugas: <berkas_tugas>
+   Berkas keluaran: <berkas_keluaran>
    ```
-   Paling banyak 5 sub-agen berjalan bersamaan. Satu sub-agen hanya untuk satu dokumen.
+   Sub-agen itu hanya punya alat `read_file` dan `write_file`, tidak dapat menjalankan perintah terminal, dan memakai model yang sama denganmu (`model: inherit`). **Jangan** memakai sub-agen lain atau `define_subagent`. Bila `ANOTATOR_NER` tidak tersedia (misalnya folder belum dipercaya atau *Restricted Mode*), berhenti dan laporkan. Paling banyak 5 sub-agen berjalan bersamaan. Satu sub-agen hanya untuk satu dokumen.
 
 3. Periksa dan simpan:
    ```
