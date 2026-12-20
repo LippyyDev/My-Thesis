@@ -1,0 +1,111 @@
+{
+ "doc_id": "playstore:c4593d46-c3a6-4cf4-b330-393fa1457f5c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 42,
+   "akhir": 51,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 104,
+   "akhir": 111,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 190,
+   "akhir": 197,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 216,
+   "akhir": 225,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 275,
+   "akhir": 284,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 332,
+   "akhir": 339,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 396,
+   "akhir": 403,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 429,
+   "akhir": 435,
+   "teks": "kulkas",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 439,
+   "akhir": 467,
+   "teks": "datang malah gantungan kunci",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Barang pengganti yang diterima bisa dibaca sebagai perbuatan inti penipuan, tetapi bisa juga hanya akibat di sisi korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

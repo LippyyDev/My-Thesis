@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2068707193810260284",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 932,
+   "akhir": 943,
+   "teks": "orang licik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dituduh memfitnah dan mengadu domba penulis, namun bukan penipuan uang, akun, atau data secara jelas."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": "Teks curhat pribadi, bukan penipuan online; kata orang tanpa penjelas dan orang yang... tidak ditandai.",
+ "peringatan_validator": []
+}

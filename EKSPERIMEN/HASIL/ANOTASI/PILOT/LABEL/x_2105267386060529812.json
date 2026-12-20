@@ -1,0 +1,35 @@
+{
+ "doc_id": "x:2105267386060529812",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 85,
+   "akhir": 96,
+   "teks": "seller scam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 112,
+   "akhir": 114,
+   "teks": "go",
+   "varian": "SINGKATAN",
+   "kanonik": "Gojek",
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'go' setelah 'admin' mungkin menunjuk layanan Gojek atau GoPay, tetapi bisa juga bukan nama layanan; teks tidak memastikan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

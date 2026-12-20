@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:1985685512393539786",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 269,
+   "akhir": 278,
+   "teks": "jasa joki",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Jasa joki disebut sebagai jasa yang dipesan dalam peristiwa penipuan, tetapi tidak jelas apakah ia dipesan atau hanya nama jenis penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 279,
+   "akhir": 291,
+   "teks": "bayar duluan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan bayar di muka tampak sebagai cara penipuan, tetapi dapat juga hanya label jenis kasus."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
