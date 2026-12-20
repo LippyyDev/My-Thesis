@@ -1,4 +1,4 @@
-"""Pengatur batch anotasi AI lewat sub-agen Claude desktop (PROTOKOL 9.3).
+"""Pengatur batch anotasi AI lewat sub-agen per dokumen di aplikasi Antigravity (PROTOKOL 9.3).
 
 Dua perintah:
 
@@ -12,7 +12,7 @@ Dua perintah:
            yang lolos ke HASIL/ANOTASI/PILOT/LABEL/, dan mencatat proses ke LOG_PROSES.jsonl.
            Dokumen yang gagal pada percobaan pertama didaftar untuk diulang sekali; yang gagal
            lagi ditandai GAGAL_FINAL untuk diperiksa manusia dari awal.
-             python KODE/ANOTASI_BATCH.py periksa --batch 1 --model "Claude Opus 5.5"
+             python KODE/ANOTASI_BATCH.py periksa --batch 1 --model "NAMA MODEL"
 
   gabung   Menggabungkan semua label LOLOS menjadi satu berkas JSON Lines, satu baris per
            dokumen, urut batch lalu urutan dokumen di batch. Dokumen GAGAL_FINAL dan yang
@@ -191,8 +191,8 @@ def main():
     sub = ap.add_subparsers(dest="perintah", required=True)
     s1 = sub.add_parser("siapkan"); s1.add_argument("--batch", type=int, required=True)
     s2 = sub.add_parser("periksa"); s2.add_argument("--batch", type=int, required=True)
-    s2.add_argument("--model", required=True, help="Nama model persis seperti tampil di Claude desktop")
-    s2.add_argument("--antarmuka", default="Claude desktop, sub-agen per dokumen",
+    s2.add_argument("--model", required=True, help="Nama model persis seperti tampil di pemilih model")
+    s2.add_argument("--antarmuka", default="Aplikasi Antigravity, sub-agen ANOTATOR_NER per dokumen",
                     help="Antarmuka yang dipakai, dicatat ke LOG_PROSES.jsonl")
     sub.add_parser("gabung")
     arg = ap.parse_args()
