@@ -1,0 +1,65 @@
+{
+ "doc_id": "playstore:91810a9b-6637-4067-8f11-ae3945e14e81",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 72,
+   "akhir": 78,
+   "teks": "gadget",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Gadget cukup luas sebagai kategori barang dan hanya dilihat daftar harganya tanpa transaksi, sehingga statusnya sebagai OBJEK perlu diperiksa manusia."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 303,
+   "akhir": 322,
+   "teks": "nomor tidak dikenal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merujuk pada penelepon yang mengaku menawarkan promo dan mengganggu penulis, tetapi berinti kata nomor dan konteksnya bisa berupa spam telemarketing biasa."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 342,
+   "akhir": 371,
+   "teks": "menawarkan promo dari AKULAKU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa tawaran ini memuat PLATFORM di dalamnya pada tahap PILOT dan konteksnya meragukan apakah merupakan dalih penipuan atau sekadar spam promosi."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 364,
+   "akhir": 371,
+   "teks": "AKULAKU",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM ini bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

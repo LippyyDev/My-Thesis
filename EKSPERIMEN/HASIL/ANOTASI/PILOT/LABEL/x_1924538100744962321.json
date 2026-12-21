@@ -1,0 +1,132 @@
+{
+ "doc_id": "x:1924538100744962321",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 151,
+   "akhir": 156,
+   "teks": "motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 165,
+   "akhir": 169,
+   "teks": "maps",
+   "varian": "SINGKATAN",
+   "kanonik": "Google Maps",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada layanan Google Maps namun ditulis singkat tanpa nama merek sehingga berpotensi dianggap kata umum."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 215,
+   "akhir": 223,
+   "teks": "minta dp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klausa syarat 'baru motornya dikirim' dipisahkan setelah kata penghubung 'baru' untuk mengambil rentang terpendek."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 229,
+   "akhir": 237,
+   "teks": "motornya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 263,
+   "akhir": 276,
+   "teks": "uang asuransi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan dalih pungutan lanjutan pelaku dengan kata kerja 'minta' yang dilesapkan dari klausa sebelumnya."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 344,
+   "akhir": 349,
+   "teks": "motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut dalam pengalaman sewa sebelumnya secara umum, bukan objek spesifik pada transaksi penipuan utama."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 409,
+   "akhir": 427,
+   "teks": "minta uang auransi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 433,
+   "akhir": 455,
+   "teks": "dimintai uang alat gps",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 514,
+   "akhir": 537,
+   "teks": "nomornya tdk aktif lagi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyatakan pelaku memutus kontak setelah transaksi, namun berbentuk keadaan nomor sehingga meragukan sebagai MODUS."
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 619,
+   "akhir": 623,
+   "teks": "maps",
+   "varian": "SINGKATAN",
+   "kanonik": "Google Maps",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada layanan Google Maps namun ditulis singkat tanpa nama merek sehingga berpotensi dianggap kata umum."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

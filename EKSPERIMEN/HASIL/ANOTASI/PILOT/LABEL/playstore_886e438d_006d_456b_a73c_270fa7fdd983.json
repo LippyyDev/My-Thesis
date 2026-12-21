@@ -1,0 +1,85 @@
+{
+ "doc_id": "playstore:886e438d-006d-456b-a73c-270fa7fdd983",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 15,
+   "akhir": 19,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 33,
+   "akhir": 43,
+   "teks": "orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa orang dengan penjelas lain menunjuk pihak peretas, namun masih bersifat umum sehingga meragukan apakah termasuk PELAKU."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 44,
+   "akhir": 65,
+   "teks": "no hp saya di gunakan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Menyebut perbuatan penyalahgunaan nomor HP, tetapi tidak memuat cara secara lengkap karena berhenti sebelum pelaku dan kata penghubung untuk."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 66,
+   "akhir": 76,
+   "teks": "orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa orang dengan penjelas lain menunjuk pihak yang menyalahgunakan nomor HP, namun masih bersifat umum sehingga meragukan apakah termasuk PELAKU."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 90,
+   "akhir": 94,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 101,
+   "akhir": 106,
+   "teks": "DN/id",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Disebut sebagai penipu dalam teks sehingga ditandai PELAKU, namun berpotensi merupakan singkatan atau nama layanan digital (PLATFORM)."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

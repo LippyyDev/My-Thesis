@@ -1,0 +1,78 @@
+{
+ "doc_id": "playstore:d2a76f4a-90d9-4189-8df9-13550c709c7d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 19,
+   "akhir": 35,
+   "teks": "customer service",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 42,
+   "akhir": 49,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 54,
+   "akhir": 77,
+   "teks": "disuruh bayar transaksi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 106,
+   "akhir": 113,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 164,
+   "akhir": 169,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pulsa merupakan barang pada transaksi tambahan akibat penipuan, namun tidak dipesan atau diniatkan oleh penulis sehingga agak ragu pada uji ketiga OBJEK."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 170,
+   "akhir": 180,
+   "teks": "toko pedia",
+   "varian": "SPASI",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

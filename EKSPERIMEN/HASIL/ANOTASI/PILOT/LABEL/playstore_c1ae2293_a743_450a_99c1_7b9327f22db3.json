@@ -1,0 +1,111 @@
+{
+ "doc_id": "playstore:c1ae2293-a743-450a-99c1-7b9327f22db3",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 36,
+   "akhir": 43,
+   "teks": "pelapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa 'pelapak Tokopedia' berpola peran diikuti nama platform, tetapi merujuk penjual di platform dan bukan persona penyamaran sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 44,
+   "akhir": 53,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 100,
+   "akhir": 104,
+   "teks": "15jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 117,
+   "akhir": 128,
+   "teks": "Gopay later",
+   "varian": "BAKU",
+   "kanonik": "GoPay Later",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 145,
+   "teks": "tiktok later",
+   "varian": "LAINNYA",
+   "kanonik": "TikTok PayLater",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 147,
+   "akhir": 154,
+   "teks": "pelapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 213,
+   "akhir": 222,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 359,
+   "akhir": 368,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 460,
+   "akhir": 466,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

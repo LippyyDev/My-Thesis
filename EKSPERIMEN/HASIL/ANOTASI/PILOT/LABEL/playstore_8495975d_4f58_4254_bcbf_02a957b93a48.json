@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:8495975d-4f58-4254-bcbf-02a957b93a48",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 51,
+   "akhir": 59,
+   "teks": "link aja",
+   "varian": "SPASI",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 129,
+   "akhir": 136,
+   "teks": "2830000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa Rp dan tanpa titik pemisah ribuan, namun konteks saldo ditarik jelas menunjukkan jumlah uang."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 145,
+   "akhir": 149,
+   "teks": "3400",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa Rp dan tanpa titik pemisah ribuan, namun konteks saldo akhir jelas menunjukkan jumlah uang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

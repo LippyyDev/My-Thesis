@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:1878969177849176248",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 44,
+   "akhir": 53,
+   "teks": "baim wong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 97,
+   "akhir": 114,
+   "teks": "dapet hadiah uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 125,
+   "akhir": 142,
+   "teks": "disuruh tf sekian",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 149,
+   "akhir": 172,
+   "teks": "dibalikin berkali lipat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'nanti' di depan atau penggabungan dengan 'disuruh tf sekian' mungkin dipertimbangkan, sehingga dipilih rentang terpendek yang masih bermakna sebagai janji palsu."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 186,
+   "akhir": 197,
+   "teks": "biaya tfnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini muncul setelah kata penghubung 'buat', namun juga berfungsi sebagai dalih alasan palsu pelaku untuk meminta transfer."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

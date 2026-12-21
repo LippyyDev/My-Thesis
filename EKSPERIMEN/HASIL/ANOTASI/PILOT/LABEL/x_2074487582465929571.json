@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:2074487582465929571",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 86,
+   "akhir": 92,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada penipu secara umum dalam saran, bukan pelaku spesifik pada suatu peristiwa."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 139,
+   "akhir": 145,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 150,
+   "akhir": 172,
+   "teks": "pakai norek orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menggunakan rekening orang lain merupakan cara pelaku menyamarkan identitas atau memindahkan uang, tetapi bukan tipu daya langsung terhadap korban."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 402,
+   "akhir": 413,
+   "teks": "Google Lens",
+   "varian": "BAKU",
+   "kanonik": "Google Lens",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Google Lens adalah nama layanan digital, tetapi disebut sebagai alat bantu pengecekan foto, bukan tempat kejadian, saluran kontak, sarana pembayaran, pihak yang dicatut, atau pihak yang dikeluhkan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
