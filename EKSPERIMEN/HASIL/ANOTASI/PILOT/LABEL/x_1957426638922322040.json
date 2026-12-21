@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1957426638922322040",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 26,
+   "akhir": 35,
+   "teks": "love scam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut jenis modus penipuan spesifik (asmara), tetapi muncul sebagai nama peristiwa setelah kata kena sehingga meragukan apakah termasuk MODUS atau pernyataan umum seperti kena scam."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

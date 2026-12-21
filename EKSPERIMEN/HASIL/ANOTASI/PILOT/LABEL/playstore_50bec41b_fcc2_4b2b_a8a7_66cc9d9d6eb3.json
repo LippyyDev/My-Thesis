@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:50bec41b-fcc2-4b2b-a8a7-66cc9d9d6eb3",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 16,
+   "akhir": 30,
+   "teks": "penjual penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 34,
+   "akhir": 44,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 56,
+   "akhir": 70,
+   "teks": "master rem KTC",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 74,
+   "akhir": 99,
+   "teks": "di kirim sampah abal abal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan pelaku mengirim barang pengganti abal-abal, namun batasannya dengan deskripsi barang pengganti yang tidak ditandai perlu diverifikasi."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 261,
+   "akhir": 271,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:f2b498cc-6d3a-4f01-b35b-aa3a46425c61",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 45,
+   "akhir": 61,
+   "teks": "hp iPhone 15 pro",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 82,
+   "akhir": 86,
+   "teks": "500k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

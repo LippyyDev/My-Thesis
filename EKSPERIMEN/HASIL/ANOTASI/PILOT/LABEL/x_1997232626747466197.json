@@ -1,0 +1,108 @@
+{
+ "doc_id": "x:1997232626747466197",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 25,
+   "akhir": 36,
+   "teks": "kos kost an",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut jenis sewa tempat tinggal yang dipesan dalam peristiwa, namun batas antara objek sewa dan tema penipuan masih agak kabur."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 79,
+   "akhir": 90,
+   "teks": "18590470110",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 96,
+   "akhir": 100,
+   "teks": "Saqu",
+   "varian": "BAKU",
+   "kanonik": "Saqu",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata jenis 'Bank' di depan nama dikeluarkan sesuai aturan, tetapi merek ini lazim disebut utuh bersama kata tersebut."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 111,
+   "akhir": 123,
+   "teks": "Budi Permata",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 131,
+   "akhir": 133,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 138,
+   "akhir": 151,
+   "teks": "0864813873206",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 170,
+   "akhir": 179,
+   "teks": "komplotan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata ini menyebut peran kelompok pelaku tetapi dipakai sebagai predikat dugaan dengan kata 'Mungkin'."
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 185,
+   "akhir": 197,
+   "teks": "082979196101",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penulis hanya menduga nomor telepon ini bagian dari komplotan dengan kata 'Mungkin', belum memastikan keterlibatannya."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening dan nomor telepon yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

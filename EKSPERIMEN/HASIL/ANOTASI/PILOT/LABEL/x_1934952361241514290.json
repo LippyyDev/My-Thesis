@@ -1,0 +1,113 @@
+{
+ "doc_id": "x:1934952361241514290",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 34,
+   "akhir": 40,
+   "teks": "zevisa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata jenis 'go' merupakan bagian nama diri pelaku atau dikeluarkan seperti kata 'toko'."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 73,
+   "akhir": 83,
+   "teks": "album mark",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 96,
+   "akhir": 100,
+   "teks": "fifi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 101,
+   "akhir": 121,
+   "teks": "tagih uang pelunasan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah frasa 'ke anak GOnya' perlu disertakan dalam rentang modus."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 142,
+   "akhir": 160,
+   "teks": "tidak dia bayarkan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah frasa 'ke aku' perlu disertakan dalam rentang modus."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 204,
+   "akhir": 215,
+   "teks": "RF POB mark",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang dalih memuat OBJEK di dalamnya pada tahap PILOT, dan ragu apakah klausa 'yang kena scam' ikut masuk rentang."
+  },
+  {
+   "id": "e7",
+   "tipe": "OBJEK",
+   "mulai": 207,
+   "akhir": 215,
+   "teks": "POB mark",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 239,
+   "akhir": 245,
+   "teks": "ZEVISA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata jenis 'GO' merupakan bagian nama diri pelaku atau dikeluarkan seperti kata 'toko'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e7 (OBJEK) di dalam e6 (MODUS) bukan pola yang diizinkan"
+ ]
+}

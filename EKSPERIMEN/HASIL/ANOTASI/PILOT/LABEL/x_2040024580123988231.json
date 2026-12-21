@@ -1,0 +1,95 @@
+{
+ "doc_id": "x:2040024580123988231",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 45,
+   "akhir": 47,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 72,
+   "akhir": 82,
+   "teks": "Shopee pay",
+   "varian": "SPASI",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 109,
+   "akhir": 111,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 129,
+   "akhir": 141,
+   "teks": "mau di bobol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah batas awal dalih menyertakan frasa akun gw sebelum tanda kutip atau cukup dimulai dari mau di bobol."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 143,
+   "akhir": 159,
+   "teks": "harap hubungi wa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT sehingga ditandai tanpa pemotongan."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 157,
+   "akhir": 159,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT di luar dua pola tumpukan baku."
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 246,
+   "akhir": 250,
+   "teks": "10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

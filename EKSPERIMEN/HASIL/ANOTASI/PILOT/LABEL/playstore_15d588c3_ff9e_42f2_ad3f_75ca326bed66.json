@@ -1,0 +1,50 @@
+{
+ "doc_id": "playstore:15d588c3-ff9e-42f2-ad3f-75ca326bed66",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 11,
+   "akhir": 14,
+   "teks": "WDP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "WDP tampak sebagai item/voucher digital spesifik yang dijanjikan dan ditukar dengan kode, namun singkatannya tidak dijelaskan di teks dan diperoleh sebagai hadiah."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 28,
+   "teks": "gift arena",
+   "varian": "BAKU",
+   "kanonik": "Gift Arena",
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tidak pasti apakah 'gift arena' (atau seluruh frasa 'gift arena Ruby') merupakan nama aplikasi/layanan digital atau hanya nama fitur/acara di dalam aplikasi."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 51,
+   "akhir": 83,
+   "teks": "codenya malah GK bisa/kadaluarsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menggambarkan inti penipuan berupa kode hadiah yang tidak berlaku/kadaluarsa, namun berbentuk keadaan saat penukaran oleh pengguna, bukan tindakan atau dalih pelaku secara eksplisit."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

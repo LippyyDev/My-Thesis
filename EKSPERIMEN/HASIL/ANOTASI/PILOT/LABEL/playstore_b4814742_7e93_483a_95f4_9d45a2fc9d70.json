@@ -1,0 +1,78 @@
+{
+ "doc_id": "playstore:b4814742-7e93-483a-95f4-9d45a2fc9d70",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 53,
+   "akhir": 64,
+   "teks": "akun penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 151,
+   "akhir": 161,
+   "teks": "akun palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merujuk pada akun penjual yang dilaporkan sebagai pelaku, tetapi menggunakan sifat akun alih-alih kata peran pelaku secara langsung."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 235,
+   "akhir": 244,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 343,
+   "akhir": 354,
+   "teks": "gak dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 359,
+   "akhir": 369,
+   "teks": "penjualnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 444,
+   "akhir": 453,
+   "teks": "BUKALAPAK",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

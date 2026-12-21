@@ -1,0 +1,128 @@
+{
+ "doc_id": "playstore:220f85e9-4b20-4943-bf02-38dae9d8156a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 42,
+   "akhir": 48,
+   "teks": "blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 79,
+   "akhir": 84,
+   "teks": "Gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 85,
+   "akhir": 93,
+   "teks": "link aja",
+   "varian": "SPASI",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 119,
+   "akhir": 125,
+   "teks": "Blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 292,
+   "akhir": 305,
+   "teks": "topup e-money",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Perbuatan pelaku memindahkan dana setelah peretasan akun berpotensi menjadi MODUS dan memuat OBJEK pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 298,
+   "akhir": 305,
+   "teks": "e-money",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Istilah e-money ambigu antara produk isi ulang yang dibeli (OBJEK) dan istilah uang elektronik umum, serta bertumpuk di dalam MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 325,
+   "akhir": 330,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 359,
+   "akhir": 365,
+   "teks": "blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 372,
+   "akhir": 378,
+   "teks": "Blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 387,
+   "akhir": 392,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (OBJEK) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

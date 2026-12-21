@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2065384810634486049",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 115,
+   "akhir": 128,
+   "teks": "nyantumin ktp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek sebagai perbuatan pelaku memperdaya korban, namun masih ragu apakah klausa relatif penjelas KTP perlu disertakan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
