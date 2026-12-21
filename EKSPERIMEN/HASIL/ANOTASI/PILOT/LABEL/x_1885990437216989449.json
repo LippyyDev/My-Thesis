@@ -1,0 +1,49 @@
+{
+ "doc_id": "x:1885990437216989449",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 271,
+   "akhir": 291,
+   "teks": "berangkat ke Jakarta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Berhenti sebelum kata penghubung 'utk' sesuai aturan 3.4 butir 2, meskipun 'utk bertemu dgn Jokowi' merupakan kelanjutan makna dalih."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 413,
+   "akhir": 414,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 542,
+   "akhir": 553,
+   "teks": "mafia tanah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut secara spekulatif ('sepertinya') sebagai pihak yang bermain dalam kasus lahan, belum tentu langsung merujuk pada pelaku penipuan uang."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat sebutan akun media sosial yang belum disamarkan menjadi format pseudonim.",
+ "peringatan_validator": []
+}

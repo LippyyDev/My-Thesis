@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:593715fc-015e-4fff-b4f5-72b192047d29",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 30,
+   "akhir": 39,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

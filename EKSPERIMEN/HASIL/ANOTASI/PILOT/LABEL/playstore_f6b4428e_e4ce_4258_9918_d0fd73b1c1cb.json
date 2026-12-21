@@ -1,0 +1,99 @@
+{
+ "doc_id": "playstore:f6b4428e-e4ce-4258-9918-d0fd73b1c1cb",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 76,
+   "akhir": 90,
+   "teks": "oknum penipuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 215,
+   "akhir": 240,
+   "teks": "email dengan logo akulaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa ini merujuk sarana tipuan berupa email berlogo platform dan menumpuk PLATFORM di dalam MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 233,
+   "akhir": 240,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 266,
+   "akhir": 297,
+   "teks": "akulaku sdang terjadi maintance",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "MODUS memuat PLATFORM di dalamnya tanpa dipotong pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 266,
+   "akhir": 273,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 302,
+   "akhir": 321,
+   "teks": "trjadi doble tgihan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 487,
+   "akhir": 500,
+   "teks": "oknum penipua",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan",
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

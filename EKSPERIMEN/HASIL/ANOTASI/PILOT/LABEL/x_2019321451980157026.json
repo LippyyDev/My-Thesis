@@ -1,0 +1,115 @@
+{
+ "doc_id": "x:2019321451980157026",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 6,
+   "akhir": 12,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 32,
+   "akhir": 46,
+   "teks": "makanan kucing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 50,
+   "akhir": 56,
+   "teks": "tokped",
+   "varian": "SINGKATAN",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 62,
+   "akhir": 67,
+   "teks": "paxel",
+   "varian": "BAKU",
+   "kanonik": "Paxel",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Paxel adalah layanan pengiriman berbasis aplikasi digital, namun kategori logistik/ekspedisi belum tercantum eksplisit pada tabel contoh PLATFORM."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 99,
+   "akhir": 104,
+   "teks": "paxel",
+   "varian": "BAKU",
+   "kanonik": "Paxel",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Jika Paxel digolongkan sebagai PLATFORM maka berlaku aturan persona nama platform saja, tetapi jika bukan layanan digital maka dapat menjadi PELAKU sebagai institusi yang dicatut."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 112,
+   "akhir": 129,
+   "teks": "orderanku ketuker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 141,
+   "akhir": 158,
+   "teks": "mau tf ganti rugi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek dalam target 2 sampai 5 kata, meskipun frasa preposisional 'ke rekening' sebelum 'tapi' berpotensi masuk batas akhir."
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 180,
+   "akhir": 199,
+   "teks": "MINTA QR KODE BAYAR",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 205,
+   "akhir": 208,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

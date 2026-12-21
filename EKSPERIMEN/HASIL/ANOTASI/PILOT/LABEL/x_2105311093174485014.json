@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:2105311093174485014",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 84,
+   "akhir": 100,
+   "teks": "NAWARIN POSISI A",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'LOKER' sebelum 'NAWARIN' ikut masuk rentang MODUS, sehingga diambil rentang terpendek yang masih memenuhi definisi."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 107,
+   "akhir": 128,
+   "teks": "DIKASI TUGAS POSISI B",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 151,
+   "akhir": 153,
+   "teks": "PT",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "'PT' merupakan kata jenis umum tanpa nama diri, tetapi merujuk pada pihak penyelenggara lowongan yang disebut sebagai penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

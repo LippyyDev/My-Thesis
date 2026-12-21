@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:1f58ea4d-90ed-49a6-b51d-f04b4222b9dd",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 8,
+   "akhir": 15,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 31,
+   "akhir": 42,
+   "teks": "tagihan PLN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah tagihan PLN termasuk OBJEK karena berbentuk tagihan utilitas, meski disebut sebagai sesuatu yang tidak pernah dipesan."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 43,
+   "akhir": 49,
+   "teks": "50.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

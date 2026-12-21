@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:3a8215bd-729e-4e2f-beba-1a462d5fa52d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 24,
+   "akhir": 34,
+   "teks": "caroullsel",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 113,
+   "akhir": 120,
+   "teks": "pembeli",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata pembeli muncul dalam pernyataan normatif sehingga belum pasti menunjuk langsung pada pelaku."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 171,
+   "akhir": 191,
+   "teks": "di suruh setor tunai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

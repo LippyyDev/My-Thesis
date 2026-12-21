@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:0ed21d03-e6db-423f-8751-46faf0999828",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "Penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata Penipu berdiri sendiri di awal kalimat sehingga ragu apakah menunjuk pihak pelaku atau hanya predikat tuduhan terhadap aplikasi yang diulas."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

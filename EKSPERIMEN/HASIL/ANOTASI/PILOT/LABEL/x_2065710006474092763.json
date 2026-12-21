@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2065710006474092763",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 213,
+   "akhir": 219,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada penjual secara generik dalam peringatan umum agar tidak tertipu, bukan pelaku spesifik dalam kejadian aktual."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

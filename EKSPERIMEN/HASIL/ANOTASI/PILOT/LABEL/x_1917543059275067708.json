@@ -1,0 +1,156 @@
+{
+ "doc_id": "x:1917543059275067708",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 28,
+   "akhir": 37,
+   "teks": "tiket ots",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 69,
+   "akhir": 75,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 108,
+   "akhir": 111,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 112,
+   "akhir": 122,
+   "teks": "0930055167",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 127,
+   "akhir": 140,
+   "teks": "Dinda Santoso",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 166,
+   "akhir": 171,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 172,
+   "akhir": 180,
+   "teks": "bapaknya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pelaku menggunakan sapaan umum, bukan peran atau nama spesifik."
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 185,
+   "akhir": 199,
+   "teks": "ngeburu-buruin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan mendesak korban sebagai taktik pelaku, tetapi hanya berupa satu kata kerja."
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 212,
+   "akhir": 223,
+   "teks": "tiket ordal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "SAMA_RENTANG"
+   ],
+   "alasan": "Berfungsi sekaligus sebagai dalih palsu pelaku setelah kata isyarat dan jenis barang yang ditawarkan."
+  },
+  {
+   "id": "e10",
+   "tipe": "OBJEK",
+   "mulai": 212,
+   "akhir": 223,
+   "teks": "tiket ordal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "SAMA_RENTANG"
+   ],
+   "alasan": "Berfungsi sekaligus sebagai jenis tiket yang ditawarkan dan dalih palsu pelaku."
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 251,
+   "akhir": 259,
+   "teks": "bapaknya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pelaku menggunakan sapaan umum, bukan peran atau nama spesifik."
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 260,
+   "akhir": 273,
+   "teks": "bawa wb palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening dan nama yang tampak belum disamarkan.",
+ "peringatan_validator": [
+  "V6: e9 dan e10 rentang identik"
+ ]
+}

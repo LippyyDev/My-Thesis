@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:1931472558307815799",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 34,
+   "akhir": 46,
+   "teks": "fake account",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa 'dari instagram' menunjukkan asal platform alih-alih persona resmi, sehingga diambil rentang terpendek 'fake account' meski pola penghubung 'dari' mirip pola tumpukan Bagian 4.1."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 52,
+   "akhir": 61,
+   "teks": "instagram",
+   "varian": "BAKU",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 97,
+   "akhir": 99,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 104,
+   "akhir": 106,
+   "teks": "tt",
+   "varian": "SINGKATAN",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 112,
+   "akhir": 117,
+   "teks": "tweet",
+   "varian": "LAINNYA",
+   "kanonik": "X",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'tweet' dipakai penulis sejajar dengan 'ig' dan 'tt' untuk merujuk platform Twitter/X, tetapi bentuk aslinya merujuk unggahan, bukan nama resmi platform."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

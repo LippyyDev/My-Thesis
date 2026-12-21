@@ -1,0 +1,51 @@
+{
+ "doc_id": "x:1927877725311881318",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 160,
+   "akhir": 172,
+   "teks": "penjual ipad",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa nomina pelaku memuat entitas OBJEK di dalamnya sehingga bertumpuk di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 168,
+   "akhir": 172,
+   "teks": "ipad",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Merek barang yang dijual dalam peristiwa penipuan ini berada di dalam rentang PELAKU sehingga bertumpuk di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 224,
+   "akhir": 233,
+   "teks": "sekian jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ungkapan jumlah uang memakai kata kabur 'sekian' yang diikuti satuan 'jt' sehingga keberadaannya sebagai NOMINAL perlu diverifikasi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (PELAKU) bukan pola yang diizinkan"
+ ]
+}

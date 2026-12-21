@@ -1,0 +1,407 @@
+{
+ "doc_id": "x:2088870644557795355",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 22,
+   "akhir": 29,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 36,
+   "akhir": 42,
+   "teks": "Alipay",
+   "varian": "BAKU",
+   "kanonik": "Alipay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 59,
+   "akhir": 61,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 62,
+   "akhir": 68,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 72,
+   "akhir": 88,
+   "teks": "+62 820-5682-056",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 101,
+   "akhir": 119,
+   "teks": "butuh saldo alipay",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 113,
+   "akhir": 119,
+   "teks": "alipay",
+   "varian": "BAKU",
+   "kanonik": "Alipay",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 121,
+   "akhir": 147,
+   "teks": "kirim bukti transfer palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 149,
+   "akhir": 188,
+   "teks": "pakai akun BCA + akun alipay orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM pada tahap PILOT dan dipotong sebelum frasa sebagai perantara agar tidak melebihi batas delapan kata."
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 160,
+   "akhir": 163,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 171,
+   "akhir": 177,
+   "teks": "alipay",
+   "varian": "BAKU",
+   "kanonik": "Alipay",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 260,
+   "akhir": 266,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "PLATFORM",
+   "mulai": 314,
+   "akhir": 317,
+   "teks": "bca",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "PELAKU",
+   "mulai": 318,
+   "akhir": 328,
+   "teks": "8492021101",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nomor rekening disebut setelah kata disclaimer sementara teks menyebut akun orang lain dipakai sebagai perantara, sehingga belum pasti apakah ini milik pelaku."
+  },
+  {
+   "id": "e15",
+   "tipe": "PELAKU",
+   "mulai": 333,
+   "akhir": 354,
+   "teks": "eko pratama syahputra",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama disebut setelah kata disclaimer sementara teks menyebut akun orang lain dipakai sebagai perantara, sehingga belum pasti apakah pihak ini pelaku."
+  },
+  {
+   "id": "e16",
+   "tipe": "PELAKU",
+   "mulai": 355,
+   "akhir": 368,
+   "teks": "@galih1jastip",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama akun disebut setelah kata disclaimer sementara teks menyebut akun orang lain dipakai sebagai perantara, sehingga belum pasti apakah akun ini milik pelaku."
+  },
+  {
+   "id": "e17",
+   "tipe": "PELAKU",
+   "mulai": 371,
+   "akhir": 383,
+   "teks": "galih_gadget",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Akun disebut setelah kata disclaimer sehingga status pelakunya belum pasti, dan tanda at dipisah spasi sehingga dikeluarkan dari rentang."
+  },
+  {
+   "id": "e18",
+   "tipe": "PLATFORM",
+   "mulai": 384,
+   "akhir": 386,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "PLATFORM",
+   "mulai": 389,
+   "akhir": 396,
+   "teks": "threads",
+   "varian": "BAKU",
+   "kanonik": "Threads",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e20",
+   "tipe": "PLATFORM",
+   "mulai": 397,
+   "akhir": 400,
+   "teks": "bca",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e21",
+   "tipe": "PELAKU",
+   "mulai": 401,
+   "akhir": 411,
+   "teks": "3145522059",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nomor rekening disebut setelah kata disclaimer sementara teks menyebut akun orang lain dipakai sebagai perantara, sehingga belum pasti apakah ini milik pelaku."
+  },
+  {
+   "id": "e22",
+   "tipe": "PELAKU",
+   "mulai": 416,
+   "akhir": 436,
+   "teks": "rina permata halim w",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama disebut setelah kata disclaimer sementara teks menyebut akun orang lain dipakai sebagai perantara, sehingga belum pasti apakah pihak ini pelaku."
+  },
+  {
+   "id": "e23",
+   "tipe": "PELAKU",
+   "mulai": 439,
+   "akhir": 450,
+   "teks": "kevin_tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Akun disebut setelah kata disclaimer sehingga status pelakunya belum pasti, dan tanda at dipisah spasi sehingga dikeluarkan dari rentang."
+  },
+  {
+   "id": "e24",
+   "tipe": "PLATFORM",
+   "mulai": 451,
+   "akhir": 453,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e25",
+   "tipe": "PLATFORM",
+   "mulai": 456,
+   "akhir": 463,
+   "teks": "threads",
+   "varian": "BAKU",
+   "kanonik": "Threads",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e26",
+   "tipe": "PLATFORM",
+   "mulai": 472,
+   "akhir": 478,
+   "teks": "alipay",
+   "varian": "BAKU",
+   "kanonik": "Alipay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e27",
+   "tipe": "PELAKU",
+   "mulai": 483,
+   "akhir": 488,
+   "teks": "farah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Nama disebut setelah kata disclaimer sehingga status pelakunya belum pasti, dan terpisah dari unsur nama lain oleh tanda kurung."
+  },
+  {
+   "id": "e28",
+   "tipe": "PELAKU",
+   "mulai": 492,
+   "akhir": 497,
+   "teks": "WAHYU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Nama disebut dalam tanda kurung setelah kata disclaimer sehingga status pelaku dan batas namanya belum pasti."
+  },
+  {
+   "id": "e29",
+   "tipe": "PELAKU",
+   "mulai": 499,
+   "akhir": 515,
+   "teks": "rizal firmansyah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Nama disebut setelah kata disclaimer sehingga status pelakunya belum pasti, dan letaknya menyambung setelah nama dalam tanda kurung."
+  },
+  {
+   "id": "e30",
+   "tipe": "PELAKU",
+   "mulai": 518,
+   "akhir": 531,
+   "teks": "tika19project",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Akun disebut setelah kata disclaimer sehingga status pelakunya belum pasti, dan tanda at dipisah spasi sehingga dikeluarkan dari rentang."
+  },
+  {
+   "id": "e31",
+   "tipe": "PLATFORM",
+   "mulai": 532,
+   "akhir": 534,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e32",
+   "tipe": "PLATFORM",
+   "mulai": 537,
+   "akhir": 544,
+   "teks": "threads",
+   "varian": "BAKU",
+   "kanonik": "Threads",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon dan nomor rekening yang tampak belum disamarkan; bagian setelah kata disclaimer memuat daftar rekening, nama, dan akun yang belum pasti apakah pelaku atau pihak perantara.",
+ "peringatan_validator": [
+  "V7: e7 (PLATFORM) di dalam e6 (MODUS) bukan pola yang diizinkan",
+  "V7: e10 (PLATFORM) di dalam e9 (MODUS) bukan pola yang diizinkan",
+  "V7: e11 (PLATFORM) di dalam e9 (MODUS) bukan pola yang diizinkan"
+ ]
+}
