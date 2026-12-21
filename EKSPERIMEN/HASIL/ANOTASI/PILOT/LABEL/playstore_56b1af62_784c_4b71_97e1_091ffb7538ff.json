@@ -1,0 +1,100 @@
+{
+ "doc_id": "playstore:56b1af62-784c-4b71-97e1-091ffb7538ff",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 16,
+   "akhir": 18,
+   "teks": "BL",
+   "varian": "SINGKATAN",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 21,
+   "akhir": 29,
+   "teks": "mitra BL",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 27,
+   "akhir": 29,
+   "teks": "BL",
+   "varian": "SINGKATAN",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 32,
+   "akhir": 39,
+   "teks": "Pelapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 51,
+   "akhir": 77,
+   "teks": "topi kulit Harley Davidson",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 186,
+   "akhir": 193,
+   "teks": "Pelapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "OBJEK",
+   "mulai": 212,
+   "akhir": 216,
+   "teks": "topi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 396,
+   "akhir": 425,
+   "teks": "Leather Shop Firaz Khan Garut",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'pelapak' di depan atau nama kota 'Garut' di akhir termasuk batas nama toko pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

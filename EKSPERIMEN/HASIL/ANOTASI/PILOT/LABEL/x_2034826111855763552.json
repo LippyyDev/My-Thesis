@@ -1,0 +1,129 @@
+{
+ "doc_id": "x:2034826111855763552",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 3,
+   "akhir": 10,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata ini muncul sebagai judul peringatan di awal unggahan, bukan di dalam klausa, namun merujuk pada pelaku yang dimaksud."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 73,
+   "akhir": 86,
+   "teks": "tiket bioskop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah nama acara 'encore TDS 4' ikut masuk rentang OBJEK karena akan melampaui batas 4 kata, sehingga diambil rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 119,
+   "akhir": 132,
+   "teks": "@house.galih3",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 135,
+   "akhir": 148,
+   "teks": "@rani_gallery",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 151,
+   "akhir": 163,
+   "teks": "faeridalydrs",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 170,
+   "akhir": 172,
+   "teks": "IG",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 185,
+   "akhir": 195,
+   "teks": "9329677706",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 200,
+   "akhir": 207,
+   "teks": "Kartika",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 222,
+   "akhir": 235,
+   "teks": "norek ayahnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah klaim kepemilikan rekening ini tergolong dalih MODUS serta apakah kata 'itu' seharusnya masuk batas awal rentang."
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 241,
+   "akhir": 247,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening dan nama akun media sosial yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

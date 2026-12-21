@@ -1,0 +1,86 @@
+{
+ "doc_id": "playstore:aa11423b-5a58-44aa-8614-80e3beceb0b8",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 29,
+   "akhir": 36,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'penipuan' ikut sebagai penjelas dalam frasa peran 'penjual penipuan'."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 58,
+   "akhir": 65,
+   "teks": "tik tok",
+   "varian": "SPASI",
+   "kanonik": "TikTok",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai platform rekomendasi pembanding, bukan tempat kejadian atau pihak yang dikeluhkan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 66,
+   "akhir": 72,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai platform rekomendasi pembanding, bukan tempat kejadian atau pihak yang dikeluhkan."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 99,
+   "akhir": 123,
+   "teks": "paket tidak susai barang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyatakan ketidaksesuaian paket sebagai inti penipuan, namun tidak eksplisit menyebut tindakan pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 168,
+   "akhir": 174,
+   "teks": "30rb.n",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 203,
+   "akhir": 210,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'akun' ikut dalam frasa 'akun penjual' sebagai sebutan pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

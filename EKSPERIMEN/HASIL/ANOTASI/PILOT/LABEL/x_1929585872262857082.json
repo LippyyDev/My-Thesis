@@ -1,0 +1,80 @@
+{
+ "doc_id": "x:1929585872262857082",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 54,
+   "akhir": 60,
+   "teks": "iphone",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 85,
+   "akhir": 87,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 103,
+   "akhir": 113,
+   "teks": "admin ibox",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 109,
+   "akhir": 113,
+   "teks": "ibox",
+   "varian": "BAKU",
+   "kanonik": "iBox",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "iBox merupakan toko ritel resmi yang juga memiliki situs jual beli daring, sehingga ragu apakah termasuk PLATFORM layanan digital."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 114,
+   "akhir": 126,
+   "teks": "mau aktivasi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah frasa segala macem ikut masuk rentang dalih atau cukup klausa inti mau aktivasi."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 229,
+   "akhir": 235,
+   "teks": "sejuta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

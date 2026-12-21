@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2027635592977334578",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 95,
+   "akhir": 102,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 190,
+   "akhir": 205,
+   "teks": "@project.nanda8",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama akun ditulis di akhir unggahan tanpa pengantar eksplisit sehingga belum pasti apakah menunjuk akun pelaku atau pihak lain."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun di akhir teks yang tampak belum disamarkan menjadi bentuk pseudonim.",
+ "peringatan_validator": []
+}

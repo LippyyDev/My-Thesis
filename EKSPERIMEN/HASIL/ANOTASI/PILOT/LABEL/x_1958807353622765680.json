@@ -1,0 +1,159 @@
+{
+ "doc_id": "x:1958807353622765680",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 92,
+   "akhir": 97,
+   "teks": "dawet",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 156,
+   "akhir": 160,
+   "teks": "Tika",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah Tika dan Koramil pakem dipisah sebagai nama dan institusi yang dicatut atau digabung menjadi satu rentang persona."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 166,
+   "akhir": 179,
+   "teks": "Koramil pakem",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah Koramil pakem dipisah sebagai institusi yang dicatut atau digabung bersama nama di depannya menjadi satu rentang persona."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 189,
+   "akhir": 198,
+   "teks": "1.100.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 224,
+   "akhir": 266,
+   "teks": "ngirim bukti transfernya senilai 2.250.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 257,
+   "akhir": 266,
+   "teks": "2.250.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 291,
+   "akhir": 324,
+   "teks": "suruh transfer balik kelebihannya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 449,
+   "akhir": 452,
+   "teks": "BRI",
+   "varian": "BAKU",
+   "kanonik": "BRI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 497,
+   "akhir": 500,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 557,
+   "akhir": 580,
+   "teks": "minta uang kelebihannya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "MODUS",
+   "mulai": 608,
+   "akhir": 629,
+   "teks": "bayar pesenan lainnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah rentang dalih dimulai dari bayar pesenan lainnya atau menyertakan mau buat di depannya."
+  },
+  {
+   "id": "e12",
+   "tipe": "NOMINAL",
+   "mulai": 658,
+   "akhir": 663,
+   "teks": "800rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "PELAKU",
+   "mulai": 848,
+   "akhir": 862,
+   "teks": "Wulan Hasibuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

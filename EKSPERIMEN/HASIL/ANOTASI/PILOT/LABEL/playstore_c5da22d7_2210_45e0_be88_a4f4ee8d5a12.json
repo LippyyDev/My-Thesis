@@ -1,0 +1,82 @@
+{
+ "doc_id": "playstore:c5da22d7-2210-45e0-be88-a4f4ee8d5a12",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 56,
+   "akhir": 68,
+   "teks": "KURIR PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 80,
+   "akhir": 96,
+   "teks": "BARANG GA NYAMPE",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyatakan barang tidak sampai seperti non-pengiriman oleh kurir, namun dapat juga dipandang sebagai akibat di sisi korban."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 97,
+   "akhir": 136,
+   "teks": "STATUSNYA PAKET SUDAH DI TERIMA/DIKIRIM",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 155,
+   "akhir": 163,
+   "teks": "KURIRNYA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 174,
+   "akhir": 188,
+   "teks": "LIBUR 1 MINGGU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini adalah alasan yang disampaikan kurir untuk menghindari pengiriman paket, namun belum tentu dalih awal untuk memperdaya korban."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 207,
+   "akhir": 220,
+   "teks": "GA MAU ANGKAT",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menggambarkan perilaku pelaku menghindar dari panggilan korban, namun merupakan penghindaran lanjutan tanpa objek panggilan di dalam rentang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1915288588897669609",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 234,
+   "akhir": 250,
+   "teks": "tukang curi akun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa peran pelaku disebut secara umum dalam kalimat harapan, bukan merujuk langsung ke pelaku spesifik kejadian ini."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

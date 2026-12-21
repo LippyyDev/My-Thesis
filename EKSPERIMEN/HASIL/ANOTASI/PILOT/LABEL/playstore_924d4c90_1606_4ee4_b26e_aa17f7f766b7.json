@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:924d4c90-1606-4ee4-b26e-aa17f7f766b7",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 16,
+   "akhir": 20,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 31,
+   "akhir": 35,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": "penipun dibaca sebagai salah ketik dari penipuan (peristiwa), sehingga bukan PELAKU maupun MODUS.",
+ "peringatan_validator": []
+}

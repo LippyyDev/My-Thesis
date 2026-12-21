@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:1c47fcaf-3908-4a5d-865e-25a03a151543",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 78,
+   "akhir": 80,
+   "teks": "DC",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 99,
+   "akhir": 119,
+   "teks": "harus bayar pinjaman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu pada batas awal apakah kata ganti 'saya' ikut dalam rentang MODUS setelah kata isyarat 'katanya', sehingga dipilih rentang terpendek yang masih memenuhi definisi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

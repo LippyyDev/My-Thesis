@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:bfb43c36-d558-4487-b8f9-905f974ba2f4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 97,
+   "akhir": 116,
+   "teks": "data2 saya di ambil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa pasif ini menyebut perbuatan pelaku mengambil data penulis, namun dapat juga dipandang sebagai akibat atau pernyataan umum tanpa rincian cara pengambilan data."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

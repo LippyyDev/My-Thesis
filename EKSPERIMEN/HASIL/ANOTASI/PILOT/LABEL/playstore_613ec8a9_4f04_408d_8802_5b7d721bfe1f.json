@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:613ec8a9-4f04-408d-8802-5b7d721bfe1f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 4,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata dana ambigu antara bermakna uang umum atau merujuk pada layanan dompet digital DANA."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 5,
+   "akhir": 9,
+   "teks": "700k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 128,
+   "akhir": 134,
+   "teks": "google",
+   "varian": "BAKU",
+   "kanonik": "Google",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
