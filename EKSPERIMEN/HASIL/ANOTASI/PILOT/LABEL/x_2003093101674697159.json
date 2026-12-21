@@ -1,0 +1,128 @@
+{
+ "doc_id": "x:2003093101674697159",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 28,
+   "akhir": 33,
+   "teks": "KOSAN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kosan adalah jasa sewa tempat tinggal yang menjadi objek transaksi dengan DP, namun disebut pada kalimat peringatan sehingga ditandai ragu."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 58,
+   "akhir": 61,
+   "teks": "100",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang langsung mengikuti kata transaksi dp dan harus dibaca sebagai jumlah uang."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 82,
+   "akhir": 98,
+   "teks": "harus lunas dulu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang syarat inti pelaku terpendek karena frasa sebelumnya memuat tindakan korban yang meminta survei."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 112,
+   "akhir": 127,
+   "teks": "minta dilunasin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 202,
+   "akhir": 203,
+   "teks": "x",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 208,
+   "akhir": 210,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 218,
+   "akhir": 224,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 226,
+   "akhir": 240,
+   "teks": "+6287379534103",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 246,
+   "akhir": 247,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 248,
+   "akhir": 261,
+   "teks": "@maya_gallery",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

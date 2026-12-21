@@ -1,0 +1,62 @@
+{
+ "doc_id": "x:1997596965325127905",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 28,
+   "akhir": 42,
+   "teks": "paketan all in",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merujuk paket jasa yang diambil dalam penipuan, namun kata paketan dekat dengan kata generik paket dan penjelas all in tidak menyebut jenis acara secara eksplisit."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 72,
+   "akhir": 75,
+   "teks": "mua",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk jasa rias yang dipesan terpisah oleh penulis, namun kata kerjanya implisit dan istilah ini juga dapat merujuk penyedia jasanya."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 76,
+   "akhir": 81,
+   "teks": "venue",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk tempat acara yang disewa terpisah oleh penulis, namun kata kerja pemesanan tidak tertulis eksplisit pada klausa tersebut."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 82,
+   "akhir": 90,
+   "teks": "catering",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk jasa katering yang dipesan terpisah oleh penulis, namun kata kerja pemesanan bersifat implisit pada klausa tersebut."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

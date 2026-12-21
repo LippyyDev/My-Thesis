@@ -1,0 +1,218 @@
+{
+ "doc_id": "x:2101744891114217695",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 85,
+   "akhir": 93,
+   "teks": "WhatsApp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 133,
+   "akhir": 149,
+   "teks": "Shopee Affiliate",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 139,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 156,
+   "akhir": 176,
+   "teks": "menawarkan pekerjaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang diambil pada frasa inti tawaran dan dihentikan sebelum 'kepada saya untuk' sesuai batas terpendek dan kata penghenti 'untuk'."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 220,
+   "akhir": 226,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 255,
+   "akhir": 263,
+   "teks": "Telegram",
+   "varian": "BAKU",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 282,
+   "akhir": 290,
+   "teks": "admin LZ",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 295,
+   "akhir": 303,
+   "teks": "Telegram",
+   "varian": "BAKU",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 366,
+   "akhir": 395,
+   "teks": "syarat top up dan mentransfer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 507,
+   "akhir": 513,
+   "teks": "mentor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 523,
+   "akhir": 540,
+   "teks": "orang-orang modus",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merujuk komplotan pelaku dalam grup, tetapi mengandung kata 'orang' dan 'modus' yang termasuk daftar Lampiran A."
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 562,
+   "akhir": 599,
+   "teks": "pura-pura jadi peserta awal dan polos",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 610,
+   "akhir": 661,
+   "teks": "chat pribadi kalau ada kendala keuangan bisa pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "MODUS",
+   "mulai": 672,
+   "akhir": 692,
+   "teks": "nyusu” biar cepat tf",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'biar' ikut dimasukkan karena pemotongan sebelumnya hanya menyisakan satu kata 'nyusu”' yang tidak utuh maknanya dan berakhiran tanda kutip."
+  },
+  {
+   "id": "e15",
+   "tipe": "PELAKU",
+   "mulai": 789,
+   "akhir": 795,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e16",
+   "tipe": "PLATFORM",
+   "mulai": 800,
+   "akhir": 811,
+   "teks": "Motion Bank",
+   "varian": "SPASI",
+   "kanonik": "MotionBank",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "PELAKU",
+   "mulai": 812,
+   "akhir": 823,
+   "teks": "2060100xxxx",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "PELAKU",
+   "mulai": 828,
+   "akhir": 829,
+   "teks": "R",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Hanya berupa satu huruf inisial sebagai nama pemilik rekening pelaku setelah 'a/n'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V12: e11 PELAKU memuat kata isyarat atau 'yang'"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "doc_id": "playstore:c3565472-07d6-4c9d-ad79-f7c20fa23a55",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 51,
+   "akhir": 56,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 151,
+   "akhir": 205,
+   "teks": "menawarkan pulsa murah hingga 80 GB seharga Rp.100ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 162,
+   "akhir": 167,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK berada di dalam rentang MODUS sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 195,
+   "akhir": 205,
+   "teks": "Rp.100ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (OBJEK) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

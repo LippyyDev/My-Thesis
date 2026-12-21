@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1976040022236414253",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 34,
+   "akhir": 42,
+   "teks": "turnitin",
+   "varian": "BAKU",
+   "kanonik": "Turnitin",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Turnitin adalah nama layanan digital yang mengikuti aturan nama layanan sebagai PLATFORM (Bagian 3.5), namun dalam frasa ini juga dapat dipandang sebagai jasa cek plagiarisme (OBJEK)."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 43,
+   "akhir": 47,
+   "teks": "30rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

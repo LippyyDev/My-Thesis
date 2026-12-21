@@ -1,0 +1,89 @@
+{
+ "doc_id": "playstore:fa16b95f-102a-4364-918f-5e1a61403dda",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 21,
+   "akhir": 27,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 46,
+   "akhir": 52,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 81,
+   "akhir": 104,
+   "teks": "minta pengembalian dana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'diskusi' di depan perlu dimasukkan ke rentang modus sehingga diambil rentang terpendek yang masih memenuhi definisi."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 171,
+   "akhir": 204,
+   "teks": "dirubah lagi ke pengembalian dana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 210,
+   "akhir": 216,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 271,
+   "akhir": 276,
+   "teks": "200rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 324,
+   "akhir": 330,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:b372d5e9-4fb3-46fa-9dfb-8d7bd7be1648",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 69,
+   "akhir": 85,
+   "teks": "harus bayar lagi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyiratkan tuntutan pembayaran berulang dari aplikasi, tetapi dapat pula dibaca sebagai akibat gangguan sistem di sisi pengguna."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

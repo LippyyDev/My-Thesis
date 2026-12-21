@@ -1,0 +1,24 @@
+{
+ "doc_id": "x:1937916613078155611",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 109,
+   "akhir": 120,
+   "teks": "minjem duit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Penulis menyanggah peristiwa ini sebagai penipuan dan ada keraguan apakah keterangan nominal kecil ikut masuk batas MODUS sehingga diambil rentang terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

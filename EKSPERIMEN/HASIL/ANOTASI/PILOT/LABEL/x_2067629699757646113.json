@@ -1,0 +1,72 @@
+{
+ "doc_id": "x:2067629699757646113",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 67,
+   "akhir": 70,
+   "teks": "50k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 90,
+   "akhir": 94,
+   "teks": "4 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 105,
+   "akhir": 120,
+   "teks": "orang developer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'perumku' perlu disertakan sebagai bagian frasa peran pelaku."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 129,
+   "akhir": 142,
+   "teks": "ga kelar2 IMB",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah frasa ini tergolong perbuatan inti penipuan atau akibat, serta apakah kata 'nya' ikut masuk rentang."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 163,
+   "akhir": 178,
+   "teks": "kabur ga beres2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'ga beres2' perlu disertakan bersama 'kabur' dalam satu rentang modus."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

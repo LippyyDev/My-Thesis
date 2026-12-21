@@ -1,0 +1,151 @@
+{
+ "doc_id": "playstore:3157ca4d-d467-4959-8f03-a809a41057be",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 38,
+   "akhir": 55,
+   "teks": "botol susu piegon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 71,
+   "akhir": 83,
+   "teks": "admin shopey",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 77,
+   "akhir": 83,
+   "teks": "shopey",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 93,
+   "akhir": 130,
+   "teks": "d arahkan untuk mengaktifkan s pinjam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang MODUS memuat PLATFORM 's pinjam' di luar dua pola tumpukan T2 pada tahap PILOT, dan batas awal agak ragu karena keberadaan kata hubung 'untuk' setelah 'd arahkan'."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 122,
+   "akhir": 130,
+   "teks": "s pinjam",
+   "varian": "SPASI",
+   "kanonik": "SPinjam",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 186,
+   "akhir": 194,
+   "teks": "shopepay",
+   "varian": "SALAH_KETIK",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 233,
+   "akhir": 242,
+   "teks": "3.750.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 247,
+   "akhir": 256,
+   "teks": "2.500.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 277,
+   "akhir": 284,
+   "teks": "credivo",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 291,
+   "akhir": 298,
+   "teks": "adminya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 333,
+   "akhir": 348,
+   "teks": "shopeypay later",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee PayLater",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 354,
+   "akhir": 384,
+   "teks": "hrs mengosongkan limit saya dl",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas rentang sedikit ragu apakah subjek 'saya' di depan 'hrs' atau kata 'dl' di akhir perlu ikut dalam klausa dalih pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

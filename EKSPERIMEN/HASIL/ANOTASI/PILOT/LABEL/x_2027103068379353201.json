@@ -1,0 +1,250 @@
+{
+ "doc_id": "x:2027103068379353201",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 208,
+   "akhir": 212,
+   "teks": "aryo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 241,
+   "akhir": 244,
+   "teks": "pns",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 268,
+   "akhir": 277,
+   "teks": "konseling",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'konseling' dipakai penulis sebagai jabatan atau peran yang diklaim pelaku, meskipun secara baku merujuk pada kegiatan."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 290,
+   "akhir": 314,
+   "teks": "berjanji akan nikah saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 422,
+   "akhir": 449,
+   "teks": "janj'i saya buat beli motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK 'motor' dan melewati kata 'buat' yang di sini berfungsi sebagai pengantar isi janji."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 444,
+   "akhir": 449,
+   "teks": "motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK ini berada di dalam rentang MODUS 'janj'i saya buat beli motor'."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 460,
+   "akhir": 486,
+   "teks": "harus bayar satu juta dulu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 472,
+   "akhir": 481,
+   "teks": "satu juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 516,
+   "akhir": 520,
+   "teks": "Aryo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 521,
+   "akhir": 559,
+   "teks": "yakin saya buat bayar satu juta segera",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang melewati kata 'buat' karena berfungsi sebagai penghubung inti bujukan membayar."
+  },
+  {
+   "id": "e11",
+   "tipe": "NOMINAL",
+   "mulai": 543,
+   "akhir": 552,
+   "teks": "satu juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 568,
+   "akhir": 590,
+   "teks": "mau pake du kantor nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 673,
+   "akhir": 704,
+   "teks": "minta lagi uang enam ratus ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "NOMINAL",
+   "mulai": 689,
+   "akhir": 704,
+   "teks": "enam ratus ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "MODUS",
+   "mulai": 711,
+   "akhir": 728,
+   "teks": "ngurus bpkb motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Rentang ini merupakan dalih pelaku setelah kata 'untuk' dan memuat entitas OBJEK 'motor'."
+  },
+  {
+   "id": "e16",
+   "tipe": "OBJEK",
+   "mulai": 723,
+   "akhir": 728,
+   "teks": "motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk ulang pada motor yang dijanjikan namun hadir sebagai pewatas 'bpkb' dan berada di dalam rentang MODUS."
+  },
+  {
+   "id": "e17",
+   "tipe": "MODUS",
+   "mulai": 785,
+   "akhir": 800,
+   "teks": "minta uang lagi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang dihentikan sebelum sapaan 'kak' ke pembaca yang memisahkan frasa permintaan dari nominal 'lima ratus ribu'."
+  },
+  {
+   "id": "e18",
+   "tipe": "NOMINAL",
+   "mulai": 805,
+   "akhir": 820,
+   "teks": "lima ratus ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "NOMINAL",
+   "mulai": 880,
+   "akhir": 896,
+   "teks": "dua juta seratus",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e20",
+   "tipe": "MODUS",
+   "mulai": 907,
+   "akhir": 938,
+   "teks": "janj'i uang saya mau di kembali",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (OBJEK) di dalam e5 (MODUS) bukan pola yang diizinkan",
+  "V7: e16 (OBJEK) di dalam e15 (MODUS) bukan pola yang diizinkan"
+ ]
+}

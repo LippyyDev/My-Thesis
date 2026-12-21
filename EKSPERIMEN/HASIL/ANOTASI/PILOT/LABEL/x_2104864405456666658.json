@@ -1,0 +1,78 @@
+{
+ "doc_id": "x:2104864405456666658",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 60,
+   "akhir": 69,
+   "teks": "Rp70 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 251,
+   "akhir": 260,
+   "teks": "Rp70 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 286,
+   "akhir": 295,
+   "teks": "Rp70 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 319,
+   "akhir": 351,
+   "teks": "bisa membawa dan meloloskan saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klausa janji penuh beserta 'menjadi petugas Damkar Jakarta' berjumlah 9 kata sehingga melebihi batas keras 8 kata; dipotong ke klausa inti."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 791,
+   "akhir": 803,
+   "teks": "pihak Damkar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 812,
+   "akhir": 838,
+   "teks": "bisa untuk meloloskan saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
