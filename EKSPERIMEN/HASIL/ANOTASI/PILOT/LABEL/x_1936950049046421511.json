@@ -1,0 +1,126 @@
+{
+ "doc_id": "x:1936950049046421511",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 1,
+   "akhir": 7,
+   "teks": "roblox",
+   "varian": "BAKU",
+   "kanonik": "Roblox",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut nama platform gim Roblox, namun muncul sebagai kata pemicu unggahan (!roblox) sehingga masih ragu apakah dihitung sebagai entitas PLATFORM."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 35,
+   "akhir": 38,
+   "teks": "GAG",
+   "varian": "SINGKATAN",
+   "kanonik": "Grow a Garden",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk singkatan nama gim tempat kejadian di dalam Roblox, namun masih ragu apakah sub-gim di dalam platform dihitung sebagai PLATFORM."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 54,
+   "akhir": 59,
+   "teks": "27 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ditulis seperti nominal uang kerugian, namun berlatar perdagangan dalam gim sehingga belum pasti apakah uang asli atau mata uang dalam gim."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 95,
+   "akhir": 133,
+   "teks": "mau trade LILAC WINDSTRUCK SHOCKED WET",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Memuat entitas OBJEK di dalam MODUS pada tahap PILOT, dan klausa aslinya melebihi 8 kata sehingga diambil klausa inti terpendek."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 105,
+   "akhir": 133,
+   "teks": "LILAC WINDSTRUCK SHOCKED WET",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berupa aset digital gim yang berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 143,
+   "akhir": 159,
+   "teks": "buah melon melon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 167,
+   "akhir": 183,
+   "teks": "gadang gadang 5M",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Klausa relatif berisi klaim pelaku atas nilai barang sebagai iming-iming, namun masih ragu apakah cukup berdiri sendiri sebagai MODUS."
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 181,
+   "akhir": 183,
+   "teks": "5M",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Satuan M bersifat ambigu dan berada dalam konteks perdagangan gim sehingga belum pasti merujuk jumlah uang asli."
+  },
+  {
+   "id": "e9",
+   "tipe": "OBJEK",
+   "mulai": 210,
+   "akhir": 218,
+   "teks": "lilacnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (OBJEK) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

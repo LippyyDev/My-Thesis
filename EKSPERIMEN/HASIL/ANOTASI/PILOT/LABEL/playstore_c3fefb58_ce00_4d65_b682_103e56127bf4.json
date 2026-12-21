@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:c3fefb58-ce00-4d65-b682-103e56127bf4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 128,
+   "akhir": 133,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 155,
+   "akhir": 158,
+   "teks": "JNE",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "JNE adalah perusahaan ekspedisi bukan layanan digital yang dicatut sebagai persona sehingga ditandai PELAKU, namun berpotensi diperdebatkan sebagai PLATFORM layanan pendukung belanja daring."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 189,
+   "akhir": 195,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,106 @@
+{
+ "doc_id": "x:1994194449631416590",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 1,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menunjuk layanan X sebagai seruan bantuan di media sosial, bukan bagian dari peristiwa penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 167,
+   "akhir": 179,
+   "teks": "admin shoppe",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 173,
+   "akhir": 179,
+   "teks": "shoppe",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 184,
+   "akhir": 203,
+   "teks": "nawarin aku voucher",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "MODUS memuat OBJEK pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 196,
+   "akhir": 203,
+   "teks": "voucher",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK bertumpuk di dalam MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 210,
+   "akhir": 223,
+   "teks": "di kasi limit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 228,
+   "akhir": 240,
+   "teks": "suruh cairin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 247,
+   "akhir": 266,
+   "teks": "tf ke rek temen nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (OBJEK) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

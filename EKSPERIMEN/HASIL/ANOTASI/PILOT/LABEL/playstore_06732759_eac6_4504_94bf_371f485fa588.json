@@ -1,0 +1,86 @@
+{
+ "doc_id": "playstore:06732759-eac6-4504-94bf-371f485fa588",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 69,
+   "akhir": 76,
+   "teks": "voucher",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Voucher di sini merujuk pada promo dari platform, bukan barang yang dipesan atau dibeli, sehingga ragu lolos uji ketiga OBJEK."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 321,
+   "akhir": 327,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 355,
+   "akhir": 359,
+   "teks": "oren",
+   "varian": "LAINNYA",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Julukan warna untuk marketplace pesaing; bukan nama resmi dan belum diatur di panduan sehingga ragu keberadaannya."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 367,
+   "akhir": 372,
+   "teks": "hijau",
+   "varian": "LAINNYA",
+   "kanonik": "Tokopedia",
+   "penanda": [
+    "RAGU_ADA",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Julukan warna untuk marketplace pesaing; bukan nama resmi dan belum diatur di panduan sehingga ragu keberadaannya."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 433,
+   "akhir": 439,
+   "teks": "LAZADA",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 444,
+   "akhir": 447,
+   "teks": "JNE",
+   "varian": "BAKU",
+   "kanonik": "JNE",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "JNE adalah jasa ekspedisi yang dikeluhkan sejajar dengan marketplace, namun layanan logistik tidak tercantum di kategori tabel 3.3."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

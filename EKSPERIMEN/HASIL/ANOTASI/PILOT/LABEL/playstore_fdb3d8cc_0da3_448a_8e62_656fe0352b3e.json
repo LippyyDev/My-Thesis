@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:fdb3d8cc-0da3-448a-8e62-656fe0352b3e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 7,
+   "akhir": 18,
+   "teks": "akun penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 85,
+   "akhir": 103,
+   "teks": "minta no Kartu atm",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas akhir apakah kata ganti 'kalian' ikut masuk rentang MODUS; diambil rentang terpendek yang masih memenuhi definisi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

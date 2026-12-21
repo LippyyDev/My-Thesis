@@ -1,0 +1,236 @@
+{
+ "doc_id": "x:2030967828430590424",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 101,
+   "akhir": 144,
+   "teks": "investasi bodong pembuatan proyek dapur MBG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 175,
+   "akhir": 194,
+   "teks": "ratusan juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 236,
+   "akhir": 250,
+   "teks": "terduga pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 258,
+   "akhir": 278,
+   "teks": "penghasilan berlipat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 366,
+   "akhir": 390,
+   "teks": "20 hingga 50 juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Satuan juta rupiah digunakan bersama untuk kisaran 20 hingga 50, namun kata hingga menyerupai pemisah rentang pada aturan 3.2."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 393,
+   "akhir": 399,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 404,
+   "akhir": 423,
+   "teks": "mengajak bisnis mbg",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa dengan dalil invest di belakangnya tidak disertakan karena dalil merupakan varian kata isyarat dalih pada Lampiran A.1."
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 501,
+   "akhir": 535,
+   "teks": "enggak dikasih tau alamat dapurnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 556,
+   "akhir": 582,
+   "teks": "enggak bisa dihubungi lagi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 613,
+   "akhir": 619,
+   "teks": "Pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 643,
+   "akhir": 648,
+   "teks": "Linda",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 733,
+   "akhir": 747,
+   "teks": "terduga pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 753,
+   "akhir": 789,
+   "teks": "menggelapkan puluhan mobil dan motor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "MODUS",
+   "mulai": 816,
+   "akhir": 826,
+   "teks": "bisnis mbg",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata iming iming di depannya dikeluarkan sebagai kata pengantar tawaran yang sejenis dengan kata isyarat pada Lampiran A.1."
+  },
+  {
+   "id": "e15",
+   "tipe": "PELAKU",
+   "mulai": 828,
+   "akhir": 834,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e16",
+   "tipe": "MODUS",
+   "mulai": 840,
+   "akhir": 881,
+   "teks": "menjanjikan investasi penyewaan kendaraan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "MODUS",
+   "mulai": 913,
+   "akhir": 947,
+   "teks": "kendaraan korban justru digadaikan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "PELAKU",
+   "mulai": 981,
+   "akhir": 987,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "NOMINAL",
+   "mulai": 1066,
+   "akhir": 1085,
+   "teks": "ratusan juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e20",
+   "tipe": "PELAKU",
+   "mulai": 1145,
+   "akhir": 1151,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

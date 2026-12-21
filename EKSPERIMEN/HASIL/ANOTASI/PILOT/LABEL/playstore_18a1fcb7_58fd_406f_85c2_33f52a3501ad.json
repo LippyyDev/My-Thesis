@@ -1,0 +1,37 @@
+{
+ "doc_id": "playstore:18a1fcb7-58fd-406f-85c2-33f52a3501ad",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 17,
+   "akhir": 37,
+   "teks": "sandi sempat diganti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Penggantian sandi dapat dipandang sebagai perbuatan pelaku mengambil alih akun atau sekadar dampak peretasan, serta batas akhir ragu apakah kata orang ikut."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 115,
+   "akhir": 123,
+   "teks": "SEA bank",
+   "varian": "SPASI",
+   "kanonik": "SeaBank",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama bank digital disebut sebagai layanan pembanding, bukan tempat kejadian, saluran kontak, sarana pembayaran, pihak yang dicatut, atau pihak yang dikeluhkan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:b7071268-e810-4c8d-a5d5-766625919d26",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 25,
+   "akhir": 31,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 65,
+   "akhir": 74,
+   "teks": "pihak JNT",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah frasa pihak JNT menunjuk pelaku atau sekadar menuduh layanan/perusahaan J&T Express."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 71,
+   "akhir": 74,
+   "teks": "JNT",
+   "varian": "SINGKATAN",
+   "kanonik": "J&T Express",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "JNT adalah jasa ekspedisi dengan aplikasi/layanan digital, namun kategori ekspedisi belum tercantum eksplisit pada contoh PLATFORM."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 100,
+   "akhir": 105,
+   "teks": "1,3jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

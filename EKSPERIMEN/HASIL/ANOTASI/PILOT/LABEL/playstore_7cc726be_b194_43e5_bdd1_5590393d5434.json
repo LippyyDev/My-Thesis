@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:7cc726be-b194-43e5-bdd1-5590393d5434",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 59,
+   "akhir": 65,
+   "teks": "Blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

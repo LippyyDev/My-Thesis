@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:100db660-0a0b-48b6-9e7e-9afa5fc3af3c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 11,
+   "akhir": 20,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 31,
+   "akhir": 35,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada frasa 'saldo dana saya' ambigu antara nama platform DANA atau istilah uang umum tanpa petunjuk tambahan di teks."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 113,
+   "akhir": 123,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

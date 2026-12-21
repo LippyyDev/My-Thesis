@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1966411596441301495",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 127,
+   "akhir": 131,
+   "teks": "tmen",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 193,
+   "akhir": 210,
+   "teks": "neneknya lg sakit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 216,
+   "akhir": 226,
+   "teks": "perlu uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini melengkapi dalih untuk meminjam uang, namun bisa juga dipandang sekadar keterangan kondisi sehingga diragukan sebagai MODUS tersendiri."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

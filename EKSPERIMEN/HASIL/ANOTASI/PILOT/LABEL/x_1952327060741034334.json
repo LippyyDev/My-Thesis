@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1952327060741034334",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 16,
+   "teks": "Pemilik rekening",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pihak pemilik rekening penerima penipuan secara implisit dalam konteks keluhan terhadap penipu."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 54,
+   "akhir": 60,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 210,
+   "akhir": 218,
+   "teks": "Rp 4,1 T",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat dua nama akun media sosial yang tampak belum disamarkan dan tidak dituduh sebagai pelaku dalam teks.",
+ "peringatan_validator": []
+}

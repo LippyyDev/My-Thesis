@@ -1,0 +1,91 @@
+{
+ "doc_id": "x:2063898667678077022",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "Scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 33,
+   "akhir": 49,
+   "teks": "@lestari55corner",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 59,
+   "akhir": 65,
+   "teks": "paypal",
+   "varian": "BAKU",
+   "kanonik": "PayPal",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 77,
+   "akhir": 83,
+   "teks": "2 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 136,
+   "akhir": 148,
+   "teks": "581455779518",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 152,
+   "akhir": 182,
+   "teks": "Putra Susanti Harahap Hasibuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 189,
+   "akhir": 193,
+   "teks": "jago",
+   "varian": "BAKU",
+   "kanonik": "Jago",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata jenis 'bank' dikeluarkan sesuai aturan 3.3, namun 'Bank Jago' juga lazim dianggap satu nama merek."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening dan data pribadi yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}
