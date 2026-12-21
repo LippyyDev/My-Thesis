@@ -1,0 +1,21 @@
+{
+ "doc_id": "x:1921268790521667930",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 39,
+   "akhir": 45,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

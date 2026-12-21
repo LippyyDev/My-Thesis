@@ -1,0 +1,61 @@
+{
+ "doc_id": "x:1891842089538801932",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 57,
+   "akhir": 72,
+   "teks": "grosiran daster",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa peran penjual yang menipu memuat jenis barang dagangan (OBJEK di dalam PELAKU) di luar dua pola T2."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 66,
+   "akhir": 72,
+   "teks": "daster",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Daster merupakan jenis barang yang tersirat dijual oleh grosiran daster tetapi bertumpuk di dalam PELAKU dan tidak disebut eksplisit dibeli."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 79,
+   "akhir": 83,
+   "teks": "1 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 100,
+   "akhir": 102,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (PELAKU) bukan pola yang diizinkan"
+ ]
+}

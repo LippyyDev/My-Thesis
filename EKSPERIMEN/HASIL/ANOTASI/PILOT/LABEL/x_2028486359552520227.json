@@ -1,0 +1,88 @@
+{
+ "doc_id": "x:2028486359552520227",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 126,
+   "akhir": 151,
+   "teks": "pinjol spaylatter/spinjam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa mengikuti kata isyarat modus namun mendekati tema pinjaman daring, serta memuat entitas PLATFORM di luar dua pola tumpukan T2."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 143,
+   "teks": "spaylatter",
+   "varian": "SALAH_KETIK",
+   "kanonik": "SPayLater",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS di luar dua pola tumpukan T2."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 144,
+   "akhir": 151,
+   "teks": "spinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS di luar dua pola tumpukan T2."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 191,
+   "akhir": 197,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 222,
+   "akhir": 227,
+   "teks": "200rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 260,
+   "akhir": 271,
+   "teks": "sedot limit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa berada di batas antara perbuatan inti pelaku (MODUS) dan akibat kerugian di sisi korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (MODUS) bukan pola yang diizinkan",
+  "V7: e3 (PLATFORM) di dalam e1 (MODUS) bukan pola yang diizinkan"
+ ]
+}

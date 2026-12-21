@@ -1,0 +1,91 @@
+{
+ "doc_id": "x:2070146848099270810",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 11,
+   "teks": "akun penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 36,
+   "akhir": 45,
+   "teks": "jada hack",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 58,
+   "akhir": 70,
+   "teks": "berjuta juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 72,
+   "akhir": 94,
+   "teks": "usernamnya gonta ganti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perilaku mengganti nama pengguna merupakan taktik menghindar, sehingga ragu apakah termasuk cara atau perbuatan inti penipuan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 134,
+   "akhir": 152,
+   "teks": "+62 846-2727-70454",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 155,
+   "akhir": 168,
+   "teks": "0865563744987",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 171,
+   "akhir": 186,
+   "teks": "0822-5853-77892",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

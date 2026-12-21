@@ -1,0 +1,84 @@
+{
+ "doc_id": "x:2000567591925153913",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 63,
+   "akhir": 82,
+   "teks": "minta rekening lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 98,
+   "akhir": 102,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 111,
+   "akhir": 113,
+   "teks": "5k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 134,
+   "akhir": 155,
+   "teks": "nggak bisa TF ke dana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa dalih pelaku secara wajar memuat entitas PLATFORM di tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 151,
+   "akhir": 155,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM bertumpuk di dalam rentang MODUS di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 211,
+   "akhir": 220,
+   "teks": "kawan2nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk rekan pelaku yang muncul setelah pemblokiran, namun teks tidak merinci tindakan penipuan langsung dari mereka."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

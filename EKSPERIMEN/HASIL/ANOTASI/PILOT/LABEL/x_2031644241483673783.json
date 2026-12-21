@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:2031644241483673783",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 16,
+   "akhir": 18,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 127,
+   "akhir": 133,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 142,
+   "akhir": 165,
+   "teks": "ada yg make paylater ku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 176,
+   "akhir": 181,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pulsa disebut sebagai barang yang dibeli dalam dalih penelepon, bukan transaksi nyata penulis, sehingga keberadaannya sebagai OBJEK ditandai ragu."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 221,
+   "akhir": 256,
+   "teks": "disuruh ngukutin lgkah yg diarahkan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas akhir MODUS diambil tanpa frasa kata ganti agen di ujungnya sesuai prinsip rentang terpendek yang masih memenuhi definisi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2074476771790246112",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 17,
+   "akhir": 29,
+   "teks": "Tiket konser",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa disebut dalam pernyataan umum di awal sebelum cerita transaksi, namun merujuk pada barang yang dibeli dalam peristiwa yang diceritakan."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 298,
+   "akhir": 306,
+   "teks": "tiketnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
