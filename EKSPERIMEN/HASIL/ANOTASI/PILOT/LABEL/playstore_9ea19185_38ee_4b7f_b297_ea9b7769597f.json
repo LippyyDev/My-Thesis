@@ -1,0 +1,89 @@
+{
+ "doc_id": "playstore:9ea19185-38ee-4b7f-b297-ea9b7769597f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 24,
+   "akhir": 28,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 35,
+   "akhir": 38,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 139,
+   "akhir": 141,
+   "teks": "FB",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 161,
+   "akhir": 168,
+   "teks": "Twitter",
+   "varian": "BAKU",
+   "kanonik": "Twitter",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 191,
+   "akhir": 193,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 281,
+   "akhir": 283,
+   "teks": "CS",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks tidak menyebut secara eksplisit bahwa CS tersebut palsu atau pelakunya, namun konteks mengisyaratkan penipuan terjadi saat penulis menghubungi CS tersebut."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 288,
+   "akhir": 290,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

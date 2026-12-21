@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:2104592049748263404",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 39,
+   "akhir": 50,
+   "teks": "gmitranesia",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Teks tidak menjelaskan apakah gmitranesia merupakan pihak atau akun pelaku atau nama layanan digital."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 83,
+   "akhir": 97,
+   "teks": "suruh deposito",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 135,
+   "akhir": 139,
+   "teks": "tele",
+   "varian": "SINGKATAN",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

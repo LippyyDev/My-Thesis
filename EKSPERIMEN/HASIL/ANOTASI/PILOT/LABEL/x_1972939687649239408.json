@@ -1,0 +1,110 @@
+{
+ "doc_id": "x:1972939687649239408",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 39,
+   "akhir": 66,
+   "teks": "TRIPNYA DIBATALIN DI HARI H",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 39,
+   "akhir": 46,
+   "teks": "TRIPNYA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 76,
+   "akhir": 108,
+   "teks": "ALASAN MULU KLO DIMINTAIN REFUND",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 115,
+   "akhir": 120,
+   "teks": "IGNYA",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 121,
+   "akhir": 132,
+   "teks": "@putra_real",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 146,
+   "akhir": 157,
+   "teks": "SHINA SALWA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "OBJEK",
+   "mulai": 188,
+   "akhir": 192,
+   "teks": "TRIP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut dalam konteks peringatan umum mencari jasa, bukan pemesanan langsung."
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 197,
+   "akhir": 203,
+   "teks": "JASTIP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut dalam konteks peringatan umum mencari jasa, tidak dinyatakan dipesan pada peristiwa ini."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun Instagram dan nama asli yang tampak belum disamarkan.",
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (MODUS) bukan pola yang diizinkan"
+ ]
+}

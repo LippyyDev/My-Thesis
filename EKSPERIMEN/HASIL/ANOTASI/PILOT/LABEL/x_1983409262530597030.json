@@ -1,0 +1,172 @@
+{
+ "doc_id": "x:1983409262530597030",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 82,
+   "akhir": 94,
+   "teks": "Dana Syariah",
+   "varian": "BAKU",
+   "kanonik": "Dana Syariah",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 169,
+   "akhir": 178,
+   "teks": "investree",
+   "varian": "BAKU",
+   "kanonik": "Investree",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 180,
+   "akhir": 189,
+   "teks": "akseleran",
+   "varian": "BAKU",
+   "kanonik": "Akseleran",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 194,
+   "akhir": 201,
+   "teks": "santara",
+   "varian": "BAKU",
+   "kanonik": "Santara",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 448,
+   "akhir": 460,
+   "teks": "Dana Syariah",
+   "varian": "BAKU",
+   "kanonik": "Dana Syariah",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 499,
+   "akhir": 511,
+   "teks": "Dana Syariah",
+   "varian": "BAKU",
+   "kanonik": "Dana Syariah",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 559,
+   "akhir": 571,
+   "teks": "Dana syariah",
+   "varian": "BAKU",
+   "kanonik": "Dana Syariah",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 1077,
+   "akhir": 1088,
+   "teks": "skema Ponzi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut pola cara penipuan spesifik, tetapi berbentuk dugaan nama skema dan bukan frasa perbuatan atau dalih langsung pelaku."
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 1148,
+   "akhir": 1160,
+   "teks": "dana syariah",
+   "varian": "BAKU",
+   "kanonik": "Dana Syariah",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 1410,
+   "akhir": 1422,
+   "teks": "Dana Syariah",
+   "varian": "BAKU",
+   "kanonik": "Dana Syariah",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 1579,
+   "akhir": 1599,
+   "teks": "pemilik Dana Syariah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks hanya menyebut dugaan gagal bayar dan skema Ponzi pada platformnya, belum menuduh pemilik secara langsung sebagai penipu."
+  },
+  {
+   "id": "e12",
+   "tipe": "PLATFORM",
+   "mulai": 1587,
+   "akhir": 1599,
+   "teks": "Dana Syariah",
+   "varian": "BAKU",
+   "kanonik": "Dana Syariah",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "PELAKU",
+   "mulai": 1613,
+   "akhir": 1618,
+   "teks": "Jufri",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai pemilik platform yang diduga bermasalah, tetapi teks tidak secara langsung menuduhnya menipu."
+  },
+  {
+   "id": "e14",
+   "tipe": "PELAKU",
+   "mulai": 1722,
+   "akhir": 1727,
+   "teks": "Jufri",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Rujukan ulang pada pemilik platform yang hanya diduga bermasalah, belum dituduh langsung sebagai penipu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

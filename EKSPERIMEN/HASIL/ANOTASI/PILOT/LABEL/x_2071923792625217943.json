@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:2071923792625217943",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 51,
+   "akhir": 62,
+   "teks": "merchandise",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merchandise merujuk pada jenis barang yang diperjualbelikan dalam transaksi SBT, tetapi maknanya agak luas sehingga masih meragukan terhadap uji kekhususan OBJEK."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 68,
+   "akhir": 73,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 87,
+   "akhir": 102,
+   "teks": "2 orang berbeda",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa mengikuti kata isyarat mengaku sebagai identitas yang diklaim pelaku, namun bersifat umum sehingga keberadaannya sebagai PELAKU masih meragukan."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 143,
+   "akhir": 165,
+   "teks": "jual barang orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang terpendek yang memuat inti perbuatan pelaku diambil tanpa kata keterangan seenaknya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

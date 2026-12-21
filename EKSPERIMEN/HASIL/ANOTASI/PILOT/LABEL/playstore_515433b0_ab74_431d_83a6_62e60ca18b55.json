@@ -1,0 +1,168 @@
+{
+ "doc_id": "playstore:515433b0-ab74-431d-83a6-62e60ca18b55",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 19,
+   "akhir": 26,
+   "teks": "pelapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 52,
+   "akhir": 63,
+   "teks": "jasa top up",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 70,
+   "akhir": 73,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 74,
+   "akhir": 78,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 133,
+   "akhir": 171,
+   "teks": "sistem buka lapak sekarang seperti itu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang dalih ini memuat entitas PLATFORM pada tahap PILOT dan berpotensi digabung dengan klausa pengiriman berikutnya."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 140,
+   "akhir": 150,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT, di luar dua pola tumpukan baku."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 172,
+   "akhir": 186,
+   "teks": "dikirim 1x24jm",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klausa janji pengiriman ini dapat berdiri sendiri sebagai bagian dalih atau digabung dengan klausa dalih sebelumnya."
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 199,
+   "akhir": 217,
+   "teks": "klik terima barang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 270,
+   "akhir": 277,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'lapak' di depan dan klitik 'nya' yang ditulis terpisah berpotensi masuk frasa peran pelaku, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 282,
+   "akhir": 292,
+   "teks": "gak respon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan pelaku tidak merespons berpotensi tergolong perbuatan inti penipuan, namun dapat juga dipandang sebagai kondisi pascakejadian."
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 356,
+   "akhir": 363,
+   "teks": "pelapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 371,
+   "akhir": 398,
+   "teks": "sistem sekarang seperti itu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini mengulang dalih pelaku secara anaforis sehingga maknanya bergantung pada uraian dalih sebelumnya."
+  },
+  {
+   "id": "e13",
+   "tipe": "NOMINAL",
+   "mulai": 482,
+   "akhir": 487,
+   "teks": "1,7jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

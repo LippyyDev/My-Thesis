@@ -1,0 +1,91 @@
+{
+ "doc_id": "playstore:282b7ca8-9afd-48cf-a6b4-e40231aa07b9",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 91,
+   "akhir": 101,
+   "teks": "jam tangan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 161,
+   "akhir": 167,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 249,
+   "akhir": 264,
+   "teks": "toko onlen shop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa toko onlen shop menunjuk pihak penjual yang merugikan pembeli, namun berbentuk sebutan umum toko daring sehingga perlu diperiksa manusia."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 295,
+   "akhir": 301,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 352,
+   "akhir": 362,
+   "teks": "onlen shop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa onlen shop menunjuk pihak penjual dalam konteks penipuan, namun berbentuk sebutan umum toko daring sehingga perlu diperiksa manusia."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 423,
+   "akhir": 427,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 430,
+   "akhir": 440,
+   "teks": "penjualnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:7a1f61ef-b94e-4aa2-bf02-7366448f9e3a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 33,
+   "akhir": 49,
+   "teks": "nomor hp diganti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah frasa ini merupakan perbuatan pelaku untuk mengambil alih akun (MODUS) atau hanya akibat pembajakan akun di sisi korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

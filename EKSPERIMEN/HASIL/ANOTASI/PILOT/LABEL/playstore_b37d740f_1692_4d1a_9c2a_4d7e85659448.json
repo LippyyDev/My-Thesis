@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:b37d740f-1692-4d1a-9c2a-4d7e85659448",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 49,
+   "akhir": 65,
+   "teks": "bandar judi slot",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 195,
+   "akhir": 197,
+   "teks": "fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 218,
+   "akhir": 224,
+   "teks": "bandar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah penjelas asal 'asal cina' ikut dalam rentang peran pelaku sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 377,
+   "akhir": 383,
+   "teks": "bandar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

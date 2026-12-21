@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2035081816559034685",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 11,
+   "akhir": 21,
+   "teks": "orang gila",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merupakan julukan emosional bagi pihak yang mengambil uang, bukan peran atau identitas spesifik, namun berupa frasa nomina berpenjelas yang menunjuk pelaku."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 30,
+   "akhir": 70,
+   "teks": "ambil tabungan adek dan uang berobat ibu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan pelaku mengambil uang, tetapi tidak menjelaskan cara atau dalih penipuannya secara spesifik."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
