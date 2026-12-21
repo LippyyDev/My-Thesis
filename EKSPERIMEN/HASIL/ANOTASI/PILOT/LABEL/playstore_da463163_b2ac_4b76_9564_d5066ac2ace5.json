@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:da463163-b2ac-4b76-9564-d5066ac2ace5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 26,
+   "akhir": 31,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'pulsa' disebut sebagai peruntukan umum aplikasi ('buat jualan pulsa, dsb.'), sehingga meragukan apakah memenuhi uji ketiga OBJEK sebagai benda dalam peristiwa transaksi spesifik."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

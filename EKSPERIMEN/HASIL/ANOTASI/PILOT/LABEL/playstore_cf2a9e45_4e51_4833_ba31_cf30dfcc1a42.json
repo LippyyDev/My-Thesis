@@ -1,0 +1,25 @@
+{
+ "doc_id": "playstore:cf2a9e45-4e51-4833-ba31-cf30dfcc1a42",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 39,
+   "akhir": 46,
+   "teks": "AdaKami",
+   "varian": "BAKU",
+   "kanonik": "AdaKami",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'Pinjaman' tertulis di dalam tanda kutip bersama 'AdaKami' sehingga bisa dianggap bagian nama aplikasi atau kata jenis umum; diambil rentang terpendek."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama lengkap penulis tampak belum disamarkan di dalam teks.",
+ "peringatan_validator": []
+}

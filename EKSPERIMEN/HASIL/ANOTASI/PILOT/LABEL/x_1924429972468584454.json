@@ -1,0 +1,32 @@
+{
+ "doc_id": "x:1924429972468584454",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 62,
+   "akhir": 71,
+   "teks": "Instagram",
+   "varian": "BAKU",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 152,
+   "akhir": 161,
+   "teks": "Instagram",
+   "varian": "BAKU",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,82 @@
+{
+ "doc_id": "playstore:9d34b473-4d50-42d4-ba9f-dbc794925805",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 44,
+   "akhir": 64,
+   "teks": "lagi dipickup driver",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 71,
+   "akhir": 77,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah sebutan 'penipu' merujuk pada penjual sebagai pelaku atau sekadar makian terhadap platform Blibli."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 131,
+   "akhir": 138,
+   "teks": "tokonya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah 'tokonya' cukup jelas sebagai peran pelaku yang membatalkan pesanan atau sekadar keterangan asal pembatalan."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 187,
+   "akhir": 194,
+   "teks": "buahnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 234,
+   "akhir": 240,
+   "teks": "blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 277,
+   "akhir": 297,
+   "teks": "kesalahan pengiriman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah 'kesalahan pengiriman' dalam kalimat larangan ini termasuk dalih penipuan pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:1a1d577b-0e6e-4983-b3dd-0baa79b5553e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 27,
+   "akhir": 33,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 51,
+   "akhir": 79,
+   "teks": "brng yg dtng pasti GK sesuai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini berupa keluhan umum tentang barang yang tidak sesuai sehingga masih ragu apakah tergolong MODUS."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 128,
+   "akhir": 134,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 310,
+   "akhir": 327,
+   "teks": "brng tidak sesuai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 356,
+   "akhir": 374,
+   "teks": "brng GK bs d pakai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dipandang sebagai dampak kondisi barang yang diterima, bukan cara pelaku secara langsung."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

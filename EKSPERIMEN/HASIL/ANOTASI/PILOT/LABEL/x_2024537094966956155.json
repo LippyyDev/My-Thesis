@@ -1,0 +1,364 @@
+{
+ "doc_id": "x:2024537094966956155",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 61,
+   "akhir": 66,
+   "teks": "kost2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 67,
+   "akhir": 70,
+   "teks": "400",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan ini merujuk jumlah uang DP, namun dipisahkan kata 'kost2' dari kata transaksi 'dp'."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 77,
+   "akhir": 94,
+   "teks": "gak ada kost2 nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK 'kost2' pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 85,
+   "akhir": 90,
+   "teks": "kost2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS 'gak ada kost2 nya' pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 159,
+   "akhir": 168,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 189,
+   "akhir": 200,
+   "teks": "google maps",
+   "varian": "BAKU",
+   "kanonik": "Google Maps",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 243,
+   "akhir": 251,
+   "teks": "WhatsApp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 268,
+   "akhir": 279,
+   "teks": "google maps",
+   "varian": "BAKU",
+   "kanonik": "Google Maps",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 332,
+   "akhir": 344,
+   "teks": "pemilik kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "OBJEK",
+   "mulai": 387,
+   "akhir": 396,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 401,
+   "akhir": 418,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 419,
+   "akhir": 469,
+   "teks": "mengirimkan foto-foto yang terlihat sangat menarik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan pelaku mengirim foto menarik dapat dipandang sebagai bujukan penipuan, namun juga bisa dianggap rincian kronologi biasa."
+  },
+  {
+   "id": "e13",
+   "tipe": "OBJEK",
+   "mulai": 515,
+   "akhir": 524,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "PELAKU",
+   "mulai": 549,
+   "akhir": 566,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "MODUS",
+   "mulai": 584,
+   "akhir": 622,
+   "teks": "kost-kost sudah disewa oleh orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK 'kost-kost' pada tahap PILOT."
+  },
+  {
+   "id": "e16",
+   "tipe": "OBJEK",
+   "mulai": 584,
+   "akhir": 593,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS 'kost-kost sudah disewa oleh orang lain' pada tahap PILOT."
+  },
+  {
+   "id": "e17",
+   "tipe": "MODUS",
+   "mulai": 627,
+   "akhir": 674,
+   "teks": "menawarkan saya untuk membayar DP secara online",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang memuat kata 'untuk' sebagai pelengkap verba 'menawarkan' dan dihentikan sebelum klausa tujuan 'untuk memesan kost-kost'."
+  },
+  {
+   "id": "e18",
+   "tipe": "OBJEK",
+   "mulai": 689,
+   "akhir": 698,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "NOMINAL",
+   "mulai": 746,
+   "akhir": 756,
+   "teks": "Rp 400.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e20",
+   "tipe": "PELAKU",
+   "mulai": 789,
+   "akhir": 806,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e21",
+   "tipe": "OBJEK",
+   "mulai": 902,
+   "akhir": 907,
+   "teks": "kost2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e22",
+   "tipe": "PELAKU",
+   "mulai": 940,
+   "akhir": 952,
+   "teks": "pemilik kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e23",
+   "tipe": "OBJEK",
+   "mulai": 975,
+   "akhir": 984,
+   "teks": "kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e24",
+   "tipe": "PELAKU",
+   "mulai": 993,
+   "akhir": 1010,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e25",
+   "tipe": "MODUS",
+   "mulai": 1028,
+   "akhir": 1060,
+   "teks": "harus ada kwitansi secara online",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e26",
+   "tipe": "MODUS",
+   "mulai": 1083,
+   "akhir": 1122,
+   "teks": "disuruh untuk mengirim kan uang 800.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'disuruh' tertulis ganda pada teks asli sehingga diambil rentang terpendek dari kemunculan kedua yang tetap memenuhi definisi."
+  },
+  {
+   "id": "e27",
+   "tipe": "NOMINAL",
+   "mulai": 1115,
+   "akhir": 1122,
+   "teks": "800.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e28",
+   "tipe": "PELAKU",
+   "mulai": 1167,
+   "akhir": 1184,
+   "teks": "pemilik kost-kost",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e29",
+   "tipe": "MODUS",
+   "mulai": 1193,
+   "akhir": 1236,
+   "teks": "nomor WhatsApp sudah tidak aktif/ di blokir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM 'WhatsApp' pada tahap PILOT."
+  },
+  {
+   "id": "e30",
+   "tipe": "PLATFORM",
+   "mulai": 1199,
+   "akhir": 1207,
+   "teks": "WhatsApp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS 'nomor WhatsApp sudah tidak aktif/ di blokir' pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan",
+  "V7: e16 (OBJEK) di dalam e15 (MODUS) bukan pola yang diizinkan",
+  "V7: e30 (PLATFORM) di dalam e29 (MODUS) bukan pola yang diizinkan"
+ ]
+}

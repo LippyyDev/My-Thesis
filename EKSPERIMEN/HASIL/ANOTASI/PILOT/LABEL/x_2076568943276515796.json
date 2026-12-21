@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:2076568943276515796",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 51,
+   "akhir": 56,
+   "teks": "TIKET",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 67,
+   "akhir": 81,
+   "teks": "DIMAS HASIBUAN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama ini dipakai pelaku sebagai identitas atau persona saat menjual tiket, tetapi konteks menunjukkan nama tersebut berasal dari KTP penulis yang dicatut."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 87,
+   "akhir": 99,
+   "teks": "PAKE KTP AKU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 144,
+   "akhir": 154,
+   "teks": "TIKET LYKN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
