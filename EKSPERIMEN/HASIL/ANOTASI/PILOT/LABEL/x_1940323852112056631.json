@@ -1,0 +1,73 @@
+{
+ "doc_id": "x:1940323852112056631",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 29,
+   "akhir": 47,
+   "teks": "@collection.putra8",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Akun disebut langsung setelah frasa hampir kena tipu, tetapi teks terpotong sehingga tidak jelas apakah akun ini pelaku atau pihak lain."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 48,
+   "akhir": 61,
+   "teks": "@raka75beauty",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Akun disebut langsung setelah frasa hampir kena tipu, tetapi teks terpotong sehingga tidak jelas apakah akun ini pelaku atau pihak lain."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 92,
+   "akhir": 103,
+   "teks": "tiktok mall",
+   "varian": "BAKU",
+   "kanonik": "TikTok Mall",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 150,
+   "akhir": 163,
+   "teks": "ninja express",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Jasa ekspedisi yang dicatut pelaku tidak tercantum pada kategori PLATFORM sehingga ditandai sebagai PELAKU persona, namun mungkin juga dipandang sebagai PLATFORM."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 181,
+   "akhir": 193,
+   "teks": "tiktok shopp",
+   "varian": "SALAH_KETIK",
+   "kanonik": "TikTok Shop",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Dua nama akun berawalan @ tampak belum disamarkan menjadi @userNNNNN. Jasa ekspedisi pada frasa 'dikirim lewat ninja' tidak ditandai karena bukan pelaku dan tidak tercantum di kategori PLATFORM.",
+ "peringatan_validator": []
+}

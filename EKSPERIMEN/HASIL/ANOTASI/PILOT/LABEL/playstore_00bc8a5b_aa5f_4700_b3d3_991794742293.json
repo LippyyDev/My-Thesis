@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:00bc8a5b-aa5f-4700-b3d3-991794742293",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 42,
+   "akhir": 50,
+   "teks": "set juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'lebih' setelah 'set juta' dikeluarkan sebagai pengubah perkiraan, namun batas akhirnya perlu dipastikan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 77,
+   "akhir": 81,
+   "teks": "tele",
+   "varian": "SINGKATAN",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

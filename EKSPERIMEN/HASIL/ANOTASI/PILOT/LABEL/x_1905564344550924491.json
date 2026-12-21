@@ -1,0 +1,46 @@
+{
+ "doc_id": "x:1905564344550924491",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 94,
+   "akhir": 117,
+   "teks": "diajak koleb cover song",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ajakan kolaborasi menjadi dalih awal penipuan, tetapi cara penipuan rincinya tidak dijelaskan dan judul lagu bertanda kutip dikeluarkan dari batas."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 137,
+   "akhir": 143,
+   "teks": "vtuber",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 227,
+   "akhir": 229,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

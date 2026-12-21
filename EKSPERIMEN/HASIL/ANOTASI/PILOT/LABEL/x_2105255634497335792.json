@@ -1,0 +1,91 @@
+{
+ "doc_id": "x:2105255634497335792",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 24,
+   "akhir": 30,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 41,
+   "akhir": 53,
+   "teks": "TONO PURNAMA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah gelar akademik 'S.KED.' disertakan dalam rentang nama pelaku; diambil rentang terpendek berupa nama inti."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 119,
+   "akhir": 123,
+   "teks": "Raka",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 124,
+   "akhir": 153,
+   "teks": "membawa uang saya sebesar 3jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah frasa ini termasuk perbuatan inti penipuan (MODUS) atau sekadar uraian jumlah uang yang dibawa pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 150,
+   "akhir": 153,
+   "teks": "3jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 183,
+   "akhir": 192,
+   "teks": "mau cicil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 206,
+   "akhir": 235,
+   "teks": "kabur gada respon sama sekali",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

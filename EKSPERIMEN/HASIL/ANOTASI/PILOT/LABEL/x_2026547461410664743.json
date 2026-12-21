@@ -1,0 +1,80 @@
+{
+ "doc_id": "x:2026547461410664743",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 7,
+   "akhir": 16,
+   "teks": "kurir J&T",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 13,
+   "akhir": 16,
+   "teks": "J&T",
+   "varian": "BAKU",
+   "kanonik": "J&T",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "J&T adalah layanan ekspedisi logistik dengan fitur pemesanan aplikasi, sehingga perlu konfirmasi apakah termasuk cakupan PLATFORM."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 23,
+   "akhir": 36,
+   "teks": "pick up paket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Layanan pick up paket dipesan dan dibayar dalam transaksi, namun meragukan apakah jasa penjemputan ekspedisi termasuk OBJEK."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 57,
+   "akhir": 62,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 80,
+   "akhir": 82,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 90,
+   "akhir": 108,
+   "teks": "dibayarin dia dulu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

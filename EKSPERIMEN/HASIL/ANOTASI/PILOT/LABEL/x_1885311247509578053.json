@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1885311247509578053",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 52,
+   "akhir": 57,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks hanya menyebut gagal mendapat tiket dan hampir kena scam tanpa kata beli atau pesan secara eksplisit serta tidak menyebut jenis tiket secara langsung."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

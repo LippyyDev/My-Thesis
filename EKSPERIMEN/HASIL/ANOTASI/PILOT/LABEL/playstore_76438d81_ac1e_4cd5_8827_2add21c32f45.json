@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:76438d81-ac1e-4cd5-8827-2add21c32f45",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 19,
+   "akhir": 44,
+   "teks": "minta d kembalikan refund",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'dana' sebelum frasa ikut masuk sebagai subjek permintaan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 52,
+   "akhir": 75,
+   "teks": "sedang perbaikan sistem",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 90,
+   "akhir": 118,
+   "teks": "nnti terjadi daoubel tagihan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 165,
+   "akhir": 176,
+   "teks": "PT.easycash",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama rekening tujuan transfer yang diduga dipakai pelaku, namun berbentuk nama badan usaha yang memuat nama platform."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 168,
+   "akhir": 176,
+   "teks": "easycash",
+   "varian": "BAKU",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

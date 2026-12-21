@@ -1,0 +1,90 @@
+{
+ "doc_id": "x:1993559393657557213",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 28,
+   "akhir": 34,
+   "teks": "zeroni",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Konteks DP 600rb menunjukkan zeroni merupakan barang yang dipesan, tetapi jenis barangnya tidak dijelaskan eksplisit dalam teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 57,
+   "akhir": 62,
+   "teks": "600rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 67,
+   "akhir": 89,
+   "teks": "menghilang di group WA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 87,
+   "akhir": 89,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam rentang MODUS di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 94,
+   "akhir": 113,
+   "teks": "X nya jg deactivate",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Rentang MODUS memuat PLATFORM di luar dua pola T2 dan meragukan apakah penonaktifan akun termasuk perbuatan inti penipuan atau sekadar keadaan setelah kabur."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 94,
+   "akhir": 95,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam rentang MODUS di luar dua pola tumpukan T2 pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan",
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

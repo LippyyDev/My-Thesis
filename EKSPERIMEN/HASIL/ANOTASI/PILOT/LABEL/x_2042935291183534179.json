@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2042935291183534179",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 83,
+   "akhir": 93,
+   "teks": "jasa ospek",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa 'jasa ospek' menyebut jenis jasa yang dapat dipesan, tetapi setelah kata 'ke' dapat pula dibaca merujuk ke penyedia jasanya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

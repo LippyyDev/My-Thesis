@@ -1,0 +1,89 @@
+{
+ "doc_id": "playstore:bc09aae5-a992-4345-8f99-8aac18043299",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 56,
+   "akhir": 58,
+   "teks": "cs",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa lanjutan 'dari aplikasi ini' tidak memuat nama platform dan diakhiri kata penunjuk 'ini' yang harus dikeluarkan, sehingga dipilih rentang terpendek 'cs'."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 78,
+   "akhir": 116,
+   "teks": "disuruh buka pinjaman di aplikasi lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 128,
+   "akhir": 141,
+   "teks": "masih satu PT",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 147,
+   "akhir": 163,
+   "teks": "meminta kode otp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 174,
+   "akhir": 192,
+   "teks": "syarat dana refund",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 226,
+   "akhir": 233,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 253,
+   "akhir": 256,
+   "teks": "1jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

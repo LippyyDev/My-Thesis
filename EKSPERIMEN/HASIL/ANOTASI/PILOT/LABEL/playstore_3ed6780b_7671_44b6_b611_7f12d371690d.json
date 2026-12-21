@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:3ed6780b-7671-44b6-b611-7f12d371690d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 120,
+   "akhir": 144,
+   "teks": "mau disebar foto buronan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut bentuk ancaman atau intimidasi pelaku, namun ragu apakah termasuk MODUS penipuan karena lebih berupa teror penagihan daripada tipu daya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

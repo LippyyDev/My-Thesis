@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1900076958828159267",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 35,
+   "akhir": 46,
+   "teks": "tiktok shop",
+   "varian": "BAKU",
+   "kanonik": "TikTok Shop",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 69,
+   "akhir": 75,
+   "teks": "Penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 229,
+   "akhir": 239,
+   "teks": "suruh scan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek yang memenuhi definisi MODUS karena frasa lanjutan setelah kata 'atau' bersifat umum."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

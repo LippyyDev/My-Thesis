@@ -1,0 +1,24 @@
+{
+ "doc_id": "playstore:68e0b956-693c-4ca0-b7a4-89046852fea7",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 74,
+   "akhir": 87,
+   "teks": "hrus pkek TF2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa ini menyebut syarat transfer sebagai cara penipuan tanpa subjek pelaku eksplisit, dan batas akhir antara mengikutkan atau mengeluarkan kata 'segala' masih meragukan sehingga diambil rentang terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,57 @@
+{
+ "doc_id": "playstore:886775a2-99d8-42c4-83a9-0356125e2dbc",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 24,
+   "akhir": 30,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 46,
+   "akhir": 53,
+   "teks": "pembeli",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 55,
+   "akhir": 79,
+   "teks": "minta minta no kartu atm",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 105,
+   "akhir": 138,
+   "teks": "mau tf aja tanpa nanya2 barangnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah perilaku ingin langsung transfer tanpa menanyakan barang termasuk MODUS atau hanya ciri mencurigakan, serta ragu apakah kata keterangan 'langsung' di depan perlu disertakan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
