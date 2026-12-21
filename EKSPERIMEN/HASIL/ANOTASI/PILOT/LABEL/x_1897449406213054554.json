@@ -1,0 +1,24 @@
+{
+ "doc_id": "x:1897449406213054554",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 54,
+   "akhir": 63,
+   "teks": "toko Oren",
+   "varian": "LAINNYA",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Julukan warna untuk Shopee ini tidak disebutkan secara eksplisit dalam panduan sehingga ditandai sebagai PLATFORM varian LAINNYA untuk ditinjau di pilot."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

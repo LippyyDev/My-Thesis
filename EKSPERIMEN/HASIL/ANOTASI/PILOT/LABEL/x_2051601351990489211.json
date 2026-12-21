@@ -1,0 +1,115 @@
+{
+ "doc_id": "x:2051601351990489211",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 11,
+   "akhir": 18,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 19,
+   "akhir": 38,
+   "teks": "TIX FM JNJM DUALITY",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 62,
+   "akhir": 83,
+   "teks": "tiket FM JNJM DUALITY",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas akhir dapat mencakup keterangan lokasi JKT, namun diambil 4 kata sesuai aturan batas 1 sampai 4 kata OBJEK."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 102,
+   "akhir": 113,
+   "teks": "@/okijastip",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 120,
+   "akhir": 121,
+   "teks": "x",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 128,
+   "akhir": 130,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 141,
+   "akhir": 143,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 148,
+   "akhir": 155,
+   "teks": "di blok",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pemblokiran akun korban dapat dipandang sebagai perbuatan pelaku atau sekadar akibat pascapenipuan, sedangkan klausa lengkapnya memuat nama platform dan melebihi 8 kata."
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 161,
+   "akhir": 168,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun yang belum disamarkan karena memakai format @/.",
+ "peringatan_validator": []
+}

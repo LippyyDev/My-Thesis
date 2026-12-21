@@ -1,0 +1,54 @@
+{
+ "doc_id": "playstore:c76321ad-4a9d-4c35-bd93-f1a918f7115a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 87,
+   "akhir": 100,
+   "teks": "admin kredivo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 93,
+   "akhir": 100,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 111,
+   "akhir": 125,
+   "teks": "aktifasi kartu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 126,
+   "akhir": 140,
+   "teks": "minta no kartu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

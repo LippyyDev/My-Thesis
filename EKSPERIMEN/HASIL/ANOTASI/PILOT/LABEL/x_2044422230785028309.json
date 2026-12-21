@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:2044422230785028309",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 39,
+   "akhir": 65,
+   "teks": "nunjukin ngisi data diriku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 74,
+   "akhir": 81,
+   "teks": "kasi VA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut tindakan pelaku memberi VA untuk pembayaran, tetapi kejanggalan penipuannya baru tampak dari tujuan GoPay pada klausa berikutnya."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 89,
+   "akhir": 94,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

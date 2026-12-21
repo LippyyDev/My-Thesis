@@ -1,0 +1,410 @@
+{
+ "doc_id": "x:2059210200389693575",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 129,
+   "akhir": 142,
+   "teks": "Rp335 triliun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 158,
+   "akhir": 168,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG merupakan slot lokasi program pemerintah yang diperjualbelikan dalam peristiwa ini, namun belum pasti memenuhi uji benda atau jasa komersial terpisah."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 184,
+   "akhir": 192,
+   "teks": "Sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 194,
+   "akhir": 209,
+   "teks": "Miliaran rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 457,
+   "akhir": 467,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG merupakan slot lokasi program pemerintah yang diperjualbelikan dalam peristiwa ini, namun belum pasti memenuhi uji benda atau jasa komersial terpisah."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 476,
+   "akhir": 486,
+   "teks": "Rp400 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 529,
+   "akhir": 541,
+   "teks": "Rp1,9 miliar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 730,
+   "akhir": 736,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 753,
+   "akhir": 776,
+   "teks": "orang dekat pejabat BGN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 805,
+   "akhir": 816,
+   "teks": "pejabat BGN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "MODUS",
+   "mulai": 822,
+   "akhir": 860,
+   "teks": "menawarkan jasa pendaftaran titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e12",
+   "tipe": "OBJEK",
+   "mulai": 833,
+   "akhir": 860,
+   "teks": "jasa pendaftaran titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK berada di dalam entitas MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 868,
+   "akhir": 889,
+   "teks": "meminta sejumlah uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "PELAKU",
+   "mulai": 917,
+   "akhir": 942,
+   "teks": "orang-orang tidak dikenal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "PELAKU",
+   "mulai": 1138,
+   "akhir": 1159,
+   "teks": "seseorang di luar BGN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa berinti kata umum 'seseorang' dengan penjelas 'di luar BGN' yang merujuk pada penjual ilegal, sehingga keberadaannya sebagai PELAKU perlu diperiksa."
+  },
+  {
+   "id": "e16",
+   "tipe": "OBJEK",
+   "mulai": 1173,
+   "akhir": 1183,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG merupakan slot lokasi program pemerintah yang diperjualbelikan dalam peristiwa ini, namun belum pasti memenuhi uji benda atau jasa komersial terpisah."
+  },
+  {
+   "id": "e17",
+   "tipe": "PELAKU",
+   "mulai": 1261,
+   "akhir": 1267,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "NOMINAL",
+   "mulai": 1330,
+   "akhir": 1342,
+   "teks": "Rp1,9 miliar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "OBJEK",
+   "mulai": 1439,
+   "akhir": 1449,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Titik SPPG merupakan slot lokasi program pemerintah yang diperjualbelikan dalam peristiwa ini, namun belum pasti memenuhi uji benda atau jasa komersial terpisah."
+  },
+  {
+   "id": "e20",
+   "tipe": "PELAKU",
+   "mulai": 1871,
+   "akhir": 1881,
+   "teks": "pihak luar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa berinti kata umum 'pihak' dengan penjelas 'luar' yang merujuk pada pelaku di luar BGN, sehingga keberadaannya sebagai PELAKU perlu diperiksa."
+  },
+  {
+   "id": "e21",
+   "tipe": "NOMINAL",
+   "mulai": 2079,
+   "akhir": 2092,
+   "teks": "Rp335 triliun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e22",
+   "tipe": "PELAKU",
+   "mulai": 2286,
+   "akhir": 2294,
+   "teks": "sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e23",
+   "tipe": "NOMINAL",
+   "mulai": 2963,
+   "akhir": 2972,
+   "teks": "Rp250.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e24",
+   "tipe": "NOMINAL",
+   "mulai": 2980,
+   "akhir": 2989,
+   "teks": "Rp400.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e25",
+   "tipe": "PELAKU",
+   "mulai": 3041,
+   "akhir": 3049,
+   "teks": "sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e26",
+   "tipe": "MODUS",
+   "mulai": 3055,
+   "akhir": 3079,
+   "teks": "menjual titik SPPG palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e27",
+   "tipe": "OBJEK",
+   "mulai": 3063,
+   "akhir": 3073,
+   "teks": "titik SPPG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Titik SPPG belum pasti memenuhi uji benda atau jasa komersial terpisah dan berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e28",
+   "tipe": "NOMINAL",
+   "mulai": 3092,
+   "akhir": 3104,
+   "teks": "Rp1,9 miliar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e29",
+   "tipe": "NOMINAL",
+   "mulai": 3233,
+   "akhir": 3242,
+   "teks": "triliunan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e30",
+   "tipe": "PELAKU",
+   "mulai": 3504,
+   "akhir": 3514,
+   "teks": "pihak luar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa berinti kata umum 'pihak' dengan penjelas 'luar' yang merujuk pada pelaku pemalsuan akses, sehingga keberadaannya sebagai PELAKU perlu diperiksa."
+  },
+  {
+   "id": "e31",
+   "tipe": "MODUS",
+   "mulai": 3540,
+   "akhir": 3556,
+   "teks": "memalsukan akses",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e32",
+   "tipe": "PELAKU",
+   "mulai": 3687,
+   "akhir": 3695,
+   "teks": "sindikat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e33",
+   "tipe": "NOMINAL",
+   "mulai": 3744,
+   "akhir": 3756,
+   "teks": "ratusan juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e34",
+   "tipe": "NOMINAL",
+   "mulai": 3764,
+   "akhir": 3779,
+   "teks": "miliaran rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e12 (OBJEK) di dalam e11 (MODUS) bukan pola yang diizinkan",
+  "V7: e27 (OBJEK) di dalam e26 (MODUS) bukan pola yang diizinkan"
+ ]
+}

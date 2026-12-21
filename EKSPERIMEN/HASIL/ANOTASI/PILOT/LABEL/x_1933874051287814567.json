@@ -1,0 +1,56 @@
+{
+ "doc_id": "x:1933874051287814567",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 59,
+   "akhir": 66,
+   "teks": "Digetok",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada cara penipuan berupa pematokan harga tidak wajar, namun hanya satu kata dalam bentuk pasif sehingga keberadaannya sebagai MODUS masih ragu."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 67,
+   "akhir": 78,
+   "teks": "sopir taksi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 80,
+   "akhir": 93,
+   "teks": "dimintai uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 99,
+   "akhir": 105,
+   "teks": "warlok",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,107 @@
+{
+ "doc_id": "playstore:c1a05115-021f-4d69-8fc9-8f606a119912",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 24,
+   "akhir": 31,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 89,
+   "akhir": 94,
+   "teks": "oknmu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 109,
+   "akhir": 125,
+   "teks": "kerja di kredivo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Dalih penyamaran berupa klausa verba yang memuat PLATFORM pada tahap PILOT, namun ragu apakah termasuk MODUS atau cukup PLATFORM saja."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 118,
+   "akhir": 125,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 207,
+   "akhir": 237,
+   "teks": "Org yG tidak bertanggung jawab",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pelaku sebagai frasa orang dengan penjelas seperti orang tidak dikenal, namun memuat singkatan kata yang (yG)."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 270,
+   "akhir": 277,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 332,
+   "akhir": 339,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 405,
+   "akhir": 412,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

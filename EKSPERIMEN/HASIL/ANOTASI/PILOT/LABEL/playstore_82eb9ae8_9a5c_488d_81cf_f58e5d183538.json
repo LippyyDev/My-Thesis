@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:82eb9ae8-9a5c-488d-81cf-f58e5d183538",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 36,
+   "akhir": 42,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata penipu muncul secara umum dalam frasa kebanyakan penipu pada keluhan tentang aplikasi, bukan merujuk langsung pada satu pelaku spesifik, sehingga keberadaan entitas PELAKU masih ragu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

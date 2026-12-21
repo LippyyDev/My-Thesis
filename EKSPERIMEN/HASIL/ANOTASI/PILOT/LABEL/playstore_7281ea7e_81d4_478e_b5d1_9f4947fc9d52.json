@@ -1,0 +1,100 @@
+{
+ "doc_id": "playstore:7281ea7e-81d4-478e-b5d1-9f4947fc9d52",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 7,
+   "akhir": 11,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata toko merujuk pihak penjual yang tidak amanah setelah klausa relatif dikeluarkan, namun berdiri sendiri tanpa penjelas penipu."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 26,
+   "akhir": 53,
+   "teks": "deskripsi apa yg datang apa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 109,
+   "akhir": 118,
+   "teks": "lazadanya",
+   "varian": "LAINNYA",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 177,
+   "akhir": 183,
+   "teks": "LAZADA",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 218,
+   "akhir": 232,
+   "teks": "TOKO PENIPUNYA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 295,
+   "akhir": 301,
+   "teks": "LAZADA",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 379,
+   "akhir": 390,
+   "teks": "TOKO PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 391,
+   "akhir": 423,
+   "teks": "PROMO BARANG APA YANG DATANG APA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:047404e3-0eec-4572-b7b9-c33870883047",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 104,
+   "akhir": 136,
+   "teks": "pihak yg tidak bertanggung jawab",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merujuk pelaku dengan penjelas pada kata umum pihak, namun memuat penghubung klausa yg dan frasa tidak bertanggung jawab."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 138,
+   "akhir": 143,
+   "teks": "Oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 144,
+   "akhir": 171,
+   "teks": "masuk menggunakan akun saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut perbuatan pelaku mengakses akun korban untuk mengambil saldo, namun agak dekat dengan pernyataan umum pengambilalihan akun."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 197,
+   "akhir": 204,
+   "teks": "LinkAja",
+   "varian": "BAKU",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

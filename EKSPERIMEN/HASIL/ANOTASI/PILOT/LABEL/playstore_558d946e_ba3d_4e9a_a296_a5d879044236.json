@@ -1,0 +1,137 @@
+{
+ "doc_id": "playstore:558d946e-ba3d-4e9a-a296-a5d879044236",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 9,
+   "akhir": 15,
+   "teks": "lajada",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 20,
+   "akhir": 25,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 28,
+   "akhir": 35,
+   "teks": "pegawai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah pronomina 'anda' pada 'pegawai anda' perlu dimasukkan; diambil rentang terpendek."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 44,
+   "akhir": 55,
+   "teks": "tukang tipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Berfungsi sebagai predikat nomina dalam klausa relatif 'yg tukang tipu' yang merujuk peran pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 78,
+   "akhir": 84,
+   "teks": "lajada",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 121,
+   "akhir": 126,
+   "teks": "Shopi",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut hanya sebagai pembanding, bukan tempat kejadian, saluran kontak, atau pihak yang dikeluhkan."
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 177,
+   "akhir": 186,
+   "teks": "Rp 636000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 199,
+   "akhir": 208,
+   "teks": "bayar cod",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 210,
+   "akhir": 235,
+   "teks": "di suruh TF dulu uang nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 264,
+   "akhir": 279,
+   "teks": "orng tukng tipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 365,
+   "akhir": 371,
+   "teks": "lajada",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
