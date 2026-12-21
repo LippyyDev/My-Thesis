@@ -1,0 +1,159 @@
+{
+ "doc_id": "x:1901659162008052009",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 63,
+   "akhir": 77,
+   "teks": "orderan fiktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 94,
+   "akhir": 99,
+   "teks": "risol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata risol di sini menyebut jenis usaha korban, bukan langsung pada klausa pemesanan, meski merujuk barang yang sama dengan yang dipesan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 245,
+   "akhir": 258,
+   "teks": "staff penting",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah frasa lokatif 'di perusahaan' ikut masuk ke dalam frasa persona pelaku."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 284,
+   "akhir": 290,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 295,
+   "akhir": 317,
+   "teks": "mau pesan 700pcs risol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Ragu apakah frasa pemesanan awal ini termasuk MODUS, dan rentangnya memuat OBJEK pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 312,
+   "akhir": 317,
+   "teks": "risol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 454,
+   "akhir": 460,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 507,
+   "akhir": 551,
+   "teks": "sistem pesen bahan di supplier ditalangi dlu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klausa iming-iming melebihi delapan kata sehingga dipotong pada klausa inti pertama, dan kata 'sistem' di awal berpotensi dikeluarkan."
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 552,
+   "akhir": 575,
+   "teks": "nanti dibayar pas ambil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Merupakan klausa inti kedua hasil pemotongan uraian iming-iming yang melebihi delapan kata."
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 655,
+   "akhir": 676,
+   "teks": "pesanan tidak diambil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 687,
+   "akhir": 695,
+   "teks": "sipenipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata penunjuk 'si' menempel tanpa spasi pada 'penipu' sehingga ditandai utuh agar tepi rentang tetap berada di batas kata."
+  },
+  {
+   "id": "e12",
+   "tipe": "NOMINAL",
+   "mulai": 754,
+   "akhir": 760,
+   "teks": "3jt an",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (OBJEK) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

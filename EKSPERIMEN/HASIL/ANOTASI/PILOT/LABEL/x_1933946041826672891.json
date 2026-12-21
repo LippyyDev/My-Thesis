@@ -1,0 +1,113 @@
+{
+ "doc_id": "x:1933946041826672891",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 26,
+   "akhir": 32,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata PENIPU dipakai sebagai predikat pada frasa orang ini dan bukan frasa rujukan langsung, sehingga perlu dipastikan apakah ditandai sebagai PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 73,
+   "akhir": 84,
+   "teks": "DEWI WIBOWO",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 105,
+   "akhir": 123,
+   "teks": "LS BLACKPINK VER 2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 133,
+   "akhir": 150,
+   "teks": "+62 823‐8727‐7525",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 151,
+   "akhir": 157,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 160,
+   "akhir": 169,
+   "teks": "@jokoshop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 170,
+   "akhir": 172,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 175,
+   "akhir": 186,
+   "teks": "n.vhitaku.3",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 197,
+   "akhir": 212,
+   "teks": "pake foto orang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

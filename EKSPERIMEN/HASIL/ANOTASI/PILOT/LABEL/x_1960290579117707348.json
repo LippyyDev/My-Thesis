@@ -1,0 +1,32 @@
+{
+ "doc_id": "x:1960290579117707348",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 112,
+   "akhir": 138,
+   "teks": "oknum salah satu ekspedisi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 144,
+   "akhir": 149,
+   "teks": "8,5jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

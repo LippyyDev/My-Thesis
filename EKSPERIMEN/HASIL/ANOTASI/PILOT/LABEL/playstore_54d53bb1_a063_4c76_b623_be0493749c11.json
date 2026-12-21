@@ -1,0 +1,76 @@
+{
+ "doc_id": "playstore:54d53bb1-a063-4c76-b623-be0493749c11",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 17,
+   "akhir": 34,
+   "teks": "pegawai Bukalapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 25,
+   "akhir": 34,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 45,
+   "akhir": 61,
+   "teks": "pelapak penipuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 77,
+   "akhir": 82,
+   "teks": "3juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 83,
+   "akhir": 92,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 198,
+   "akhir": 204,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

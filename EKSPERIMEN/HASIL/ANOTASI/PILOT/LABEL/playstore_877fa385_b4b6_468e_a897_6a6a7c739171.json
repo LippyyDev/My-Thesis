@@ -1,0 +1,95 @@
+{
+ "doc_id": "playstore:877fa385-b4b6-468e-a897-6a6a7c739171",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 19,
+   "akhir": 31,
+   "teks": "Electro Volt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 73,
+   "akhir": 86,
+   "teks": "salah packing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dianggap perbuatan pelaku dalam rangkaian penipuan, tetapi juga bisa dipandang hanya sebagai kesalahan pengemasan."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 121,
+   "akhir": 131,
+   "teks": "GK dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal masih ragu apakah cukup pada frasa inti GK dikirim atau perlu mencakup janji palsu mau kirim malah di depannya."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 200,
+   "akhir": 219,
+   "teks": "chat saya GK di blz",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tidak membalas pesan menunjukkan sikap pelaku menghindari tanggung jawab, tetapi belum tentu termasuk cara inti penipuan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 241,
+   "akhir": 247,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 281,
+   "akhir": 287,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 327,
+   "akhir": 345,
+   "teks": "toko toko penipuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merujuk pada toko penipu secara umum di masa depan, bukan langsung menunjuk pelaku spesifik pada peristiwa yang diceritakan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

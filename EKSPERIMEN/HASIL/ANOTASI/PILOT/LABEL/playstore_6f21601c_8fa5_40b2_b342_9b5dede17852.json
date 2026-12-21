@@ -1,0 +1,43 @@
+{
+ "doc_id": "playstore:6f21601c-8fa5-40b2-b342-9b5dede17852",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 53,
+   "akhir": 58,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 59,
+   "akhir": 65,
+   "teks": "99.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 76,
+   "akhir": 80,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

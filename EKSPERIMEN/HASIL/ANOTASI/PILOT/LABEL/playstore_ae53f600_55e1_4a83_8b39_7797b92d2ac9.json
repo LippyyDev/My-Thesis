@@ -1,0 +1,115 @@
+{
+ "doc_id": "playstore:ae53f600-55e1-4a83-8b39-7797b92d2ac9",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 70,
+   "akhir": 77,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 86,
+   "akhir": 110,
+   "teks": "ngirim barang ga lengkap",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'sengaja' sebelum frasa ini mungkin dianggap bagian perbuatan pelaku, sehingga diambil rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 209,
+   "akhir": 216,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 244,
+   "akhir": 251,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 274,
+   "akhir": 299,
+   "teks": "uang saya ga dikembalikan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini berada di batas antara perbuatan pelaku yang menjadi inti penipuan dan akibat kerugian di sisi korban."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 320,
+   "akhir": 326,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 344,
+   "akhir": 348,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'toko' merujuk pada toko penjual yang dilaporkan, namun berdiri sendiri tanpa nama diri atau penjelas peran."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 383,
+   "akhir": 389,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 397,
+   "akhir": 403,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

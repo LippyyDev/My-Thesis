@@ -1,0 +1,61 @@
+{
+ "doc_id": "playstore:27f1fa99-e9d2-47d9-b9cf-d4ed211c49e0",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 364,
+   "akhir": 372,
+   "teks": "easycash",
+   "varian": "BAKU",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 459,
+   "akhir": 499,
+   "teks": "mudah pinjam di easy cash sampai 100juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Iming-iming isi iklan promosi aplikasi yang dikeluhkan sebagai scam, dan rentangnya memuat PLATFORM di dalamnya."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 475,
+   "akhir": 484,
+   "teks": "easy cash",
+   "varian": "SPASI",
+   "kanonik": "Easycash",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang MODUS yang merupakan tumpukan di luar dua pola utama."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 492,
+   "akhir": 499,
+   "teks": "100juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

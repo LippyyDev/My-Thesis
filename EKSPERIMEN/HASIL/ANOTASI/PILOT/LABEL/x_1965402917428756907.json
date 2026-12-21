@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:1965402917428756907",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 52,
+   "akhir": 65,
+   "teks": "@hana18gadget",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 70,
+   "akhir": 76,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Dipisahkan pada garis miring dari kata berikutnya menjadi rentang terpendek yang memenuhi definisi peran pelaku."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 77,
+   "akhir": 84,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Dipisahkan pada garis miring dari kata sebelumnya menjadi rentang terpendek yang memenuhi definisi peran pelaku."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 150,
+   "akhir": 152,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama akun pelaku pada teks tampak belum disamarkan menjadi pseudonim.",
+ "peringatan_validator": []
+}

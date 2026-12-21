@@ -1,0 +1,73 @@
+{
+ "doc_id": "x:1959100463896568296",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 20,
+   "akhir": 26,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 37,
+   "akhir": 56,
+   "teks": "Eka Saputra Siregar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 57,
+   "akhir": 85,
+   "teks": "pake tiket atas nama ade aku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS ini memuat entitas OBJEK di dalamnya di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 62,
+   "akhir": 67,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK ini berada di dalam rentang MODUS di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 161,
+   "akhir": 165,
+   "teks": "andi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama ini disalahkan penulis atas rusaknya nama adiknya sehingga kemungkinan menunjuk pelaku, tetapi hubungannya dengan nama pelaku sebelumnya tidak dijelaskan secara eksplisit."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

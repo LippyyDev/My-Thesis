@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:45082ccc-b744-4587-aad3-c8c7579622de",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 28,
+   "akhir": 44,
+   "teks": "dapatkan 300.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merujuk pada tawaran atau iming-iming promo referral, namun diragukan apakah memenuhi definisi MODUS karena tertulis sebagai frasa tujuan setelah kata 'untuk'."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 37,
+   "akhir": 44,
+   "teks": "300.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 132,
+   "akhir": 140,
+   "teks": "1 rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

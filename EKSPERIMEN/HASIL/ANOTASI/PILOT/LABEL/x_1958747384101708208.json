@@ -1,0 +1,99 @@
+{
+ "doc_id": "x:1958747384101708208",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 39,
+   "akhir": 53,
+   "teks": "buku statistik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 59,
+   "akhir": 73,
+   "teks": "kasih harga 80",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut tindakan penjual mematok harga tinggi yang disebut penulis hampir menjadi penipuan, tetapi bisa juga dianggap tawar-menawar biasa."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 71,
+   "akhir": 73,
+   "teks": "80",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang langsung mengikuti kata harga dan merujuk nominal uang."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 101,
+   "akhir": 103,
+   "teks": "35",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang merujuk nominal harga barang dalam konteks perbandingan harga, tetapi tidak langsung mengikuti kata transaksi."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 116,
+   "akhir": 118,
+   "teks": "50",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang merujuk nominal harga barang dalam konteks perbandingan harga, tetapi tidak langsung mengikuti kata transaksi."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 125,
+   "akhir": 127,
+   "teks": "80",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang mengulang nominal harga barang, tetapi tidak langsung mengikuti kata transaksi."
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 145,
+   "akhir": 147,
+   "teks": "45",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang merujuk nominal harga kesepakatan setelah kata dealnya di."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

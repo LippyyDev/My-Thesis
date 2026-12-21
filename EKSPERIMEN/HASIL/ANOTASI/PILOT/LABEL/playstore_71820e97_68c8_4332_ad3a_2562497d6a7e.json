@@ -1,0 +1,53 @@
+{
+ "doc_id": "playstore:71820e97-68c8-4332-ad3a-2562497d6a7e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 0,
+   "akhir": 30,
+   "teks": "menyebarkan data secara ilegal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan ilegal terhadap data korban, namun diragukan apakah tergolong modus penipuan atau sekadar penyalahgunaan oleh layanan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 35,
+   "akhir": 62,
+   "teks": "memblokir semua akses gogle",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Perbuatan memblokir akses diragukan apakah termasuk modus penipuan, batas akhir diambil sebelum kata 'saya' sebagai rentang terpendek, dan rentang ini memuat PLATFORM pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 57,
+   "akhir": 62,
+   "teks": "gogle",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Google",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS di luar dua pola T2 pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

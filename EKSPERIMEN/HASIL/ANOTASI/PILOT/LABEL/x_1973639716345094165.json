@@ -1,0 +1,244 @@
+{
+ "doc_id": "x:1973639716345094165",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 35,
+   "akhir": 47,
+   "teks": "order fiktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 66,
+   "akhir": 74,
+   "teks": "grab car",
+   "varian": "SPASI",
+   "kanonik": "GrabCar",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 286,
+   "akhir": 290,
+   "teks": "tari",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 308,
+   "akhir": 326,
+   "teks": "memesankan adiknya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai alasan pelaku dalam skenario order fiktif, namun merupakan bagian kronologi yang kurang khas sebagai modus umum."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 645,
+   "akhir": 656,
+   "teks": "nomer asing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada penelepon pelaku yang tidak dikenal tanpa menyebut nilai nomor teleponnya."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 683,
+   "akhir": 704,
+   "teks": "customer service grab",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 700,
+   "akhir": 704,
+   "teks": "grab",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 747,
+   "akhir": 778,
+   "teks": "melanggar dgn memeberikan no.hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang terpendek untuk dalih pelanggaran; kata sdh di depannya dapat pula dipertimbangkan masuk."
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 816,
+   "akhir": 828,
+   "teks": "order fiktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang terpendek untuk dalih order fiktif; frasa terk3na order fiktif dapat pula dipertimbangkan."
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 1036,
+   "akhir": 1069,
+   "teks": "mengembalikan saldo dompet kredit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang inti tawaran pengembalian palsu; penjelas yang terpotong di belakangnya dapat pula dipertimbangkan."
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 1147,
+   "akhir": 1156,
+   "teks": "penelepon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 1166,
+   "akhir": 1176,
+   "teks": "admin grab",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "PLATFORM",
+   "mulai": 1172,
+   "akhir": 1176,
+   "teks": "grab",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "MODUS",
+   "mulai": 1181,
+   "akhir": 1225,
+   "teks": "meminta untuk memindahkan semua saldo ke ovo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS secara wajar memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e15",
+   "tipe": "PLATFORM",
+   "mulai": 1222,
+   "akhir": 1225,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e16",
+   "tipe": "MODUS",
+   "mulai": 1239,
+   "akhir": 1270,
+   "teks": "mengirim semacam tagihan di ovo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS secara wajar memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e17",
+   "tipe": "PLATFORM",
+   "mulai": 1267,
+   "akhir": 1270,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e18",
+   "tipe": "MODUS",
+   "mulai": 1285,
+   "akhir": 1297,
+   "teks": "pengembalian",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Didahului kata isyarat kedoknya sebagai dalih palsu, tetapi hanya terdiri dari satu kata."
+  },
+  {
+   "id": "e19",
+   "tipe": "MODUS",
+   "mulai": 1310,
+   "akhir": 1343,
+   "teks": "harus klik bayar dan masukkan pin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menjelaskan mekanisme jebakan tagihan palsu yang diwajibkan kepada korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e15 (PLATFORM) di dalam e14 (MODUS) bukan pola yang diizinkan",
+  "V7: e17 (PLATFORM) di dalam e16 (MODUS) bukan pola yang diizinkan"
+ ]
+}

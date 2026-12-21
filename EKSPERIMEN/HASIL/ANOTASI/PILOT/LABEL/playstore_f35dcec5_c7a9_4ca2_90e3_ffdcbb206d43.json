@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:f35dcec5-c7a9-4ca2-90e3-ffdcbb206d43",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 13,
+   "akhir": 23,
+   "teks": "orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa 'orang lain' merujuk pelaku peretasan dengan penjelas 'lain', namun masih cukup umum seperti 'seseorang'."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 31,
+   "akhir": 47,
+   "teks": "diganti emailnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Mengganti email merupakan perbuatan pelaku untuk mengambil alih akun, namun dapat juga dipandang sebagai akibat peretasan."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 92,
+   "akhir": 97,
+   "teks": "1,3jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 188,
+   "akhir": 194,
+   "teks": "1,3 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:73dac326-ab31-466c-935e-4ea96354ddc2",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 77,
+   "akhir": 81,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada frasa 'saldo dana' ambigu antara nama platform DANA dan istilah umum uang tanpa petunjuk tegas lain di teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 96,
+   "akhir": 104,
+   "teks": "680 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 120,
+   "akhir": 129,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 156,
+   "akhir": 160,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada frasa 'saldo dana' ambigu antara nama platform DANA dan istilah umum uang tanpa petunjuk tegas lain di teks."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 170,
+   "akhir": 178,
+   "teks": "bukalapk",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2059190192691634329",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 28,
+   "akhir": 31,
+   "teks": "300",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang langsung mengikuti kata transaksi bayar dan dibaca sebagai jumlah uang."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 37,
+   "akhir": 42,
+   "teks": "iklan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk jasa pemasangan iklan yang dibayar, namun disebut singkat tanpa kata jasa."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
