@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:586a6f19-b8f8-4396-94db-6434b734798a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 21,
+   "akhir": 36,
+   "teks": "penjual jasanya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 37,
+   "akhir": 43,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' berfungsi sebagai predikat bagi 'penjual jasanya', bukan rujukan pelaku terpisah, tetapi subjeknya pelaku manusia bukan aplikasi sehingga keberadaannya sebagai PELAKU diragukan."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 63,
+   "akhir": 68,
+   "teks": "630rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

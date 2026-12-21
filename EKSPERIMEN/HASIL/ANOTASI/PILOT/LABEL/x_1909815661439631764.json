@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1909815661439631764",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 165,
+   "akhir": 169,
+   "teks": "cust",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penulis belum memastikan apakah pelanggan ini hampir menipu atau memang jujur, sehingga statusnya sebagai pelaku masih ragu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

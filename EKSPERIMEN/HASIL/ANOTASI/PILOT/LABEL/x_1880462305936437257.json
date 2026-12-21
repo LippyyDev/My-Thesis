@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1880462305936437257",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 76,
+   "akhir": 78,
+   "teks": "ml",
+   "varian": "SINGKATAN",
+   "kanonik": "Mobile Legends",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Singkatan ml merujuk pada gim Mobile Legends sebagai keterangan grup pada peristiwa nonpenipuan, sehingga keberadaannya sebagai PLATFORM masih meragukan."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 104,
+   "akhir": 122,
+   "teks": "arena beyblade ori",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

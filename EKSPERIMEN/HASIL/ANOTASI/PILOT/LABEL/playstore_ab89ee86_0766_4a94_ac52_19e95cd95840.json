@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:ab89ee86-0766-4a94-ac52-19e95cd95840",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 40,
+   "akhir": 46,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

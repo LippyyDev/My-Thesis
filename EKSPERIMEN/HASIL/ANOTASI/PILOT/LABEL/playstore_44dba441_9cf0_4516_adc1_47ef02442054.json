@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:44dba441-9cf0-4516-adc1-47ef02442054",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 183,
+   "akhir": 188,
+   "teks": "4,3jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 269,
+   "akhir": 274,
+   "teks": "admin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai pihak yang dicurigai menyalahgunakan data dalam kalimat tanya retoris terhadap pengelola aplikasi."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 280,
+   "akhir": 318,
+   "teks": "menyalah gunakan/ mencurangi data saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut dugaan perbuatan penyalahgunaan data dalam bentuk pertanyaan retoris tanpa rincian cara teknis."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

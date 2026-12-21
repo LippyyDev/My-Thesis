@@ -1,0 +1,74 @@
+{
+ "doc_id": "x:1937168264674873506",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 33,
+   "akhir": 35,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 72,
+   "akhir": 83,
+   "teks": "minjem duit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal ragu apakah 'dm aku' perlu dimasukkan ke rentang MODUS atau cukup frasa inti permintaan 'minjem duit'."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 123,
+   "akhir": 129,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 135,
+   "akhir": 154,
+   "teks": "nge hack ig temenku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Perbuatan pelaku meretas akun teman untuk menyamar dapat dianggap MODUS namun mirip pernyataan umum 'diretas', dan rentangnya memuat entitas PLATFORM di tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 144,
+   "akhir": 146,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

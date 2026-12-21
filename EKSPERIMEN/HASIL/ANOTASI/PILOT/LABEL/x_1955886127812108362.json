@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1955886127812108362",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 31,
+   "akhir": 57,
+   "teks": "dimintain uang operasional",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan uang operasional oleh pihak yang tidak disebut untuk memproses laporan lebih menyerupai pungli daripada modus penipuan utama dalam teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 92,
+   "akhir": 119,
+   "teks": "surat tanah dipindah tangan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyatakan perbuatan inti pelaku dalam penipuan, namun juga dapat dipandang sebagai akibat atau peristiwa karena cara memperdayanya tidak dirinci."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 123,
+   "akhir": 131,
+   "teks": "temennya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

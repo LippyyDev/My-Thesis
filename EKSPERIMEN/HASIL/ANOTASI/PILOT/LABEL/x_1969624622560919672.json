@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1969624622560919672",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 83,
+   "akhir": 94,
+   "teks": "disuru depo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah keterangan 'tanpa blg apa apa sblmnya' ikut masuk rentang MODUS, sehingga diambil rentang terpendek yang memenuhi definisi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

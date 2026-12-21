@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2027039540846924215",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 22,
+   "akhir": 36,
+   "teks": "minta di bantu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan bantuan lewat DM dikaitkan penulis dengan pengalaman ditipu dan niat jahat, tetapi teks tidak menegaskan pengirim DM sebagai pelaku penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 41,
+   "akhir": 58,
+   "teks": "minta pinjem uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan meminjam uang lewat DM berpotensi menjadi modus pemindahan uang, tetapi teks tidak menegaskan pengirim DM sebagai pelaku penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

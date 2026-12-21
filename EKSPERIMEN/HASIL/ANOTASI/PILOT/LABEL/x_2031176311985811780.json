@@ -1,0 +1,65 @@
+{
+ "doc_id": "x:2031176311985811780",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 231,
+   "akhir": 236,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 246,
+   "akhir": 253,
+   "teks": "SPinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 274,
+   "akhir": 288,
+   "teks": "minta kode OTP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 340,
+   "akhir": 347,
+   "teks": "SPinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 350,
+   "akhir": 359,
+   "teks": "SPaylater",
+   "varian": "BAKU",
+   "kanonik": "SPayLater",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

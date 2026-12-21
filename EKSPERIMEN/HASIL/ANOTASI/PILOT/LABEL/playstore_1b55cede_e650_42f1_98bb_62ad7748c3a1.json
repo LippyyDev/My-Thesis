@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:1b55cede-e650-42f1-98bb-62ad7748c3a1",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 24,
+   "akhir": 31,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 64,
+   "akhir": 73,
+   "teks": "lazadanya",
+   "varian": "LAINNYA",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

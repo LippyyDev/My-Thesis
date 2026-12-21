@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:b715b1af-f20f-4433-ba4b-888fad1fccc9",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 42,
+   "akhir": 48,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 134,
+   "akhir": 145,
+   "teks": "tiktok shop",
+   "varian": "BAKU",
+   "kanonik": "TikTok Shop",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai rekomendasi alternatif, bukan tempat kejadian atau pihak yang dikeluhkan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 156,
+   "akhir": 162,
+   "teks": "shoppy",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai rekomendasi alternatif, bukan tempat kejadian atau pihak yang dikeluhkan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
