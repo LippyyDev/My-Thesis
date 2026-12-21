@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1876024914530259087",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 119,
+   "akhir": 142,
+   "teks": "minta dp sebelum survey",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 186,
+   "akhir": 192,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata ini muncul sebagai predikat hasil pengecekan nomor rekening, namun merujuk pada status pelaku sehingga ditandai."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 225,
+   "akhir": 231,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:7ad34c1b-22b3-42ee-9fe6-8b07b8c4eb61",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 29,
+   "akhir": 33,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 89,
+   "akhir": 124,
+   "teks": "dikirim bukan barang yg di promokan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'yg' di awal dikeluarkan sesuai aturan tepi rentang dan lanjutan setelah titik tidak dimasukkan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 151,
+   "akhir": 160,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

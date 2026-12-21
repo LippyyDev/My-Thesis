@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:fe91e31e-039a-4e43-8e75-d157142c341f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 69,
+   "akhir": 93,
+   "teks": "skor kredit kurang bagus",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa mengikuti kata isyarat 'dengan alasan' dan dibantah penulis sebagai alasan palsu, namun merupakan alasan penolakan pengajuan sehingga belum pasti termasuk dalih modus penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 181,
+   "akhir": 190,
+   "teks": "curi data",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyebut perbuatan inti pengambilan data oleh aplikasi, namun berbentuk tuduhan umum tanpa rincian cara teknis."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

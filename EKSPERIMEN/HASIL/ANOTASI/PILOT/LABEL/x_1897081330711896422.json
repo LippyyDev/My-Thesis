@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1897081330711896422",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 65,
+   "akhir": 72,
+   "teks": "pejabat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pejabat disebut mengambil uang triliunan dalam berita, tetapi konteksnya korupsi dan bukan penipuan yang hampir dialami penulis."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 85,
+   "akhir": 94,
+   "teks": "triliunan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

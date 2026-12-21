@@ -1,0 +1,152 @@
+{
+ "doc_id": "x:1886375829590126865",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 11,
+   "akhir": 18,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 19,
+   "akhir": 45,
+   "teks": "TIKET SEVENTEEN RIGHT HERE",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata JAKARTA di belakangnya adalah penjelas lokasi acara yang membuat frasa menjadi lima kata sehingga dikeluarkan mengikuti batas 1 sampai 4 kata OBJEK."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 57,
+   "akhir": 63,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 64,
+   "akhir": 90,
+   "teks": "TIKET SEVENTEEN RIGHT HERE",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa PURPLE EAST di belakangnya adalah kategori tempat duduk yang membuat rentang melewati batas 4 kata OBJEK sehingga tidak dimasukkan."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 105,
+   "akhir": 108,
+   "teks": "TIX",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Singkatan TIX berarti tiket, tetapi di sini berperan sebagai satuan jumlah setelah angka 2 tepat di belakang nama tiket."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 109,
+   "akhir": 122,
+   "teks": "@real.dimas12",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 127,
+   "akhir": 139,
+   "teks": "NUR ERIYANTI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 140,
+   "akhir": 153,
+   "teks": "0209063526787",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 160,
+   "akhir": 167,
+   "teks": "mandiri",
+   "varian": "BAKU",
+   "kanonik": "Mandiri",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "NOMINAL",
+   "mulai": 180,
+   "akhir": 186,
+   "teks": "1.92jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "OBJEK",
+   "mulai": 192,
+   "akhir": 200,
+   "teks": "e-ticket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk e-ticket yang dikirim pelaku sehingga belum pasti termasuk barang yang dipesan atau benda tipuan pengganti."
+  },
+  {
+   "id": "e12",
+   "tipe": "PLATFORM",
+   "mulai": 238,
+   "akhir": 243,
+   "teks": "ticom",
+   "varian": "SINGKATAN",
+   "kanonik": "tiket.com",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening, nama, dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

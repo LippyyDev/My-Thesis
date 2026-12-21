@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:d99815c4-ebf2-4f2f-b0ab-ea419d7e326e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' berdiri sendiri di awal teks tanpa subjek eksplisit, sehingga meragukan apakah menunjuk pelaku atau predikat bagi aplikasi yang tidak disebut."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 7,
+   "akhir": 57,
+   "teks": "pesanan saya belum sampai statusnya sudah diterima",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang terdiri atas dua klausa sejajar sepanjang tujuh kata yang keduanya diperlukan untuk menunjukkan modus pengiriman fiktif, sehingga batasnya perlu diperiksa."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

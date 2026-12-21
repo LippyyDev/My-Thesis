@@ -1,0 +1,119 @@
+{
+ "doc_id": "playstore:0a7e558c-048c-4c24-bce3-2639dc2f7cb6",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 37,
+   "akhir": 46,
+   "teks": "ekspedisi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 60,
+   "akhir": 76,
+   "teks": "salah pengiriman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 81,
+   "akhir": 120,
+   "teks": "akan melakukan proses pengembalian dana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 122,
+   "akhir": 128,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 129,
+   "akhir": 163,
+   "teks": "menyerahkan resi bukti dari lazada",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 157,
+   "akhir": 163,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 271,
+   "akhir": 294,
+   "teks": "terus menerus ditelepon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dipandang sebagai taktik tekanan pelaku, namun juga dapat dianggap sekadar latar kepanikan korban."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 345,
+   "akhir": 351,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 414,
+   "akhir": 424,
+   "teks": "orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merujuk pihak peretas dan penyalahguna data dengan penjelas, tetapi masih cukup umum dan bersifat keluhan umum."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

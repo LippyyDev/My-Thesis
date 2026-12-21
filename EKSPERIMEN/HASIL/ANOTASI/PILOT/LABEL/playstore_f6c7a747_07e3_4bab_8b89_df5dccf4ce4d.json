@@ -1,0 +1,91 @@
+{
+ "doc_id": "playstore:f6c7a747-07e3-4bab-8b89-df5dccf4ce4d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 22,
+   "akhir": 29,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 42,
+   "akhir": 61,
+   "teks": "barang belum datang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut kondisi barang pesanan belum sampai seperti modus barang tidak dikirim, namun tidak menyebut tindakan pelaku secara eksplisit."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 146,
+   "akhir": 152,
+   "teks": "tablet",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 159,
+   "akhir": 180,
+   "teks": "barang rusak di kasih",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 199,
+   "akhir": 201,
+   "teks": "HP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 202,
+   "akhir": 234,
+   "teks": "di kasih yg tidak sesuai di jual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 410,
+   "akhir": 421,
+   "teks": "toko penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa toko penipu disebut dalam kalimat saran umum, bukan merujuk langsung ke satu pelaku spesifik dalam peristiwa."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

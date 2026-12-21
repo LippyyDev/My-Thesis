@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2104135356589502647",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 62,
+   "akhir": 66,
+   "teks": "yuma",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 135,
+   "akhir": 146,
+   "teks": "tukang tipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa nomina sinonim penipu yang merujuk pada pelaku, namun dipakai secara predikatif."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

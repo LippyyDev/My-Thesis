@@ -1,0 +1,84 @@
+{
+ "doc_id": "x:1933578285415608577",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 15,
+   "akhir": 18,
+   "teks": "min",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Sapaan admin ('min') dituduh menipu dalam teks, tetapi merujuk pada admin layanan yang dikeluhkan sehingga berdekatan dengan keluhan terhadap platform."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 65,
+   "akhir": 67,
+   "teks": "xl",
+   "varian": "BAKU",
+   "kanonik": "XL",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "XL adalah operator telekomunikasi penyedia kuota yang dikeluhkan dan menerima pembayaran, tetapi kategori operator seluler belum disebut eksplisit pada tabel PLATFORM."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 104,
+   "akhir": 107,
+   "teks": "min",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Sapaan admin ('min') kembali dituduh menipu dalam teks, tetapi merujuk pada admin layanan yang dikeluhkan sehingga berdekatan dengan keluhan terhadap platform."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 144,
+   "akhir": 149,
+   "teks": "kuota",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 150,
+   "akhir": 155,
+   "teks": "180rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 217,
+   "akhir": 220,
+   "teks": "min",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Sapaan admin ('min') merujuk pada pihak admin layanan yang sama yang sebelumnya dituduh menipu, tetapi berdekatan dengan keluhan terhadap platform."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

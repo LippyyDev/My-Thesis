@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:2034505688781935022",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 3,
+   "akhir": 9,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata PENIPU muncul sebagai seruan peringatan di awal unggahan tanpa terikat klausa, namun merujuk pada pelaku yang diceritakan."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 98,
+   "akhir": 123,
+   "teks": "jasa cetak stempel instan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 197,
+   "akhir": 225,
+   "teks": "setelah di tf langsung ilang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
