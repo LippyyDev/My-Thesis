@@ -1,0 +1,24 @@
+{
+ "doc_id": "playstore:43b86617-1a9c-46e2-9e26-eefed8f6de0f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 59,
+   "akhir": 84,
+   "teks": "data sy ada yg mengunakan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa ini menyebut penyalahgunaan data oleh pelaku tetapi diragukan apakah tergolong MODUS spesifik atau pernyataan umum, serta batasnya dihentikan sebelum kata 'buat' sehingga belum memuat 'buat pinjam'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

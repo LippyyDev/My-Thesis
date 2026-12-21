@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1985685512393539786",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 269,
+   "akhir": 278,
+   "teks": "jasa joki",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 279,
+   "akhir": 291,
+   "teks": "bayar duluan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas frasa modus dapat mencakup 'jasa joki bayar duluan', namun diambil rentang terpendek 'bayar duluan' yang sudah menyatakan cara penipuan tanpa menumpuk dengan OBJEK."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

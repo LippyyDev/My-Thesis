@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:1875725232927039605",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 58,
+   "akhir": 66,
+   "teks": "ladusing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pihak yang dilapori ini meminta pembayaran dan disebut mengeprank korban, namun bukan pelaku penipuan awal sehingga meragukan apakah termasuk PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 147,
+   "akhir": 174,
+   "teks": "di suruh damai + bayar 10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan membayar ini berasal dari pihak yang dilapori dan bukan dari pelaku penipuan awal sehingga meragukan apakah termasuk MODUS."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 170,
+   "akhir": 174,
+   "teks": "10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 246,
+   "akhir": 254,
+   "teks": "ladusing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pihak yang dilapori ini meminta pembayaran dan disebut mengeprank korban, namun bukan pelaku penipuan awal sehingga meragukan apakah termasuk PELAKU."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

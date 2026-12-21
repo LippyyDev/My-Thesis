@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:70dfad44-aadc-4525-b208-7fe061aaa7b0",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 27,
+   "teks": "Carousell",
+   "varian": "BAKU",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 36,
+   "akhir": 50,
+   "teks": "Penjual penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 59,
+   "akhir": 66,
+   "teks": "Penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada penjual penipu yang memanipulasi rating dengan orderan fiktif, tetapi dapat juga dibaca sebagai bagian dari istilah umum fitur rating penjual."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 104,
+   "akhir": 118,
+   "teks": "orderan fiktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 157,
+   "akhir": 177,
+   "teks": "barang tidak dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

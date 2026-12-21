@@ -1,0 +1,104 @@
+{
+ "doc_id": "x:2033812389628391539",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 36,
+   "akhir": 39,
+   "teks": "BNI",
+   "varian": "BAKU",
+   "kanonik": "BNI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 83,
+   "akhir": 117,
+   "teks": "di perintahkan menggembalikan uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas akhir MODUS dapat berhenti di kata uang atau mencakup frasa dari kartu kreditnya, sehingga dipilih rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 148,
+   "akhir": 151,
+   "teks": "BNI",
+   "varian": "BAKU",
+   "kanonik": "BNI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 168,
+   "akhir": 171,
+   "teks": "BNI",
+   "varian": "BAKU",
+   "kanonik": "BNI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 223,
+   "akhir": 226,
+   "teks": "3jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 273,
+   "akhir": 278,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 299,
+   "akhir": 302,
+   "teks": "BNI",
+   "varian": "BAKU",
+   "kanonik": "BNI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 303,
+   "akhir": 315,
+   "teks": "@wahyu30real",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Belum pasti apakah akun di akhir teks adalah akun pelaku yang dimaksud atau sekadar sebutan akun pengguna lain."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun di akhir teks yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

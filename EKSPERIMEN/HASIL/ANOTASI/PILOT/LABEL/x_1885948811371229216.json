@@ -1,0 +1,62 @@
+{
+ "doc_id": "x:1885948811371229216",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 74,
+   "akhir": 80,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penyebutan penipu bersifat umum dalam kalimat peringatan, bukan merujuk langsung ke satu pelaku spesifik pada peristiwa di kalimat berikutnya."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 120,
+   "akhir": 143,
+   "teks": "disuruh top up ovo 10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT karena nama platform berada di tengah frasa permintaan top up."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 135,
+   "akhir": 138,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM bertumpuk di dalam rentang MODUS pada tahap PILOT di luar dua pola tumpukan yang diizinkan."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 139,
+   "akhir": 143,
+   "teks": "10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

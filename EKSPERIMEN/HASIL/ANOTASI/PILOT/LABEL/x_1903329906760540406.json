@@ -1,0 +1,124 @@
+{
+ "doc_id": "x:1903329906760540406",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 21,
+   "akhir": 29,
+   "teks": "Scammers",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 30,
+   "akhir": 37,
+   "teks": "job kyc",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut jenis dalih tawaran pekerjaan KYC secara ringkas tanpa kata kerja sebagai penjelas Scammers sehingga masih agak ragu apakah cukup spesifik sebagai MODUS."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 57,
+   "akhir": 60,
+   "teks": "bri",
+   "varian": "BAKU",
+   "kanonik": "BRI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 61,
+   "akhir": 76,
+   "teks": "597270496178403",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 80,
+   "akhir": 93,
+   "teks": "LARAS PRATAMA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 125,
+   "akhir": 128,
+   "teks": "2jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 134,
+   "akhir": 140,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 149,
+   "akhir": 159,
+   "teks": "@saritiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 185,
+   "akhir": 197,
+   "teks": "@farahbeauty",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening, nama pemilik rekening, dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,93 @@
+{
+ "doc_id": "x:2056698268063772901",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 8,
+   "akhir": 14,
+   "teks": "TICKET",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 19,
+   "akhir": 25,
+   "teks": "JASWAR",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Jaswar (jasa war tiket) adalah jenis jasa yang dipesan, namun batasnya masih ragu apakah nama konser THE WEEKND di belakangnya ikut masuk rentang."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 98,
+   "akhir": 113,
+   "teks": "@fitri97trusted",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 189,
+   "akhir": 196,
+   "teks": "3,4jtan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 218,
+   "akhir": 224,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 234,
+   "akhir": 246,
+   "teks": "real.anisa27",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tanda @/ berfungsi memutus mention di X sehingga diambil rentang terpendek berupa nama akun tanpa awalan @/."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

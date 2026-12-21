@@ -1,0 +1,85 @@
+{
+ "doc_id": "x:2104494038292550133",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 105,
+   "akhir": 108,
+   "teks": "KAI",
+   "varian": "BAKU",
+   "kanonik": "KAI",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "KAI adalah penyedia layanan transportasi dan pemesanan tiket, namun bukan sepenuhnya layanan digital seperti aplikasi, sehingga perlu konfirmasi apakah termasuk PLATFORM."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 135,
+   "akhir": 140,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 156,
+   "akhir": 179,
+   "teks": "tiket itu udh di refund",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa ini dapat dipandang sebagai perbuatan pelaku memindahkan uang lewat refund maupun sebagai akibat, dan memuat OBJEK pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 156,
+   "akhir": 161,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK ini bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 201,
+   "akhir": 207,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 234,
+   "akhir": 239,
+   "teks": "5.3jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

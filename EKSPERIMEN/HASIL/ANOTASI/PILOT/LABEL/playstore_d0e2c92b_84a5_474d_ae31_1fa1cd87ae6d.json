@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:d0e2c92b-84a5-474d-ae31-1fa1cd87ae6d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 23,
+   "akhir": 29,
+   "teks": "oknnum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 43,
+   "akhir": 51,
+   "teks": "logistik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas frasa persona ambigu antara 'logistik', 'logistik pengiriman', atau 'logistik pengiriman barang', sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 63,
+   "akhir": 82,
+   "teks": "barang yang ketuker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal dalih ambigu antara 'barang yang ketuker' atau 'pengiriman barang yang ketuker', sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 87,
+   "akhir": 101,
+   "teks": "diminta refund",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 112,
+   "akhir": 118,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
