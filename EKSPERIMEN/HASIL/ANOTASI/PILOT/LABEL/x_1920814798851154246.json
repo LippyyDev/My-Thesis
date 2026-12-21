@@ -1,0 +1,61 @@
+{
+ "doc_id": "x:1920814798851154246",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 90,
+   "akhir": 94,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 160,
+   "akhir": 162,
+   "teks": "cs",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 167,
+   "akhir": 183,
+   "teks": "dana kaget palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa modus ini memuat entitas PLATFORM di dalamnya sehingga ditandai tanpa pemotongan pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 167,
+   "akhir": 171,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam MODUS pada tahap PILOT, dan batasnya dipilih pada 'dana' karena tidak pasti apakah fitur 'dana kaget' dihitung sebagai satu sub-merek utuh."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

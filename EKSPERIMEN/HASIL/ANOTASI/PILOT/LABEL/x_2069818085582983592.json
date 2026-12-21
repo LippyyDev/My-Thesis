@@ -1,0 +1,144 @@
+{
+ "doc_id": "x:2069818085582983592",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 8,
+   "akhir": 35,
+   "teks": "SCAMMER AGEN BUS SINAR JAYA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 55,
+   "akhir": 63,
+   "teks": "200 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 74,
+   "akhir": 79,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 84,
+   "akhir": 92,
+   "teks": "Whatsapp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 99,
+   "akhir": 106,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 108,
+   "akhir": 110,
+   "teks": "IG",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 112,
+   "akhir": 124,
+   "teks": "@cahya50zone",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 128,
+   "akhir": 130,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 132,
+   "akhir": 143,
+   "teks": "08642983481",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 157,
+   "akhir": 167,
+   "teks": "KB BUKOPIN",
+   "varian": "BAKU",
+   "kanonik": "KB Bukopin",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 168,
+   "akhir": 179,
+   "teks": "48958645585",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 185,
+   "akhir": 205,
+   "teks": "Adit Rahmawati Utami",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon, nomor rekening, dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

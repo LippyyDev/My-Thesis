@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:bca5c09d-a7a8-4376-8c34-d5b1c04418b7",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 191,
+   "akhir": 207,
+   "teks": "lowongan kerjaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut tema atau dalih penipuan secara ringkas tanpa rincian cara pelaku."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 208,
+   "akhir": 213,
+   "teks": "1.9jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 431,
+   "akhir": 438,
+   "teks": "adakami",
+   "varian": "BAKU",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

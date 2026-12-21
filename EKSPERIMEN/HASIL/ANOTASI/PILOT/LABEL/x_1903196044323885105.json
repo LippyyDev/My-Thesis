@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:1903196044323885105",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 10,
+   "akhir": 13,
+   "teks": "bri",
+   "varian": "BAKU",
+   "kanonik": "BRI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 34,
+   "akhir": 40,
+   "teks": "2,7 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 91,
+   "akhir": 105,
+   "teks": "@corner.nadia6",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 170,
+   "akhir": 181,
+   "teks": "ticket bola",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah nama pertandingan 'japan vs indonesia' ikut rentang OBJEK; diambil rentang terpendek yang memenuhi definisi dan batas 1 sampai 4 kata."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 210,
+   "akhir": 219,
+   "teks": "tiktoknya",
+   "varian": "LAINNYA",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial pelaku yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,61 @@
+{
+ "doc_id": "x:1895367221997887910",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 16,
+   "akhir": 28,
+   "teks": "cleaner/maid",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penulis masih bertanya apakah terkena penipuan sehingga status pelaku belum pasti."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 129,
+   "akhir": 142,
+   "teks": "ada emergency",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Dalih yang disampaikan belum pasti palsu karena penulis masih bertanya, dan batas frasa dalih dapat meluas hingga 'takleh datang on time'."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 209,
+   "akhir": 226,
+   "teks": "takde update lagi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan perilaku tidak memberi kabar setelah deposit dibayar, namun status penipuan masih berupa pertanyaan penulis."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 249,
+   "akhir": 253,
+   "teks": "rm30",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

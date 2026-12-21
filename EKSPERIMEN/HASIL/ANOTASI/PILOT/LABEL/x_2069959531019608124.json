@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2069959531019608124",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 10,
+   "akhir": 20,
+   "teks": "be my eyes",
+   "varian": "BAKU",
+   "kanonik": "Be My Eyes",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Be My Eyes adalah aplikasi layanan digital yang menjadi saluran penulis saat kejadian, tetapi konteks teks menyebutnya dengan kata 'ikut' sehingga keberadaannya sebagai platform masih meragukan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 117,
+   "akhir": 128,
+   "teks": "pedagangnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

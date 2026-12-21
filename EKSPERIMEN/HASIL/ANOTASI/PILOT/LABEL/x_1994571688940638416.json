@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:1994571688940638416",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 44,
+   "akhir": 54,
+   "teks": "pc sangwon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 69,
+   "akhir": 80,
+   "teks": "@cahya_kpop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 185,
+   "akhir": 192,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 198,
+   "akhir": 233,
+   "teks": "link co yg dia kasih bkan punya dia",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang modus dihentikan sebelum kata penghubung mlainkan agar tetap dalam batas 8 kata sambil mempertahankan klausa inti."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 263,
+   "akhir": 267,
+   "teks": "spay",
+   "varian": "SINGKATAN",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama akun pelaku dalam teks tampak belum disamarkan menjadi bentuk pseudonim.",
+ "peringatan_validator": []
+}

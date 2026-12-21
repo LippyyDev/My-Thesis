@@ -1,0 +1,160 @@
+{
+ "doc_id": "x:2019955661363376278",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 64,
+   "akhir": 72,
+   "teks": "Rentenir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menceritakan sengketa rentenir dan penyerobotan rumah tanpa menyebut penipuan secara eksplisit, meski ada unsur bunga tinggi tanpa perjanjian awal."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 148,
+   "akhir": 156,
+   "teks": "rentenir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pihak terlapor yang sama pada kasus pinjaman berbunga tinggi tanpa perjanjian awal, bukan penipuan daring eksplisit."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 415,
+   "akhir": 417,
+   "teks": "DW",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Inisial pihak terlapor dalam kasus pinjaman berbunga tinggi tanpa perjanjian awal dan penyerobotan rumah, bukan penipuan daring eksplisit."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 624,
+   "akhir": 641,
+   "teks": "Rp. 3 Juta Rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 647,
+   "akhir": 649,
+   "teks": "DW",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Inisial pihak terlapor dalam kasus pinjaman berbunga tinggi tanpa perjanjian awal, bukan penipuan daring eksplisit."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 686,
+   "akhir": 699,
+   "teks": "4 juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'lebih' di belakang frasa nominal dikeluarkan sebagai penanda perkiraan, namun batas akhirnya bisa diperdebatkan."
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 796,
+   "akhir": 815,
+   "teks": "Rp. 7.5 juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 1012,
+   "akhir": 1014,
+   "teks": "DW",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Inisial pihak terlapor dalam kasus pinjaman berbunga tinggi tanpa perjanjian awal, bukan penipuan daring eksplisit."
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 2535,
+   "akhir": 2537,
+   "teks": "DW",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Inisial pihak terlapor dalam kasus pinjaman berbunga tinggi tanpa perjanjian awal, bukan penipuan daring eksplisit."
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 2561,
+   "akhir": 2569,
+   "teks": "WhatsApp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 2632,
+   "akhir": 2634,
+   "teks": "DW",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Inisial pihak terlapor dalam kasus pinjaman berbunga tinggi tanpa perjanjian awal, bukan penipuan daring eksplisit."
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 3615,
+   "akhir": 3621,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pihak terlapor dalam laporan kepolisian terkait penyerobotan rumah dan sengketa rentenir, bukan penipuan daring eksplisit."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
