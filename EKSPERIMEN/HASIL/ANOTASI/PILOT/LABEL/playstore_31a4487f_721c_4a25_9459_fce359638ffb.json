@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:31a4487f-721c-4a25-9459-fce359638ffb",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 10,
+   "akhir": 16,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 71,
+   "akhir": 86,
+   "teks": "barang tertukar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang terpendek diambil untuk dalih pelaku karena frasa 'dari jasa pengiriman' di belakangnya dapat dibaca sebagai bagian dalih atau merujuk pihak yang dicatut."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 92,
+   "akhir": 107,
+   "teks": "jasa pengiriman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merujuk pihak yang dicatut dalam kalimat 'mengatasnamakan ... dari jasa pengiriman', tetapi masih meragukan karena menyebut kategori layanan secara umum."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 124,
+   "akhir": 129,
+   "teks": "600rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

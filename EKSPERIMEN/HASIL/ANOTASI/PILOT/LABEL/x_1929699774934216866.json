@@ -1,0 +1,87 @@
+{
+ "doc_id": "x:1929699774934216866",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 60,
+   "akhir": 64,
+   "teks": "10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 116,
+   "akhir": 126,
+   "teks": "teman lama",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 134,
+   "akhir": 145,
+   "teks": "pinjam uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata modal 'mau' di depan ikut masuk rentang MODUS, sehingga dipilih rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 157,
+   "akhir": 165,
+   "teks": "wa palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa sarana tipuan ini bertumpuk dengan PLATFORM di dalamnya pada tahap PILOT dan agak meragukan apakah cukup ditandai PLATFORM saja."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 157,
+   "akhir": 159,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam rentang MODUS 'wa palsu' di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 221,
+   "akhir": 227,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Sebutan peran pelaku bersifat pernyataan umum terhadap penipu zaman sekarang, bukan rujukan eksplisit hanya pada pelaku kejadian sebelumnya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

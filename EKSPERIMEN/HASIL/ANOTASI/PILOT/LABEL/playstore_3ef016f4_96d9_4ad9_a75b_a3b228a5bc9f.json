@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:3ef016f4-96d9-4ad9-a75b-a3b228a5bc9f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 2,
+   "teks": "Fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 3,
+   "akhir": 10,
+   "teks": "mettaaa",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Meta",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Variasi ejaan dari Meta sebagai nama perusahaan induk atau ekosistem layanan digital yang dikeluhkan bersama Fb."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 60,
+   "akhir": 68,
+   "teks": "Facebook",
+   "varian": "BAKU",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 109,
+   "akhir": 115,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut pihak penipu secara umum sebagai penyebab akun ditangguhkan tanpa uraian peristiwa penipuan spesifik."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

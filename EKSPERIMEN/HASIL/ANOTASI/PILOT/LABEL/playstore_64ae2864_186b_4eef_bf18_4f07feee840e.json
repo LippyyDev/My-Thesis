@@ -1,0 +1,50 @@
+{
+ "doc_id": "playstore:64ae2864-186b-4eef-bf18-4f07feee840e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 59,
+   "akhir": 61,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'hp' disebut dalam konteks hipotetis kekhawatiran belanja atau kredit, bukan transaksi yang sudah terjadi."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 105,
+   "akhir": 107,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata sifat 'asli' perlu disertakan sebagai penjelas jenis atau kondisi seperti 'bekas' atau dikeluarkan."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 126,
+   "akhir": 152,
+   "teks": "dikirim hp kayak rekondisi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah pengiriman barang pengganti ini terhitung MODUS serta apakah lanjutan 'atau persisnya abal2' ikut masuk rentang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

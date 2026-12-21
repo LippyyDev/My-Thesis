@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:82ec7a4f-bc35-4f8c-83c4-4cfa31a31230",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 98,
+   "akhir": 115,
+   "teks": "pengiriman fiktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah keterangan cara pengiriman 'lewat instan' perlu masuk ke rentang MODUS, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 153,
+   "akhir": 157,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 213,
+   "akhir": 220,
+   "teks": "tokonya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 271,
+   "akhir": 280,
+   "teks": "malingnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan rujukan kiasan atau analogi terhadap pelaku, bukan peristiwa pencurian harfiah."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

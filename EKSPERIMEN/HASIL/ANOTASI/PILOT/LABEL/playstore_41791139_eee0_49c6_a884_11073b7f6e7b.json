@@ -1,0 +1,50 @@
+{
+ "doc_id": "playstore:41791139-eee0-49c6-a884-11073b7f6e7b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 55,
+   "akhir": 66,
+   "teks": "harus bayar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah perintah pembayaran dari aplikasi ini termasuk modus penipuan atau sekadar keluhan pesan penolakan aplikasi, dan ragu apakah kata 'bilang' atau 'saya' seharusnya ikut dalam rentang."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 140,
+   "akhir": 172,
+   "teks": "suruh bayar pinjaman tepar waktu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah perintah pembayaran pinjaman ini termasuk modus penipuan atau sekadar keluhan pesan otomatis penolakan aplikasi."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 219,
+   "akhir": 230,
+   "teks": "suruh bayar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah pengulangan perintah pembayaran dari aplikasi ini termasuk modus penipuan atau sekadar keluhan pesan aplikasi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

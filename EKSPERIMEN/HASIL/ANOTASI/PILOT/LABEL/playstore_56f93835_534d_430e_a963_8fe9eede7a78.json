@@ -1,0 +1,39 @@
+{
+ "doc_id": "playstore:56f93835-534d-430e-a963-8fe9eede7a78",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 19,
+   "akhir": 26,
+   "teks": "akun ff",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini memenuhi uji tiga pertanyaan OBJEK sebagai barang yang dibeli, tetapi memuat entitas PLATFORM sehingga diberi TUMPANG_LAIN pada tahap PILOT dan RAGU_ADA karena Bagian 3.5 mengecualikan frasa bermuatan nama platform."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 24,
+   "akhir": 26,
+   "teks": "ff",
+   "varian": "SINGKATAN",
+   "kanonik": "Free Fire",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM ini berada di dalam rentang OBJEK pada tahap PILOT, di luar dua pola tumpukan T2."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (OBJEK) bukan pola yang diizinkan"
+ ]
+}

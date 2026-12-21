@@ -1,0 +1,51 @@
+{
+ "doc_id": "x:2071484387380936716",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 77,
+   "akhir": 90,
+   "teks": "cat yang pink",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada kategori atau kelas tiket konser yang hendak dibeli secara metonimik tanpa menyebut kata tiket."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 125,
+   "akhir": 164,
+   "teks": "tix yang punya sepupu gue tuh kena scam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Dalih penipuan yang bertumpuk dengan entitas OBJEK tix di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 125,
+   "akhir": 128,
+   "teks": "tix",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK (singkatan tiket) yang berada di dalam rentang MODUS pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (OBJEK) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:973f1546-928f-4c16-ae74-5c13c85eb5c4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 16,
+   "akhir": 29,
+   "teks": "penjual abal2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penjual disebut abal-abal dan tidak mengirim pesanan, tetapi pesanan dibatalkan sistem sehingga unsur penipuan tidak dinyatakan secara eksplisit."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 37,
+   "akhir": 61,
+   "teks": "pesanan yg tidak dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini sejajar dengan modus barang tidak dikirim, tetapi diikuti pembatalan oleh sistem sehingga masih ragu apakah termasuk modus penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
