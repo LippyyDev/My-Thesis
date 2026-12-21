@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:ec6c442c-d11a-42ca-9f9f-178258fd49a5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 37,
+   "akhir": 58,
+   "teks": "menggunakan data saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan inti pelaku berupa penyalahgunaan data korban, namun bersifat cukup umum tanpa merinci cara memperoleh atau memakai data tersebut."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

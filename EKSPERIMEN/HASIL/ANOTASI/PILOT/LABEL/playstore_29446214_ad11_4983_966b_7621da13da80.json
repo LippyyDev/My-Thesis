@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:29446214-ad11-4983-966b-7621da13da80",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 276,
+   "akhir": 288,
+   "teks": "akun2 bodong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut secara generik sebagai pembanding, bukan pelaku pada peristiwa penipuan spesifik yang dialami penulis."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 292,
+   "akhir": 311,
+   "teks": "minjem siap it lari",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menggambarkan perbuatan kabur setelah meminjam dalam konteks pembanding generik dan memuat ungkapan 'siap it' (setelah itu)."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

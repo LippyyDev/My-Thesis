@@ -1,0 +1,113 @@
+{
+ "doc_id": "x:1967220126366978421",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 73,
+   "akhir": 94,
+   "teks": "refund belanja La**da",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa dalih memuat PLATFORM La**da; pada tahap PILOT keduanya ditandai tanpa pemotongan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 88,
+   "akhir": 94,
+   "teks": "La**da",
+   "varian": "LAINNYA",
+   "kanonik": "Lazada",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 103,
+   "akhir": 109,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 110,
+   "akhir": 119,
+   "teks": "pake qris",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa cara penipuan memuat PLATFORM qris; pada tahap PILOT keduanya ditandai tanpa pemotongan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 115,
+   "akhir": 119,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "QRIS merupakan standar pembayaran digital, bukan satu aplikasi tunggal, dan berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 138,
+   "akhir": 143,
+   "teks": "103jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 153,
+   "akhir": 155,
+   "teks": "BR",
+   "varian": "LAINNYA",
+   "kanonik": "BRI",
+   "penanda": [
+    "RAGU_BATAS",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Nama bank BRI disensor menjadi BR*; tanda bintang di tepi akhir dikeluarkan mengikuti aturan 2.2."
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 260,
+   "akhir": 266,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (MODUS) bukan pola yang diizinkan",
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

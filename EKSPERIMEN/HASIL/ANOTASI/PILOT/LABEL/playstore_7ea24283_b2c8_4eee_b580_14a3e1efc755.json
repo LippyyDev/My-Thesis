@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:7ea24283-b2c8-4eee-b580-14a3e1efc755",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 15,
+   "akhir": 22,
+   "teks": "phising",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut teknik penipuan spesifik (phising), tetapi hanya satu kata dalam pernyataan umum sehingga masih meragukan sebagai MODUS."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 34,
+   "akhir": 42,
+   "teks": "15 jt an",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 104,
+   "akhir": 111,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'pihak' sebelum 'penjual' bisa dianggap bagian frasa nomina atau kata umum di tepi, sehingga diambil rentang terpendek 'penjual'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

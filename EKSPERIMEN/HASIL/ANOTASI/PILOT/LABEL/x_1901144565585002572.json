@@ -1,0 +1,73 @@
+{
+ "doc_id": "x:1901144565585002572",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 94,
+   "akhir": 112,
+   "teks": "ekspedisi NINJAVAN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyebut pihak yang melakukan penipuan, tetapi kata ekspedisi bisa dianggap kata jenis layanan sehingga cukup ditandai sebagai PLATFORM."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 104,
+   "akhir": 112,
+   "teks": "NINJAVAN",
+   "varian": "LAINNYA",
+   "kanonik": "Ninja Van",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Layanan ekspedisi daring tidak disebut eksplisit dalam daftar kategori PLATFORM, tetapi berperan sebagai layanan komersial yang dicatut atau dikeluhkan."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 120,
+   "akhir": 136,
+   "teks": "paketnya ketuker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata bilang dikeluarkan karena berfungsi sebagai kata isyarat dalih seperti katanya, namun batas awal bisa dipertimbangkan mulai dari bilang."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 154,
+   "akhir": 174,
+   "teks": "disuruh scan barcode",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 189,
+   "akhir": 199,
+   "teks": "barcode TF",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut sarana tipuan serupa file APK, tetapi muncul sebagai klausa penjelas dari perintah sebelumnya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

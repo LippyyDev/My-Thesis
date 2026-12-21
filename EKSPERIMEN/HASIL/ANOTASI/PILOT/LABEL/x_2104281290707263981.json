@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2104281290707263981",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 45,
+   "akhir": 57,
+   "teks": "puluhan juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 64,
+   "akhir": 82,
+   "teks": "identitasku dipake",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa pasif ini merujuk penyalahgunaan identitas sebagai cara penipuan, tetapi terlalu singkat sehingga dapat pula dipandang sebagai pernyataan umum tanpa rincian cara."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

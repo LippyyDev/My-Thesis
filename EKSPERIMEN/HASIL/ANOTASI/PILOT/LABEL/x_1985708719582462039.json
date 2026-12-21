@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:1985708719582462039",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 105,
+   "akhir": 113,
+   "teks": "350 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 124,
+   "akhir": 128,
+   "teks": "baju",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut bersama kata beli, tetapi berpotensi hanya menjadi alasan penggunaan uang dan bukan barang yang diperdagangkan langsung oleh pelaku."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 137,
+   "akhir": 149,
+   "teks": "gratis ngewe",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 171,
+   "akhir": 180,
+   "teks": "di blokir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek untuk perbuatan pelaku, namun batas awal dapat dipertimbangkan mencakup kata malah atau frasa pas udah di tf."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

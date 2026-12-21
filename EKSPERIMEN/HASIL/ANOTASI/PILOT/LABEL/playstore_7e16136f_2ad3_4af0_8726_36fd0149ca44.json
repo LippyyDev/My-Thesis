@@ -1,0 +1,57 @@
+{
+ "doc_id": "playstore:7e16136f-2ad3-4af0-8726-36fd0149ca44",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 6,
+   "akhir": 15,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 121,
+   "akhir": 132,
+   "teks": "buka lapakk",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 166,
+   "akhir": 199,
+   "teks": "mlkkan transaksi tnpa persetujuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa ini menyebut transaksi tanpa izin tetapi diungkapkan sebagai keluhan umum terhadap aplikasi sehingga keberadaannya sebagai MODUS serta batas kata sebelum dan sesudahnya masih ragu."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 217,
+   "akhir": 226,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
