@@ -1,0 +1,142 @@
+{
+ "doc_id": "x:1952415163879162235",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 85,
+   "akhir": 113,
+   "teks": "mengirim undangan pernikahan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas akhir berpotensi mencakup keterangan saluran 'via chat'."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 198,
+   "akhir": 204,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 213,
+   "akhir": 221,
+   "teks": "whatsapp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 236,
+   "akhir": 259,
+   "teks": "me-logout akun whatsapp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Perbuatan pengambilalihan akun ini berada di batas definisi MODUS dan pada tahap PILOT menumpuk dengan PLATFORM."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 251,
+   "akhir": 259,
+   "teks": "whatsapp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 293,
+   "akhir": 299,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 321,
+   "akhir": 329,
+   "teks": "whatsapp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 356,
+   "akhir": 370,
+   "teks": "minta transfer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 379,
+   "akhir": 385,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "OBJEK",
+   "mulai": 495,
+   "akhir": 511,
+   "teks": "spare part mobil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Barang disebut sebagai perkiraan keperluan pembelian oleh penulis, bukan yang ditawarkan pelaku."
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 748,
+   "akhir": 754,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

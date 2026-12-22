@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:2025183908065935795",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 78,
+   "akhir": 105,
+   "teks": "nyebut gajinya puluhan juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merupakan klaim palsu yang dipakai untuk membohongi pihak lain, tetapi konteksnya kebohongan personal soal gaji dan bukan modus penipuan finansial."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 93,
+   "akhir": 105,
+   "teks": "puluhan juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 251,
+   "akhir": 256,
+   "teks": "temen",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada teman yang diceritakan membohongi pihak lain soal gaji, namun konteksnya kebohongan personal dan bukan penipuan daring."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,53 @@
+{
+ "doc_id": "x:2080955064462799085",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 19,
+   "akhir": 30,
+   "teks": "shop.arif53",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah awalan tanda baca sebelum nama akun perlu dimasukkan dalam rentang sehingga diambil rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 74,
+   "akhir": 96,
+   "teks": "MAKEMAKE IG SM NAMA GW",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya di luar dua pola tumpukan yang diizinkan sehingga ditandai utuh pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 83,
+   "akhir": 85,
+   "teks": "IG",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS di luar dua pola tumpukan yang diizinkan pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama akun media sosial tampak belum disamarkan menjadi pseudonim karena penulisannya disisipi tanda garis miring.",
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

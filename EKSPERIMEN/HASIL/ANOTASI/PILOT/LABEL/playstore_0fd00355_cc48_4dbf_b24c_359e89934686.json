@@ -1,0 +1,105 @@
+{
+ "doc_id": "playstore:0fd00355-cc48-4dbf-b24c-359e89934686",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 4,
+   "akhir": 7,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 23,
+   "akhir": 29,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 43,
+   "akhir": 54,
+   "teks": "Rizky hardi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 81,
+   "akhir": 116,
+   "teks": "casback undian saldo ovo 1 juta 500",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa iming-iming ini memuat entitas PLATFORM di dalamnya pada tahap PILOT, dan kata dapat di tepi kiri juga berpotensi dimasukkan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 102,
+   "akhir": 105,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 106,
+   "akhir": 116,
+   "teks": "1 juta 500",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 163,
+   "akhir": 166,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 181,
+   "akhir": 187,
+   "teks": "62.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

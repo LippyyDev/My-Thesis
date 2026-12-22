@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2105115721235906759",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 145,
+   "akhir": 152,
+   "teks": "jajanan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata jajanan dapat dibaca sebagai jenis barang berupa makanan ringan atau sebagai sebutan generik untuk barang belanjaan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 224,
+   "akhir": 231,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

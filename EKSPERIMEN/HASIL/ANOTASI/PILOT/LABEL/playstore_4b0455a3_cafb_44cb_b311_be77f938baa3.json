@@ -1,0 +1,161 @@
+{
+ "doc_id": "playstore:4b0455a3-cafb-44cb-b311-be77f938baa3",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 16,
+   "akhir": 29,
+   "teks": "seller penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 53,
+   "akhir": 59,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 72,
+   "akhir": 85,
+   "teks": "seller penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 123,
+   "akhir": 136,
+   "teks": "seller lazada",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 130,
+   "akhir": 136,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 147,
+   "akhir": 153,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 204,
+   "akhir": 210,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 213,
+   "akhir": 219,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 239,
+   "akhir": 293,
+   "teks": "mengirim barang sesuai data dari lazada secara pribadi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya (di luar dua pola T2); ditandai utuh sesuai aturan tahap PILOT Bagian 4.3."
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 272,
+   "akhir": 278,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS (di luar dua pola T2); ditandai sesuai aturan tahap PILOT Bagian 4.3."
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 413,
+   "akhir": 419,
+   "teks": "Lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PLATFORM",
+   "mulai": 443,
+   "akhir": 449,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "PELAKU",
+   "mulai": 468,
+   "akhir": 481,
+   "teks": "seller penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Akhiran 'an' terpisah spasi setelah 'penipu' (kemungkinan maksud penulis 'penipuan'); diambil rentang terpendek 'seller penipu' sesuai prinsip 1.4 butir 6."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e10 (PLATFORM) di dalam e9 (MODUS) bukan pola yang diizinkan"
+ ]
+}

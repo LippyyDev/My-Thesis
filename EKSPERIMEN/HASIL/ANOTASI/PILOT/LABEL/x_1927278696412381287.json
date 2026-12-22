@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1927278696412381287",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 79,
+   "akhir": 83,
+   "teks": "QRIS",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar sarana pembayaran digital, bukan satu aplikasi atau penyedia layanan tunggal, sehingga keberadaannya sebagai PLATFORM masih perlu dipastikan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,106 @@
+{
+ "doc_id": "x:2024472994072944739",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 204,
+   "akhir": 221,
+   "teks": "partner bisnisnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 230,
+   "akhir": 235,
+   "teks": "2.5 M",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 258,
+   "akhir": 301,
+   "teks": "laporin temen saya ke polisi sebagai penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan pelaku memfitnah korban ke polisi terjadi setelah uang diambil, sehingga agak meragukan apakah termasuk modus penipuan inti."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 303,
+   "akhir": 321,
+   "teks": "dibalik2 ceritanya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menggambarkan manipulasi cerita oleh pelaku, namun bersifat umum dan terjadi setelah pengambilan uang."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 329,
+   "akhir": 336,
+   "teks": "partner",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata umpatan 'anying' di belakang 'partner' dikeluarkan untuk mengambil rentang terpendek frasa peran pelaku."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 370,
+   "akhir": 379,
+   "teks": "pengacara",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada jasa hukum yang disewa seharga 50 juta dalam cerita, namun kata 'pengacara' berupa sebutan profesi tanpa kata 'jasa'."
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 390,
+   "akhir": 397,
+   "teks": "50 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 433,
+   "akhir": 440,
+   "teks": "30 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

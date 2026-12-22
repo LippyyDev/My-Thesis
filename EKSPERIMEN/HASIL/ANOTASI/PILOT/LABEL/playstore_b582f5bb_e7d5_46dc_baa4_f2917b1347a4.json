@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:b582f5bb-e7d5-46dc-baa4-f2917b1347a4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 94,
+   "akhir": 121,
+   "teks": "penawaran kesepakatan merek",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks tidak menjelaskan pasti apakah penawaran tersebut merupakan umpan penipuan atau fitur biasa sebelum akun dikunci."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 150,
+   "akhir": 158,
+   "teks": "Facebook",
+   "varian": "BAKU",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 326,
+   "akhir": 337,
+   "teks": "orang dalam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penulis menduga pihak internal mempermainkan penguncian akun, tetapi belum jelas apakah merupakan pelaku penipuan atau keluhan moderasi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

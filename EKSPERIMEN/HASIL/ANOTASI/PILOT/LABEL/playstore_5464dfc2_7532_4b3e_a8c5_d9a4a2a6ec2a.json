@@ -1,0 +1,114 @@
+{
+ "doc_id": "playstore:5464dfc2-7532-4b3e-a8c5-d9a4a2a6ec2a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 7,
+   "akhir": 19,
+   "teks": "lapak penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 35,
+   "akhir": 44,
+   "teks": "g d kirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 49,
+   "akhir": 56,
+   "teks": "pelapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 65,
+   "akhir": 82,
+   "teks": "tidak ada balasan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah ketiadaan balasan penjual termasuk MODUS inti penipuan dan apakah frasa 'di chat' di depannya perlu disertakan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 112,
+   "akhir": 123,
+   "teks": "bukabantuan",
+   "varian": "BAKU",
+   "kanonik": "BukaBantuan",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "BukaBantuan adalah nama layanan bantuan resmi Bukalapak; ragu apakah termasuk PLATFORM atau sekadar fitur layanan pelanggan."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 217,
+   "akhir": 223,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 228,
+   "akhir": 237,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 264,
+   "akhir": 273,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 368,
+   "akhir": 382,
+   "teks": "pelapak penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

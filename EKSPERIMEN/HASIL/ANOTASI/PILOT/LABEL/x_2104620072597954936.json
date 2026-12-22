@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2104620072597954936",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 60,
+   "akhir": 75,
+   "teks": "file putusannya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Meragukan apakah berkas putusan yang dicari memenuhi uji barang atau jasa yang diperjualbelikan secara terpisah sebagai OBJEK."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
