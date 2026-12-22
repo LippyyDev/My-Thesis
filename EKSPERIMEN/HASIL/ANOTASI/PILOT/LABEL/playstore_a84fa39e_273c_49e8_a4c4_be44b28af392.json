@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:a84fa39e-273c-49e8-a4c4-be44b28af392",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 33,
+   "akhir": 36,
+   "teks": "150",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan langsung mengikuti kata limit yang menunjuk jumlah uang sehingga diberi penanda ragu keberadaan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 70,
+   "akhir": 77,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 168,
+   "akhir": 173,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 240,
+   "akhir": 247,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

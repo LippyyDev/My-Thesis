@@ -1,0 +1,119 @@
+{
+ "doc_id": "x:2052010136995287180",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata SCAMMER muncul sebagai bagian frasa peringatan SCAMMER ALERT sehingga ragu apakah menunjuk pelaku secara langsung."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 14,
+   "akhir": 20,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 57,
+   "akhir": 72,
+   "teks": "pengemis miskin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini berupa julukan ejekan untuk merujuk pelaku dan bukan peran atau persona harfiah."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 82,
+   "akhir": 96,
+   "teks": "@kartikagadget",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 123,
+   "akhir": 152,
+   "teks": "nawarin jualan tak kasat mata",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menggunakan ungkapan kiasan untuk menggambarkan tawaran jualan fiktif sebagai cara penipuan."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 172,
+   "akhir": 176,
+   "teks": "QRIS",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar sarana pembayaran digital, bukan satu aplikasi atau bank tunggal, sehingga ragu apakah termasuk PLATFORM."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 191,
+   "akhir": 211,
+   "teks": "GITA SANTOSO SURYANI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 222,
+   "akhir": 227,
+   "teks": "wanya",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 228,
+   "akhir": 245,
+   "teks": "+62 849-9979-7338",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Dokumen memuat nomor telepon, nama lengkap, dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

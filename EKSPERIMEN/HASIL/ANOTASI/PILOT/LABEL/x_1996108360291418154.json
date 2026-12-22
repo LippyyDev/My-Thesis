@@ -1,0 +1,39 @@
+{
+ "doc_id": "x:1996108360291418154",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 18,
+   "akhir": 32,
+   "teks": "tukang poppers",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU ini memuat rentang OBJEK di dalamnya di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 25,
+   "akhir": 32,
+   "teks": "poppers",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Poppers hanya disebut sebagai penjelas peran penjual sehingga pemenuhan uji ketiga OBJEK masih meragukan, dan rentangnya bertumpuk di dalam PELAKU pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (PELAKU) bukan pola yang diizinkan"
+ ]
+}

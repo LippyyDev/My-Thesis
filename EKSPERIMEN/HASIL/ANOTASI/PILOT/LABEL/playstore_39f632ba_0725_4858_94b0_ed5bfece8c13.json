@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:39f632ba-0725-4858-94b0-ed5bfece8c13",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 106,
+   "akhir": 121,
+   "teks": "190 ribu rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 134,
+   "akhir": 138,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 184,
+   "akhir": 194,
+   "teks": "TENET APPS",
+   "varian": "BAKU",
+   "kanonik": "TENET APPS",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Nama aplikasi penerima transaksi ini ditandai PLATFORM sebagai layanan digital yang menerima pembayaran, namun berpotensi dipandang sebagai PELAKU atau OBJEK."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 200,
+   "akhir": 206,
+   "teks": "google",
+   "varian": "BAKU",
+   "kanonik": "Google",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 255,
+   "akhir": 259,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

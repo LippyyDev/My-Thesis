@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:9029512f-cafd-4a3a-a721-74a3c4c5a9ed",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 8,
+   "teks": "ada kami",
+   "varian": "SPASI",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 14,
+   "akhir": 42,
+   "teks": "maksa org yg gapernah minjem",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang dihentikan sebelum kata penghubung buat sesuai aturan batas MODUS, meskipun pelengkapnya melengkapi makna tindakan tetapi akan melebihi batas delapan kata."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

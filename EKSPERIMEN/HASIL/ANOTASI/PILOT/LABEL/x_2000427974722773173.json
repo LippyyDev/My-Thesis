@@ -1,0 +1,56 @@
+{
+ "doc_id": "x:2000427974722773173",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 106,
+   "akhir": 134,
+   "teks": "terima aja paket yang sampai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bujukan pelaku dalam kutipan agar korban menerima paket yang datang, namun belum pasti apakah termasuk frasa inti modus."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 200,
+   "akhir": 213,
+   "teks": "paketku ilang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 218,
+   "akhir": 232,
+   "teks": "mau ganti rugi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 243,
+   "akhir": 263,
+   "teks": "disuruh scan barcode",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

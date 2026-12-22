@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:900ef64b-339b-41c1-b511-2b9a0fc8d88f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 7,
+   "akhir": 31,
+   "teks": "toko atau penjual penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa peran pelaku memiliki koordinasi 'atau' dengan pewatas bersama 'penipu', sehingga masih ragu apakah ditandai satu rentang utuh atau dipisah."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 53,
+   "akhir": 58,
+   "teks": "150rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 84,
+   "akhir": 98,
+   "teks": "karburator pwk",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 152,
+   "akhir": 158,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

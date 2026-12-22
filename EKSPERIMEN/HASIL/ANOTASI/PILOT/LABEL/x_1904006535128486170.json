@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1904006535128486170",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 86,
+   "akhir": 91,
+   "teks": "bocil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pengelola GO ini belum pasti menipu karena teks hanya menyiratkan keraguan atas klaim terkena scam sementara uang penulis belum dikembalikan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

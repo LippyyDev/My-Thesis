@@ -1,0 +1,37 @@
+{
+ "doc_id": "playstore:b5fa1f8e-ed50-4c34-bd61-2ef2c2978c2e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 32,
+   "akhir": 64,
+   "teks": "sebarkan nama kita sama KTP kita",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah pelengkap 'ke org2' perlu disertakan dalam rentang MODUS, sehingga diambil rentang inti terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 124,
+   "akhir": 139,
+   "teks": "nagih sama kita",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah frasa penagihan tanpa pinjaman ini tetap dihitung MODUS tanpa konteks sebelumnya dan apakah kata 'malah' perlu disertakan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

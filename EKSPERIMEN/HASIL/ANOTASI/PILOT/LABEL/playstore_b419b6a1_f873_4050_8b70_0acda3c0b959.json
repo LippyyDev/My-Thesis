@@ -1,0 +1,24 @@
+{
+ "doc_id": "playstore:b419b6a1-f873-4050-8b70-0acda3c0b959",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 144,
+   "akhir": 152,
+   "teks": "kepenipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Kata depan ke menempel pada kata penipu (PELAKU), sedangkan pengecualian pemotongan awalan di 2.4 hanya berlaku untuk PLATFORM sehingga ditandai utuh mengikuti batas kata."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

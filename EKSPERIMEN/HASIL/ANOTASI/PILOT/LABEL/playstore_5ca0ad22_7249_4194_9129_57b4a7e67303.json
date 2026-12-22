@@ -1,0 +1,51 @@
+{
+ "doc_id": "playstore:5ca0ad22-7249-4194-9129-57b4a7e67303",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 33,
+   "akhir": 38,
+   "teks": "flass",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Flazz",
+   "penanda": [
+    "RAGU_TIPE",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Merujuk layanan uang elektronik Flazz dengan ejaan tidak baku yang diikuti kata 'etoll', sehingga ragu apakah PLATFORM saja atau seluruh frasa 'flass etoll' merupakan OBJEK isi ulang."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 70,
+   "akhir": 74,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Frasa 'saldo dana hilang' ambigu antara nama dompet digital DANA atau istilah umum uang tanpa petunjuk eksplisit lain di teks."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 82,
+   "akhir": 87,
+   "teks": "flass",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Flazz",
+   "penanda": [
+    "RAGU_TIPE",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kemunculan ulang layanan uang elektronik Flazz diikuti kata 'etoll', sehingga ragu apakah PLATFORM saja atau seluruh frasa 'flass etoll' merupakan OBJEK isi ulang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,248 @@
+{
+ "doc_id": "x:1874460255016701987",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 156,
+   "akhir": 160,
+   "teks": "Grab",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 219,
+   "akhir": 223,
+   "teks": "100k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 409,
+   "akhir": 413,
+   "teks": "grab",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 461,
+   "akhir": 483,
+   "teks": "suka buat order fiktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klausa dalih lengkap melebihi batas delapan kata sehingga diambil frasa inti predikatnya."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 533,
+   "akhir": 574,
+   "teks": "perlu transfer dari \"dompet tunai\" ke ovo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 571,
+   "akhir": 574,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 588,
+   "akhir": 627,
+   "teks": "ditanya jumlah nominal di livin mandiri",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 614,
+   "akhir": 627,
+   "teks": "livin mandiri",
+   "varian": "SINGKATAN",
+   "kanonik": "Livin' by Mandiri",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 641,
+   "akhir": 667,
+   "teks": "perlu buka bagian E Wallet",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 672,
+   "akhir": 686,
+   "teks": "masukkan \"kode",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "NOMINAL",
+   "mulai": 785,
+   "akhir": 788,
+   "teks": "4jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PLATFORM",
+   "mulai": 799,
+   "akhir": 806,
+   "teks": "mandiri",
+   "varian": "BAKU",
+   "kanonik": "Mandiri",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "NOMINAL",
+   "mulai": 828,
+   "akhir": 832,
+   "teks": "4 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "PLATFORM",
+   "mulai": 842,
+   "akhir": 846,
+   "teks": "grab",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "MODUS",
+   "mulai": 848,
+   "akhir": 873,
+   "teks": "minta tulis angka \"999999",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e16",
+   "tipe": "NOMINAL",
+   "mulai": 887,
+   "akhir": 900,
+   "teks": "Rp.999.999,00",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "PLATFORM",
+   "mulai": 927,
+   "akhir": 934,
+   "teks": "mandiri",
+   "varian": "BAKU",
+   "kanonik": "Mandiri",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "NOMINAL",
+   "mulai": 985,
+   "akhir": 994,
+   "teks": "50.000 an",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "MODUS",
+   "mulai": 1065,
+   "akhir": 1109,
+   "teks": "mengirim kode OTP via Grab yang centang biru",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e20",
+   "tipe": "PLATFORM",
+   "mulai": 1087,
+   "akhir": 1091,
+   "teks": "Grab",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan",
+  "V7: e8 (PLATFORM) di dalam e7 (MODUS) bukan pola yang diizinkan",
+  "V7: e20 (PLATFORM) di dalam e19 (MODUS) bukan pola yang diizinkan"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1898358220714058088",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 30,
+   "akhir": 39,
+   "teks": "MINYAKITA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 68,
+   "akhir": 76,
+   "teks": "dua ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang perkiraan tanpa kata hubung dipisah menjadi dua NOMINAL terpisah sesuai batas terpendek."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 77,
+   "akhir": 86,
+   "teks": "tiga ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang perkiraan tanpa kata hubung dipisah menjadi dua NOMINAL terpisah sesuai batas terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

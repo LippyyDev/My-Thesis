@@ -1,0 +1,63 @@
+{
+ "doc_id": "playstore:e489d9a9-2ce4-4984-bfde-f718c63456b5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 47,
+   "akhir": 61,
+   "teks": "RATNA PUJIANTI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama penulis yang dicatut sebagai persona pelaku setelah isyarat mengatas namakan, sehingga beririsan dengan aturan pengecualian korban/penulis."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 69,
+   "akhir": 107,
+   "teks": "PENGAMBILAN PULSA SEBESAR 1JUTA RUPIAH",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa perbuatan/dalih pelaku ini memuat entitas OBJEK di dalamnya pada tahap PILOT dan berpotensi juga dipandang hanya sebagai transaksi kerugian."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 81,
+   "akhir": 86,
+   "teks": "PULSA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK ini bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 95,
+   "akhir": 107,
+   "teks": "1JUTA RUPIAH",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (OBJEK) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

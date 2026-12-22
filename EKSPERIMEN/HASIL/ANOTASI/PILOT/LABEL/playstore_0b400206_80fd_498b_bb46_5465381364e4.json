@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:0b400206-80fd-498b-bb46-5465381364e4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 14,
+   "akhir": 24,
+   "teks": "dana cicil",
+   "varian": "BAKU",
+   "kanonik": "DANA Cicil",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 414,
+   "akhir": 418,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

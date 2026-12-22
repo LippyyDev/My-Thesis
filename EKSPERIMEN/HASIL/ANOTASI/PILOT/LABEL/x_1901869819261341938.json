@@ -1,0 +1,93 @@
+{
+ "doc_id": "x:1901869819261341938",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 23,
+   "akhir": 37,
+   "teks": "kamera digital",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 38,
+   "akhir": 44,
+   "teks": "765 rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 63,
+   "akhir": 65,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 177,
+   "akhir": 195,
+   "teks": "mau dikirim selasa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Janji jadwal pengiriman merupakan dalih penundaan pelaku, namun belum tentu dianggap modus khas penipuan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 206,
+   "akhir": 215,
+   "teks": "sellernya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 216,
+   "akhir": 234,
+   "teks": "ada acara keluarga",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Alasan pribadi pelaku dipakai sebagai dalih penundaan pengiriman, tetapi bersifat situasional sehingga ragu apakah termasuk MODUS."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 239,
+   "akhir": 260,
+   "teks": "semua chatnya dihapus",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Keterangan waktu 'hari ini' di akhir klausa dikeluarkan agar mengambil rentang terpendek yang masih memenuhi definisi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
