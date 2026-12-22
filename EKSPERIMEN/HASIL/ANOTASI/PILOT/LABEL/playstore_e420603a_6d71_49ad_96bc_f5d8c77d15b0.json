@@ -1,0 +1,43 @@
+{
+ "doc_id": "playstore:e420603a-6d71-49ad-96bc-f5d8c77d15b0",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 8,
+   "akhir": 16,
+   "teks": "FACEBOOK",
+   "varian": "BAKU",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 243,
+   "akhir": 245,
+   "teks": "fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 471,
+   "akhir": 473,
+   "teks": "FB",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

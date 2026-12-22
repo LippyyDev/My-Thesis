@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2087909773673185480",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 87,
+   "akhir": 96,
+   "teks": "kaka ipar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menyiratkan calon kakak ipar menipu penulis, namun tidak dinyatakan secara eksplisit sebagai pelaku dalam klausa pasif langsung."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 292,
+   "akhir": 300,
+   "teks": "keluarga",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Angka '1' pada '1 keluarga' dapat dianggap bagian frasa pelaku atau penjumlah di tepi sehingga diambil rentang terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,57 @@
+{
+ "doc_id": "playstore:1f30bce0-6e1e-44f2-9e9f-f5a8ba4c181b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 26,
+   "teks": "LINK AJA",
+   "varian": "SPASI",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 116,
+   "akhir": 122,
+   "teks": "E-Toll",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_TIPE"
+   ],
+   "alasan": "E-Toll dalam frasa top up dapat dipandang sebagai produk prabayar yang dibeli (OBJEK), layanan pembayaran elektronik (PLATFORM), atau sekadar target pengisian saldo."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 123,
+   "akhir": 127,
+   "teks": "520k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 229,
+   "akhir": 233,
+   "teks": "520K",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

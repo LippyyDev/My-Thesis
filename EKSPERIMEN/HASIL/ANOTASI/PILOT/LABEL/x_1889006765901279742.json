@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:1889006765901279742",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 25,
+   "akhir": 33,
+   "teks": "org gila",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa umpatan yang menunjuk pelaku; ragu apakah memenuhi definisi peran deskriptif PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 34,
+   "akhir": 36,
+   "teks": "IG",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 64,
+   "akhir": 70,
+   "teks": "hacker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 107,
+   "akhir": 121,
+   "teks": "minta kode otp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 242,
+   "akhir": 263,
+   "teks": "email-nya udh diganti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dapat dipandang sebagai perbuatan pelaku mengambil alih akun atau sebagai akibat peretasan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

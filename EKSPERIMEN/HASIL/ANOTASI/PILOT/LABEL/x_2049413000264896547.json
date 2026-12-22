@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:2049413000264896547",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 11,
+   "akhir": 17,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 27,
+   "akhir": 45,
+   "teks": "pake no rek bodong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut cara pelaku memakai rekening palsu untuk menerima uang, tetapi disampaikan sebagai penjelasan umum sehingga ditandai RAGU_ADA."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 70,
+   "akhir": 93,
+   "teks": "bukan pake nama aslinya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut cara pelaku menyamarkan identitas, namun lebih berupa alasan mengapa rekening sulit dilacak sehingga ditandai RAGU_ADA."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

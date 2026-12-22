@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2104786235109904657",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 38,
+   "akhir": 45,
+   "teks": "jajanan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'jajanan' dapat merujuk jenis barang berupa makanan ringan yang dibeli, tetapi dalam konteks teks juga dapat bersifat generik sebagai sebutan belanjaan sehingga belum pasti lolos uji 2 dan 3 OBJEK."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

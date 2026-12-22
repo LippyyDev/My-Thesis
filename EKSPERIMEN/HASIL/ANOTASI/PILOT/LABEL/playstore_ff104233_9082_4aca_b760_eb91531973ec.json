@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:ff104233-9082-4aca-b760-eb91531973ec",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 107,
+   "akhir": 116,
+   "teks": "playstore",
+   "varian": "LAINNYA",
+   "kanonik": "Play Store",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

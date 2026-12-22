@@ -1,0 +1,148 @@
+{
+ "doc_id": "x:1894027051448848489",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 22,
+   "akhir": 28,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata makian setelahnya tidak disertakan sehingga diambil rentang terpendek yang memenuhi definisi PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 61,
+   "akhir": 74,
+   "teks": "kena hipnotis",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut dugaan cara memperdaya korban, namun diungkapkan sebagai dugaan dan berorientasi pada kondisi korban."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 103,
+   "akhir": 138,
+   "teks": "disuruh download banyak apps pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 150,
+   "akhir": 177,
+   "teks": "ditransfer ke nomor dananya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Bentuk pasif tidak menegaskan pelaku tindakan transfer dan rentang memuat PLATFORM di dalam MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 170,
+   "akhir": 177,
+   "teks": "dananya",
+   "varian": "LAINNYA",
+   "kanonik": "DANA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 181,
+   "akhir": 187,
+   "teks": "anjing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata makian yang dipakai untuk merujuk langsung kepada pelaku, bukan peran atau nama baku."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 191,
+   "akhir": 193,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 205,
+   "akhir": 217,
+   "teks": "086324929613",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 221,
+   "akhir": 225,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 229,
+   "akhir": 235,
+   "teks": "anjing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata makian yang dipakai untuk merujuk langsung kepada pelaku, bukan peran atau nama baku."
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 236,
+   "akhir": 248,
+   "teks": "085993919434",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat dua nomor telepon atau akun dompet digital yang tampak belum disamarkan.",
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

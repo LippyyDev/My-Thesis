@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:2101664868369834095",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 46,
+   "akhir": 51,
+   "teks": "300rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 114,
+   "akhir": 119,
+   "teks": "nanda",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 129,
+   "akhir": 141,
+   "teks": "084247876470",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 154,
+   "akhir": 163,
+   "teks": "@okitiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 174,
+   "akhir": 179,
+   "teks": "farah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama ini dirujuk sebagai pengguna akun pelaku, tetapi perannya sebagai pelaku tidak dinyatakan secara eksplisit."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

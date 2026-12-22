@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:fc70875b-a421-4a43-8b0d-3f555fa1969b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 39,
+   "akhir": 52,
+   "teks": "seller penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 53,
+   "akhir": 76,
+   "teks": "pesen apa yg datang apa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menggambarkan modus pengiriman barang tidak sesuai pesanan, tetapi bentuknya lebih berupa ungkapan ketidaksesuaian pesanan dan kedatangan daripada tindakan eksplisit pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

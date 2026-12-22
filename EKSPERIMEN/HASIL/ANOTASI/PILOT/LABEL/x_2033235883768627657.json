@@ -1,0 +1,96 @@
+{
+ "doc_id": "x:2033235883768627657",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 17,
+   "akhir": 24,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 25,
+   "akhir": 47,
+   "teks": "jastip cortis allobank",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa jasa yang ditawarkan memuat nama layanan allobank di dalamnya sehingga bertumpuk di luar dua pola utama pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 39,
+   "akhir": 47,
+   "teks": "allobank",
+   "varian": "LAINNYA",
+   "kanonik": "Allo Bank",
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Ragu apakah allobank menunjuk layanan bank digital atau sekadar nama acara dalam frasa jastip, dan rentangnya bertumpuk di dalam OBJEK pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 61,
+   "akhir": 71,
+   "teks": "3379519438",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 72,
+   "akhir": 75,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 78,
+   "akhir": 94,
+   "teks": "Nia Novi Anasari",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 109,
+   "akhir": 113,
+   "teks": "800k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nomor rekening dan nama pemilik rekening pada teks tampak belum disamarkan.",
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (OBJEK) bukan pola yang diizinkan"
+ ]
+}

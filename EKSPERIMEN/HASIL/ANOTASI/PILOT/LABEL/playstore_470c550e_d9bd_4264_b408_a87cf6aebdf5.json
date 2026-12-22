@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:470c550e-d9bd-4264-b408-a87cf6aebdf5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 32,
+   "akhir": 36,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'toko' merujuk pada penjual yang dituduh menipu tanpa nama diri, namun tidak disertai penjelas peran seperti 'penipu'."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 47,
+   "akhir": 53,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 106,
+   "akhir": 110,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 178,
+   "akhir": 182,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

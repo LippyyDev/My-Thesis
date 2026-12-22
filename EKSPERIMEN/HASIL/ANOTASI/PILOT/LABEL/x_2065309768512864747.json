@@ -1,0 +1,115 @@
+{
+ "doc_id": "x:2065309768512864747",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 43,
+   "akhir": 64,
+   "teks": "AGUS SETIAWAN SURYANI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 65,
+   "akhir": 70,
+   "teks": "1,6JT",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 81,
+   "akhir": 91,
+   "teks": "Cat1 day 1",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 105,
+   "akhir": 110,
+   "teks": "3,2jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 114,
+   "akhir": 118,
+   "teks": "dara",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Peran dara sebagai pelaku atau akun penjual tidak dinyatakan secara eksplisit, tetapi tersirat dari konteks pengiriman bukti kepada korban."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 164,
+   "akhir": 174,
+   "teks": "3326985609",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 180,
+   "akhir": 183,
+   "teks": "BNI",
+   "varian": "BAKU",
+   "kanonik": "BNI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 184,
+   "akhir": 205,
+   "teks": "agus setiawan suryani",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 221,
+   "akhir": 258,
+   "teks": "akunnya langsung tidak bisa ditemukan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Masih ragu apakah frasa keterangan waktu setelah di tf perlu dimasukkan ke dalam rentang MODUS."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening dan nama lengkap yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

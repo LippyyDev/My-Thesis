@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1917467812106494356",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 36,
+   "akhir": 45,
+   "teks": "minta pap",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merupakan permintaan pelaku yang memicu penipuan, tetapi cara penipuannya tidak dijelaskan secara eksplisit."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
