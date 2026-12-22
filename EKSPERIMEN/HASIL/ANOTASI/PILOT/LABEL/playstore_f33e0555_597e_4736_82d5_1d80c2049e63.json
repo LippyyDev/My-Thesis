@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:f33e0555-597e-4736-82d5-1d80c2049e63",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 8,
+   "teks": "FACEBOOK",
+   "varian": "BAKU",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 56,
+   "akhir": 58,
+   "teks": "FB",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 78,
+   "akhir": 94,
+   "teks": "KIRIM PESAN SPAM",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan pengiriman pesan spam dapat dianggap perbuatan pelaku setelah peretasan, tetapi ditulis sebagai akibat akun yang diretas."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 105,
+   "akhir": 107,
+   "teks": "FB",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 411,
+   "akhir": 417,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata penipu merujuk secara umum pada penipu di luar sana, bukan pelaku spesifik dalam peristiwa yang dialami penulis."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

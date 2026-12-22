@@ -1,0 +1,82 @@
+{
+ "doc_id": "x:1988894933214765477",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 22,
+   "akhir": 28,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 102,
+   "akhir": 118,
+   "teks": "minta kirim uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 122,
+   "akhir": 126,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 137,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 216,
+   "akhir": 235,
+   "teks": "dana nya error mulu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa dalih pelaku memuat nama platform DANA yang tidak dapat dipotong tanpa merusak makna pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 216,
+   "akhir": 220,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS di luar dua pola T2 pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "doc_id": "x:2082681217233908011",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 34,
+   "akhir": 47,
+   "teks": "belanja toped",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa perbuatan pelaku memakai kartu kredit korban untuk berbelanja; bertumpuk dengan PLATFORM toped pada tahap PILOT dan agak kabur apakah termasuk MODUS."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 42,
+   "akhir": 47,
+   "teks": "toped",
+   "varian": "SINGKATAN",
+   "kanonik": "Tokopedia",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Berada di dalam rentang MODUS belanja toped pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 139,
+   "akhir": 166,
+   "teks": "ditelpon kayak lg diprobing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Menggambarkan cara pelaku mengorek informasi lewat telepon, tetapi mengandung ungkapan perkiraan penulis sehingga keberadaan dan batasnya ragu."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 167,
+   "akhir": 173,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 183,
+   "akhir": 191,
+   "teks": "org Bank",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 235,
+   "akhir": 241,
+   "teks": "Penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 242,
+   "akhir": 258,
+   "teks": "belanja di Toped",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa perbuatan pelaku membelanjakan uang korban; bertumpuk dengan PLATFORM Toped pada tahap PILOT dan batas akhir terhadap 4 items ragu."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 253,
+   "akhir": 258,
+   "teks": "Toped",
+   "varian": "SINGKATAN",
+   "kanonik": "Tokopedia",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Berada di dalam rentang MODUS belanja di Toped pada tahap PILOT."
+  },
+  {
+   "id": "e9",
+   "tipe": "NOMINAL",
+   "mulai": 267,
+   "akhir": 275,
+   "teks": "3 jutaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "NOMINAL",
+   "mulai": 276,
+   "akhir": 284,
+   "teks": "6 jutaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "NOMINAL",
+   "mulai": 285,
+   "akhir": 294,
+   "teks": "16 jutaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "NOMINAL",
+   "mulai": 295,
+   "akhir": 304,
+   "teks": "20 jutaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (MODUS) bukan pola yang diizinkan",
+  "V7: e8 (PLATFORM) di dalam e7 (MODUS) bukan pola yang diizinkan"
+ ]
+}

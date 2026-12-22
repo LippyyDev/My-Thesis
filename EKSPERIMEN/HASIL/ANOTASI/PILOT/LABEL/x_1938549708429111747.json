@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1938549708429111747",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 37,
+   "akhir": 40,
+   "teks": "9jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 130,
+   "akhir": 139,
+   "teks": "sec dream",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk kategori atau seksi tiket konser yang hendak dibeli tanpa menyebut kata tiket secara eksplisit."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 165,
+   "akhir": 170,
+   "teks": "cat 1",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk kategori tiket konser yang akhirnya diperoleh tanpa menyebut kata tiket secara eksplisit."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

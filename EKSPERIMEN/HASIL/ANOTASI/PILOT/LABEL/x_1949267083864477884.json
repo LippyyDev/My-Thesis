@@ -1,0 +1,49 @@
+{
+ "doc_id": "x:1949267083864477884",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 25,
+   "akhir": 41,
+   "teks": "seller hp bodong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PELAKU memuat entitas OBJEK di dalamnya sehingga membentuk tumpukan di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 32,
+   "akhir": 34,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang PELAKU sehingga membentuk tumpukan di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 84,
+   "akhir": 93,
+   "teks": "sellernya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (PELAKU) bukan pola yang diizinkan"
+ ]
+}

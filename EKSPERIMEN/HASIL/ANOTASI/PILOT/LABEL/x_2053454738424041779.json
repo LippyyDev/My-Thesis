@@ -1,0 +1,99 @@
+{
+ "doc_id": "x:2053454738424041779",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 44,
+   "akhir": 51,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 57,
+   "akhir": 73,
+   "teks": "proof nya dicuri",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bentuk pasif yang menyebut perbuatan inti pelaku mencuri bukti tiket, namun juga dapat dipandang sebagai akibat di sisi korban."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 148,
+   "akhir": 153,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tidak disebut eksplisit dibeli atau ditawarkan di klausa ini, tetapi merujuk barang transaksi dalam konteks proof dan wts/wtb."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 191,
+   "akhir": 196,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kemunculan ulang tiket yang sama; tidak disebut eksplisit dibeli atau ditawarkan di klausa ini, tetapi merujuk barang transaksi dalam konteks proof dan wts/wtb."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 205,
+   "akhir": 221,
+   "teks": "DICURI PROOF nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bentuk pasif yang menyebut perbuatan inti pelaku mencuri bukti tiket, namun juga dapat dipandang sebagai akibat di sisi korban."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 227,
+   "akhir": 234,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata tiktok mengikuti langsung tanpa kata depan, tetapi bukan persona yang diklaim sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 235,
+   "akhir": 241,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial dan nama lengkap yang belum disamarkan.",
+ "peringatan_validator": []
+}

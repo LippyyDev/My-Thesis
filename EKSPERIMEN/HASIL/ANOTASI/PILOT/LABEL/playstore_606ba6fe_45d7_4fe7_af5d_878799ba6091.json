@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:606ba6fe-45d7-4fe7-af5d-878799ba6091",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 24,
+   "akhir": 31,
+   "teks": "spinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 40,
+   "akhir": 46,
+   "teks": "4,5 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

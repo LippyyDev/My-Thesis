@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:4d2e55bb-9871-4210-af94-8732d11ff9ac",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 117,
+   "akhir": 142,
+   "teks": "di gendam melalui telepon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa pasif ini dapat dipandang sebagai cara penipuan (gendam lewat telepon) atau sekadar pernyataan umum mirip ditipu."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 163,
+   "akhir": 188,
+   "teks": "transaksine dee kepending",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

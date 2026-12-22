@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:90c5453e-6952-46cc-9b0f-d9cc4362ac4e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 74,
+   "akhir": 78,
+   "teks": "sopi",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 125,
+   "akhir": 132,
+   "teks": "bli bli",
+   "varian": "SPASI",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

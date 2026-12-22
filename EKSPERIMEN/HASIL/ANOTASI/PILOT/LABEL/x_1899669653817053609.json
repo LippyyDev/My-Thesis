@@ -1,0 +1,84 @@
+{
+ "doc_id": "x:1899669653817053609",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 12,
+   "akhir": 19,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 20,
+   "akhir": 38,
+   "teks": "tikett tursamasama",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 65,
+   "akhir": 84,
+   "teks": "tiketnya gk dishare",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS ini memuat entitas OBJEK di dalamnya sesuai aturan tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 65,
+   "akhir": 73,
+   "teks": "tiketnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK ini berada di dalam entitas MODUS sesuai aturan tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 85,
+   "akhir": 99,
+   "teks": "@daily.nanda30",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 118,
+   "akhir": 132,
+   "teks": "@daily.nanda30",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan.",
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

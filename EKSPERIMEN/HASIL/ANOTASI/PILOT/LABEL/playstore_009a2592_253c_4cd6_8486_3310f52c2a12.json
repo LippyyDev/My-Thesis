@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:009a2592-253c-4cd6-8486-3310f52c2a12",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 86,
+   "akhir": 94,
+   "teks": "130 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

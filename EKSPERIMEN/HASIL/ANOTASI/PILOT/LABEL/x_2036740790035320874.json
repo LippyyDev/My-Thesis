@@ -1,0 +1,61 @@
+{
+ "doc_id": "x:2036740790035320874",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 70,
+   "akhir": 85,
+   "teks": "11 ribu trilyun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 106,
+   "akhir": 129,
+   "teks": "dijanjikan 10 jt lapker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Janji dalam sindiran politik ini meragukan apakah termasuk MODUS penipuan, dan batasnya dihentikan sebelum koma karena diikuti daftar lanjutan dan dll."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 130,
+   "akhir": 136,
+   "teks": "esemka",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merek mobil yang disebut setelah kata dijanjikan, namun dalam konteks sindiran politik tidak pasti merujuk barang yang diperjualbelikan secara terpisah."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 168,
+   "akhir": 191,
+   "teks": "CEO Embege Gentengisasi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Julukan peran satir dalam kalimat terpisah yang kedudukannya sebagai pihak yang menipu hanya tersirat dari kalimat sebelumnya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,134 @@
+{
+ "doc_id": "x:1937524854011625880",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 48,
+   "akhir": 62,
+   "teks": "+6280692938363",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 63,
+   "akhir": 69,
+   "teks": "TIKTOK",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 73,
+   "akhir": 84,
+   "teks": "citra_house",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Awalan @/ dipakai untuk mencegah mention sehingga batas awal ragu antara menyertakan @/ atau mengambil nama akun saja."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 103,
+   "akhir": 119,
+   "teks": "kos-kosan bodong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 103,
+   "akhir": 112,
+   "teks": "kos-kosan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 130,
+   "akhir": 137,
+   "teks": "di blok",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pemblokiran oleh pelaku ragu antara termasuk perbuatan inti penipuan atau sekadar akibat setelah kejadian."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 143,
+   "akhir": 149,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata sifat makian setelah kata inti dikeluarkan untuk mengambil rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 201,
+   "akhir": 207,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 208,
+   "akhir": 219,
+   "teks": "minta tf DP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 230,
+   "akhir": 250,
+   "teks": "transferan kepending",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon dan nama akun media sosial yang tampak belum disamarkan.",
+ "peringatan_validator": [
+  "V7: e5 (OBJEK) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}
