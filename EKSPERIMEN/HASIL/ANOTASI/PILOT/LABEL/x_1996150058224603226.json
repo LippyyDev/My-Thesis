@@ -1,0 +1,83 @@
+{
+ "doc_id": "x:1996150058224603226",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 43,
+   "akhir": 62,
+   "teks": "nawarin ipad gen 11",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "MODUS memuat OBJEK di dalamnya pada tahap PILOT, dan batas akhir berpotensi meluas hingga bagian harga."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 51,
+   "akhir": 62,
+   "teks": "ipad gen 11",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 71,
+   "akhir": 79,
+   "teks": "2,5 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 82,
+   "akhir": 90,
+   "teks": "500 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 146,
+   "akhir": 152,
+   "teks": "3 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 183,
+   "akhir": 212,
+   "teks": "akun temenku langsung diblock",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (MODUS) bukan pola yang diizinkan"
+ ]
+}

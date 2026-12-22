@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1895056834173841527",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 21,
+   "akhir": 29,
+   "teks": "anteraja",
+   "varian": "BAKU",
+   "kanonik": "Anteraja",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Anteraja adalah layanan ekspedisi berbasis aplikasi yang disebut sebagai pihak terkait penipuan, namun kategori ekspedisi belum tercantum secara eksplisit dalam daftar contoh PLATFORM."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 34,
+   "akhir": 40,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

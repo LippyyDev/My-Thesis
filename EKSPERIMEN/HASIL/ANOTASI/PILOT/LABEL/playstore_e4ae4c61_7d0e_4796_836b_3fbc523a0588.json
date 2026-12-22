@@ -1,0 +1,43 @@
+{
+ "doc_id": "playstore:e4ae4c61-7d0e-4796-836b-3fbc523a0588",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 5,
+   "akhir": 13,
+   "teks": "telegram",
+   "varian": "BAKU",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 110,
+   "akhir": 118,
+   "teks": "telegram",
+   "varian": "BAKU",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 172,
+   "akhir": 180,
+   "teks": "telegram",
+   "varian": "BAKU",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

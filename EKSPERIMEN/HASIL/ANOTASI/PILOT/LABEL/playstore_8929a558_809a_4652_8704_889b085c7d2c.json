@@ -1,0 +1,95 @@
+{
+ "doc_id": "playstore:8929a558-809a-4652-8704-889b085c7d2c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 72,
+   "akhir": 75,
+   "teks": "133",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang langsung mengikuti kata harganya dan jelas merujuk jumlah uang, namun tidak mengikuti kata kerja transaksi pada daftar contoh."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 96,
+   "akhir": 99,
+   "teks": "170",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang merujuk perubahan harga dari 133, namun tidak langsung mengikuti kata transaksi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 137,
+   "akhir": 143,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 149,
+   "akhir": 154,
+   "teks": "kurir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 170,
+   "akhir": 189,
+   "teks": "memang bgt harganya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dalih pelaku setelah kata isyarat katanya untuk meyakinkan penulis membayar harga lebih tinggi, namun bergantung pada konteks sebelumnya."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 256,
+   "akhir": 261,
+   "teks": "kurir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pada klausa ini kurir dikeluhkan soal estimasi pengiriman, sehingga belum pasti merujuk kurir pelaku penipuan yang sama atau keluhan layanan umum."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 397,
+   "akhir": 402,
+   "teks": "kurir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

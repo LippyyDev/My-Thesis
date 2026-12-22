@@ -1,0 +1,24 @@
+{
+ "doc_id": "playstore:ba788816-336a-4661-930a-b68532e957d8",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 60,
+   "akhir": 79,
+   "teks": "nelvon nagih hutang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa ini menyebut tindakan penagihan utang fiktif lewat telepon sehingga berpotensi MODUS, namun masih ragu apakah termasuk modus penipuan atau kesalahan penagihan dan apakah frasa ke nomer suamiku perlu ikut."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

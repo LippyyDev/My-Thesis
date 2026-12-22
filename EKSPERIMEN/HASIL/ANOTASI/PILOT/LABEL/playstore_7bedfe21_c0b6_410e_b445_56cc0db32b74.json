@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:7bedfe21-c0b6-410e-b445-56cc0db32b74",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 3,
+   "akhir": 10,
+   "teks": "carosel",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 158,
+   "akhir": 167,
+   "teks": "Carousell",
+   "varian": "BAKU",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 218,
+   "akhir": 224,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 245,
+   "akhir": 259,
+   "teks": "buat akun baru",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut cara pelaku mengulangi penipuan setelah akun diblokir, namun bukan dalih atau permintaan langsung kepada korban."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 339,
+   "akhir": 348,
+   "teks": "carousell",
+   "varian": "BAKU",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

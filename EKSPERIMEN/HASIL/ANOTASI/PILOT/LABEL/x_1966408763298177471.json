@@ -1,0 +1,80 @@
+{
+ "doc_id": "x:1966408763298177471",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 30,
+   "akhir": 34,
+   "teks": "tele",
+   "varian": "SINGKATAN",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 40,
+   "akhir": 54,
+   "teks": "paket pinjaman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek untuk tawaran paket pinjaman tanpa menyertakan klausa penjelas yg kita bayar misal 1,5jt."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 75,
+   "akhir": 80,
+   "teks": "1,5jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 85,
+   "akhir": 105,
+   "teks": "dapet pencairan 10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan iming-iming pencairan dari skema penipuan, namun ditulis dari sudut pandang hipotetis korban."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 101,
+   "akhir": 105,
+   "teks": "10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 172,
+   "akhir": 177,
+   "teks": "1,5jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

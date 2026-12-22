@@ -1,0 +1,91 @@
+{
+ "doc_id": "playstore:01ab3ae2-0610-402e-bd8d-381ae0e53fe4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 45,
+   "akhir": 54,
+   "teks": "1.200.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 131,
+   "akhir": 133,
+   "teks": "IG",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 134,
+   "akhir": 141,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 191,
+   "akhir": 204,
+   "teks": "pihak kredivo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'pihak' bersifat umum, namun bersama nama platform membentuk frasa persona yang diklaim pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 197,
+   "akhir": 204,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 363,
+   "akhir": 376,
+   "teks": "pihak kredivo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'pihak' bersifat umum, namun bersama nama platform membentuk frasa persona yang diklaim pelaku."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 369,
+   "akhir": 376,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:1937870321551573304",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 94,
+   "akhir": 99,
+   "teks": "500RB",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 187,
+   "akhir": 198,
+   "teks": "DRIVER GRAB",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 194,
+   "akhir": 198,
+   "teks": "GRAB",
+   "varian": "BAKU",
+   "kanonik": "Grab",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 200,
+   "akhir": 212,
+   "teks": "@budi68daily",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks tidak menyatakan secara eksplisit apakah akun di akhir unggahan ini adalah akun pelaku atau akun pihak lain."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama akun di akhir teks tampak belum disamarkan menjadi format pseudonim.",
+ "peringatan_validator": []
+}

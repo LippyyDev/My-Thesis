@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1900314847826661838",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 114,
+   "akhir": 119,
+   "teks": "dukun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Peran dukun disebut secara umum pada kalimat terpisah dan posisinya sebagai penipu disimpulkan dari konteks kalimat berikutnya."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 133,
+   "akhir": 152,
+   "teks": "ratusan juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

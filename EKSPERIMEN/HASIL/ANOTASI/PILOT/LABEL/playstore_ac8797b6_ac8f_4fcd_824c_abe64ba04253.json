@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:ac8797b6-ac8f-4fcd-824c-abe64ba04253",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 50,
+   "akhir": 63,
+   "teks": "tanda x palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini disebut sebagai sarana tipuan yang memperdaya penulis, tetapi konteksnya iklan aplikasi dan bukan penipuan daring dengan pelaku sehingga keberadaan MODUS masih diragukan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

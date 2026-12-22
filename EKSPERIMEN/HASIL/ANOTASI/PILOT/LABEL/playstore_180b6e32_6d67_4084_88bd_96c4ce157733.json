@@ -1,0 +1,75 @@
+{
+ "doc_id": "playstore:180b6e32-6d67-4084-88bd-96c4ce157733",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 28,
+   "akhir": 35,
+   "teks": "akun ff",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Memenuhi definisi OBJEK yang dibeli namun memuat PLATFORM di dalamnya; pada tahap PILOT kedua entitas ditandai sebagai tumpukan di luar dua pola T2."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 33,
+   "akhir": 35,
+   "teks": "ff",
+   "varian": "SINGKATAN",
+   "kanonik": "Free Fire",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Singkatan Free Fire berada di dalam rentang OBJEK akun ff pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 41,
+   "akhir": 45,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata dana dalam uang dana hilang lulus uji substitusi sebagai platform DANA, tetapi tanpa penjelas eksplisit seperti akun atau aplikasi ditandai ragu untuk pemeriksaan manusia."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 56,
+   "akhir": 58,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 65,
+   "akhir": 78,
+   "teks": "aku di blokir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Memblokir korban pasca-transaksi dapat dipandang sebagai perbuatan inti pelaku untuk memutus kontak atau sekadar akibat di sisi korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (OBJEK) bukan pola yang diizinkan"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:2be40cf7-6e45-4178-a4cc-0c3502316cd6",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 30,
+   "akhir": 38,
+   "teks": "carosell",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 50,
+   "akhir": 60,
+   "teks": "kursi roda",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 76,
+   "akhir": 85,
+   "teks": "carousell",
+   "varian": "BAKU",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 127,
+   "akhir": 133,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata penipu disebut secara umum dalam imbauan kepada platform, bukan menunjuk secara spesifik pelaku transaksi penulis, tetapi tetap merujuk pihak yang menipu."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 152,
+   "akhir": 160,
+   "teks": "carosell",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

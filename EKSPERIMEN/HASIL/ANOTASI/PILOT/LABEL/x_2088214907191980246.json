@@ -1,0 +1,113 @@
+{
+ "doc_id": "x:2088214907191980246",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 133,
+   "akhir": 139,
+   "teks": "pempek",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 260,
+   "akhir": 272,
+   "teks": "Peneleponnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 281,
+   "akhir": 315,
+   "teks": "tolong bayarnya ke rekening kantor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'tolong' di awal atau partikel 'aja' di akhir berpotensi memiliki batas berbeda pada kalimat perintah langsung."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 342,
+   "akhir": 367,
+   "teks": "ambil duit kantor 15 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klausa dalih lengkapnya melebihi batas delapan kata sehingga dipotong ke frasa predikat inti."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 360,
+   "akhir": 367,
+   "teks": "15 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 422,
+   "akhir": 429,
+   "teks": "15 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 490,
+   "akhir": 499,
+   "teks": "penipunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 610,
+   "akhir": 635,
+   "teks": "suruh tf ke rekening lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 756,
+   "akhir": 762,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

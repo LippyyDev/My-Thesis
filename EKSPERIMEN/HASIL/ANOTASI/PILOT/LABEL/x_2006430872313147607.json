@@ -1,0 +1,137 @@
+{
+ "doc_id": "x:2006430872313147607",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 5,
+   "akhir": 15,
+   "teks": "MERCH KPOP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Muncul di judul peringatan dan agak luas sebagai kategori barang, namun merujuk langsung ke barang Kpop yang diperjualbelikan dalam peristiwa ini."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 61,
+   "akhir": 72,
+   "teks": "merchandise",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata ini cukup umum bila berdiri sendiri, tetapi dalam konteks kalimat merujuk pada suvenir Kpop yang hendak dibeli."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 75,
+   "akhir": 85,
+   "teks": "album Kpop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 141,
+   "akhir": 153,
+   "teks": "album cortis",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 154,
+   "akhir": 156,
+   "teks": "Ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 159,
+   "akhir": 168,
+   "teks": "2301kshop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 169,
+   "akhir": 171,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 174,
+   "akhir": 188,
+   "teks": "0864-3453-0850",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 205,
+   "akhir": 208,
+   "teks": "MNC",
+   "varian": "BAKU",
+   "kanonik": "MNC",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 213,
+   "akhir": 218,
+   "teks": "NADIA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 229,
+   "akhir": 244,
+   "teks": "671427303490450",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nomor telepon dan nomor rekening tampak belum disamarkan.",
+ "peringatan_validator": []
+}
