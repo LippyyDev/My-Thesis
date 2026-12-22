@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:153eb9ce-596d-4c51-a5dc-1cc6d5efd371",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 54,
+   "akhir": 61,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 96,
+   "akhir": 123,
+   "teks": "barang tidak kunjung datang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyatakan barang tidak diterima setelah transfer yang setara dengan barang tidak dikirim sebagai inti penipuan, namun berpotensi dipandang sebagai akibat di sisi korban."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 133,
+   "akhir": 157,
+   "teks": "mau dikembalikan uangnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dalih atau janji palsu pelaku setelah kata isyarat katanya, namun ragu apakah janji pengembalian uang pasca-transfer dihitung sebagai MODUS."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 220,
+   "akhir": 229,
+   "teks": "carousell",
+   "varian": "BAKU",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 310,
+   "akhir": 317,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

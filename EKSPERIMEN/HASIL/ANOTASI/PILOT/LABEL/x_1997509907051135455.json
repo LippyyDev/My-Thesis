@@ -1,0 +1,74 @@
+{
+ "doc_id": "x:1997509907051135455",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 72,
+   "akhir": 86,
+   "teks": "langsung deact",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang dibatasi pada perbuatan pelaku tanpa menyertakan tindakan korban sebelumnya."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 134,
+   "akhir": 138,
+   "teks": "spay",
+   "varian": "SINGKATAN",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 139,
+   "akhir": 152,
+   "teks": "0809038108427",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 155,
+   "akhir": 158,
+   "teks": "cel",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Nama akun pelaku disamarkan dengan tanda bintang sehingga rentang dibatasi pada huruf yang terbaca agar tidak diakhiri tanda baca sesuai aturan 2.2."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 225,
+   "akhir": 236,
+   "teks": "get contact",
+   "varian": "SPASI",
+   "kanonik": "Getcontact",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama aplikasi digital untuk mengecek nomor pelaku, namun tidak termasuk lima peran utama platform pada definisi 3.3."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor dompet digital yang tampak belum disamarkan pada teks.",
+ "peringatan_validator": []
+}

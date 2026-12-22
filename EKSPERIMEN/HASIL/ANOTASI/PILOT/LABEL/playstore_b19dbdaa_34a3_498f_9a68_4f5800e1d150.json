@@ -1,0 +1,35 @@
+{
+ "doc_id": "playstore:b19dbdaa-34a3-498f-9a68-4f5800e1d150",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 26,
+   "teks": "Facebook",
+   "varian": "BAKU",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 124,
+   "akhir": 142,
+   "teks": "ngirimi link2 slot",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tindakan mengirim tautan slot dapat berupa sarana tipuan pelaku atau sekadar spam pascaperetasan, dan batas akhirnya dapat berhenti di 'slot' atau mencakup 'dll gajelas'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,146 @@
+{
+ "doc_id": "x:1896481657332674742",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 32,
+   "akhir": 49,
+   "teks": "coba masuk akunku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyebut perbuatan pelaku mencoba mengakses akun, tetapi masih agak umum sehingga batasnya dengan pernyataan umum perlu dikonfirmasi."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 105,
+   "akhir": 111,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 120,
+   "akhir": 133,
+   "teks": "profil shopee",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut sarana penyamaran pelaku memakai profil layanan dan menumpuk PLATFORM di dalam MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 127,
+   "akhir": 133,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Berada di dalam rentang MODUS 'profil shopee' pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 161,
+   "akhir": 167,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 211,
+   "akhir": 230,
+   "teks": "nomor tidak dikenal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pihak asing yang mengatasnamakan platform dalam imbauan, setara dengan 'orang tidak dikenal' tetapi berbentuk metonimia nomor."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 252,
+   "akhir": 258,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 282,
+   "akhir": 298,
+   "teks": "asal login nomor",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang dihentikan sebelum 'ke aplikasi shopeepay kita' untuk menghindari tumpang tindih dengan PLATFORM."
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 311,
+   "akhir": 320,
+   "teks": "shopeepay",
+   "varian": "BAKU",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 382,
+   "akhir": 394,
+   "teks": "pihak shopee",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Persona yang dicatut memakai kata umum 'pihak' disertai nama platform, sehingga perlu dipastikan apakah termasuk PELAKU bertumpuk atau PLATFORM saja."
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 388,
+   "akhir": 394,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

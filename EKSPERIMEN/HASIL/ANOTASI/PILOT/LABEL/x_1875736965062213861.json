@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1875736965062213861",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 26,
+   "akhir": 32,
+   "teks": "polisi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 47,
+   "akhir": 52,
+   "teks": "sawah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Sawah dijual oleh korban untuk mendapatkan uang suap, bukan objek penipuan utama, namun disebut sebagai benda yang dijual dalam peristiwa yang diceritakan."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 53,
+   "akhir": 61,
+   "teks": "900 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

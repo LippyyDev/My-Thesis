@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:2071647585555886243",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 18,
+   "akhir": 55,
+   "teks": "freelance buat rangkai box kardus kue",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa ini merupakan tawaran kerja palsu sebagai dalih pelaku, tetapi memuat kata 'buat' yang menjadi bagian pengubah frasa nomina karena pemotongan sebelum 'buat' hanya menyisakan satu kata 'freelance'."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 56,
+   "akhir": 98,
+   "teks": "Disuruh bayar ongkos yang kirim barang 50k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 95,
+   "akhir": 98,
+   "teks": "50k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 122,
+   "akhir": 140,
+   "teks": "barang nya gak ada",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyatakan ketiadaan barang yang dijanjikan sebagai inti penipuan mirip 'barang gak dikirim', namun berbentuk keadaan bukan tindakan eksplisit pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

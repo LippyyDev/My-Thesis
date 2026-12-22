@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:11fc7899-4669-4227-af78-5a136d3f7cea",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 8,
+   "akhir": 13,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai keterangan jenis tagihan yang sudah dibayar tahun lalu, sehingga keterkaitannya sebagai barang yang dibeli bersifat implisit."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 93,
+   "akhir": 100,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 123,
+   "akhir": 130,
+   "teks": "pulsaaa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bentuk pemanjangan dari pulsa yang muncul sebagai tagihan mendadak dan tidak dipesan lagi oleh penulis, sehingga rujukannya meragukan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

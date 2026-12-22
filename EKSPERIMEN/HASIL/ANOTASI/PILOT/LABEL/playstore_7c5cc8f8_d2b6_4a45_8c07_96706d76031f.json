@@ -1,0 +1,48 @@
+{
+ "doc_id": "playstore:7c5cc8f8-d2b6-4a45-8c07-96706d76031f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 163,
+   "akhir": 172,
+   "teks": "toko star",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Menunjuk toko tempat penulis membeli barang rusak dan merasa tertipu, namun hanya menyebut kategori Star+ tanpa nama diri; tanda '+' di tepi dikeluarkan sesuai aturan tanda baca."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 188,
+   "akhir": 208,
+   "teks": "barang rusak di jual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek yang menyatakan perbuatan inti pelaku menjual barang rusak; frasa 'tidak berfungsi' di belakangnya dapat dipandang sebagai lanjutan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
