@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:923d7150-f34a-432e-b63c-b8d5781b8d9c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 64,
+   "akhir": 84,
+   "teks": "meminta no kartu atm",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

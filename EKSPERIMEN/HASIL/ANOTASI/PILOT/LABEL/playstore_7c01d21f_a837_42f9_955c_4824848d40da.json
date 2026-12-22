@@ -1,0 +1,43 @@
+{
+ "doc_id": "playstore:7c01d21f-a837-42f9-955c-4824848d40da",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 21,
+   "akhir": 29,
+   "teks": "Carousel",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 52,
+   "akhir": 55,
+   "teks": "LIA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 107,
+   "akhir": 120,
+   "teks": "2 juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

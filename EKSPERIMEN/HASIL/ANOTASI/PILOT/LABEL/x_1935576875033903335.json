@@ -1,0 +1,74 @@
+{
+ "doc_id": "x:1935576875033903335",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 50,
+   "akhir": 56,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 121,
+   "akhir": 127,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 169,
+   "akhir": 189,
+   "teks": "buat terus akun baru",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan tindakan pelaku untuk terus mendekati korban, namun ragu apakah termasuk inti modus penipuan."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 196,
+   "akhir": 212,
+   "teks": "nawarin gua ipad",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa tawaran pelaku ini memuat OBJEK di luar dua pola T2 pada tahap PILOT dan ragu apakah cukup spesifik sebagai MODUS tanpa keterangan iming-iming."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 208,
+   "akhir": 212,
+   "teks": "ipad",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "OBJEK berada di dalam rentang MODUS pada tahap PILOT (tumpukan di luar dua pola T2)."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (OBJEK) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

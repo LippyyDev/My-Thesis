@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1957752143315890685",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 55,
+   "akhir": 61,
+   "teks": "Tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 218,
+   "akhir": 242,
+   "teks": "sebar cerita putar belit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Konteksnya penyebaran cerita bohong bukan penipuan finansial, namun disebut sebagai cara yang membuat orang kena tipu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

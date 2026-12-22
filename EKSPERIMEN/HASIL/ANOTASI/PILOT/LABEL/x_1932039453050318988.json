@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:1932039453050318988",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 32,
+   "akhir": 34,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 135,
+   "akhir": 141,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 182,
+   "akhir": 184,
+   "teks": "ip",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 202,
+   "akhir": 213,
+   "teks": "BISA CILPRI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyiratkan tawaran cicilan pribadi sebagai umpan pelaku, namun muncul dalam kalimat imbauan umum sehingga keberadaannya sebagai MODUS masih ragu."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 245,
+   "akhir": 254,
+   "teks": "SPAYLATER",
+   "varian": "BAKU",
+   "kanonik": "SPayLater",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

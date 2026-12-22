@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:5e7d3359-dc6e-4a5c-b8ca-98590a9061e4",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 17,
+   "akhir": 21,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 129,
+   "akhir": 137,
+   "teks": "sipenipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata penunjuk si menempel tanpa spasi pada penipu sehingga ditandai utuh mengikuti aturan batas kata."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 181,
+   "akhir": 185,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

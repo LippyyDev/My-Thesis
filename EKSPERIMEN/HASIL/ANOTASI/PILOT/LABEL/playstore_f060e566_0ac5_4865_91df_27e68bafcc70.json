@@ -1,0 +1,111 @@
+{
+ "doc_id": "playstore:f060e566-0ac5-4865-91df-27e68bafcc70",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 5,
+   "akhir": 15,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 45,
+   "akhir": 59,
+   "teks": "MITRA 97 STORE",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 86,
+   "akhir": 107,
+   "teks": "di arahkan blnja baju",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 103,
+   "akhir": 107,
+   "teks": "baju",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK berada di dalam entitas MODUS sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 112,
+   "akhir": 135,
+   "teks": "di arahkan lagi pake WA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 135,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam entitas MODUS sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 137,
+   "akhir": 171,
+   "teks": "di laporan udh di TERIMA BARANGNYA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dianggap sebagai inti perbuatan penipuan (status laporan dibuat diterima) atau sekadar status akibat transaksi."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 208,
+   "akhir": 217,
+   "teks": "BUKALAPAK",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan",
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

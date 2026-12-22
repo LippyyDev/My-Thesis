@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:89c6ed23-8341-4b62-9de7-69fcb31bc44e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 53,
+   "akhir": 58,
+   "teks": "blibi",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 208,
+   "akhir": 214,
+   "teks": "Blibli",
+   "varian": "BAKU",
+   "kanonik": "Blibli",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

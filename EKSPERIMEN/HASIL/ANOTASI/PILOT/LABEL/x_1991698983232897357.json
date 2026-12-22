@@ -1,0 +1,82 @@
+{
+ "doc_id": "x:1991698983232897357",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 66,
+   "akhir": 76,
+   "teks": "70.000.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 101,
+   "akhir": 105,
+   "teks": "dani",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 138,
+   "akhir": 149,
+   "teks": "bisnis ayam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut skema atau tema usaha yang dijadikan dalih penipuan, tetapi kurang spesifik sebagai cara sehingga diragukan keberadaannya sebagai MODUS."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 219,
+   "akhir": 250,
+   "teks": "stelah 3hr dibayarkan bunga nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata perjanjian di depannya dikeluarkan sebagai pengantar mirip kata isyarat sehingga batas awal rentang masih bisa diperdebatkan."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 302,
+   "akhir": 312,
+   "teks": "disuruh tf",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 445,
+   "akhir": 460,
+   "teks": "bakalan dicicil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dalih ini disampaikan pelaku saat ditagih setelah uang berpindah, bukan saat awal memperdaya, sehingga diragukan keberadaannya sebagai MODUS."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

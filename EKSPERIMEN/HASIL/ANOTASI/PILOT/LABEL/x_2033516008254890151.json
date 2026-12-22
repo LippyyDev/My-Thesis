@@ -1,0 +1,111 @@
+{
+ "doc_id": "x:2033516008254890151",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 3,
+   "akhir": 24,
+   "teks": "PENIPU PARCEL LEBARAN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa PELAKU ini memuat entitas OBJEK di dalamnya, di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 10,
+   "akhir": 24,
+   "teks": "PARCEL LEBARAN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut jenis barang dagangan di dalam frasa PELAKU (tumpukan di luar dua pola T2) tanpa verba transaksi eksplisit."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 87,
+   "akhir": 99,
+   "teks": "ratusan ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 105,
+   "akhir": 119,
+   "teks": "tukang parcell",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa PELAKU ini memuat entitas OBJEK di dalamnya, di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 112,
+   "akhir": 119,
+   "teks": "parcell",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut jenis barang (dengan salah ketik) di dalam frasa PELAKU (tumpukan di luar dua pola T2) tanpa verba transaksi eksplisit."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 123,
+   "akhir": 129,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 130,
+   "akhir": 132,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 188,
+   "akhir": 190,
+   "teks": "Ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (PELAKU) bukan pola yang diizinkan",
+  "V7: e5 (OBJEK) di dalam e4 (PELAKU) bukan pola yang diizinkan"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "doc_id": "playstore:e529e7b5-5ea6-41c1-b9e2-1d1aad1bd90b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 13,
+   "akhir": 31,
+   "teks": "voucher dana deals",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK memuat nama sub-layanan PLATFORM di dalamnya, sehingga ditandai bertumpuk pada tahap PILOT."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 21,
+   "akhir": 31,
+   "teks": "dana deals",
+   "varian": "BAKU",
+   "kanonik": "DANA Deals",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Sub-merek PLATFORM berada di dalam rentang OBJEK, yang merupakan pola tumpukan di luar dua pola utama pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 32,
+   "akhir": 44,
+   "teks": "voucher MLBB",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK memuat nama layanan gim PLATFORM di dalamnya, sehingga ditandai bertumpuk pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 40,
+   "akhir": 44,
+   "teks": "MLBB",
+   "varian": "SINGKATAN",
+   "kanonik": "Mobile Legends: Bang Bang",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Nama layanan gim PLATFORM berada di dalam rentang OBJEK, yang merupakan pola tumpukan di luar dua pola utama pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 199,
+   "akhir": 203,
+   "teks": "MLBB",
+   "varian": "SINGKATAN",
+   "kanonik": "Mobile Legends: Bang Bang",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 272,
+   "akhir": 277,
+   "teks": "9.500",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (OBJEK) bukan pola yang diizinkan",
+  "V7: e4 (PLATFORM) di dalam e3 (OBJEK) bukan pola yang diizinkan"
+ ]
+}

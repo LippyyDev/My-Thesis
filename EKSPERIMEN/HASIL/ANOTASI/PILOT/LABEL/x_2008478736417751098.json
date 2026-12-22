@@ -1,0 +1,89 @@
+{
+ "doc_id": "x:2008478736417751098",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 13,
+   "akhir": 20,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Makna ALD1 setelah SCAMMER tidak dijelaskan dalam teks sehingga tidak pasti apakah termasuk bagian frasa pelaku; diambil rentang terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 39,
+   "akhir": 44,
+   "teks": "Sinta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 47,
+   "akhir": 52,
+   "teks": "Nadia",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 55,
+   "akhir": 59,
+   "teks": "Tono",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 62,
+   "akhir": 67,
+   "teks": "Indah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 132,
+   "akhir": 137,
+   "teks": "Sinta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 157,
+   "akhir": 161,
+   "teks": "500K",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,190 @@
+{
+ "doc_id": "playstore:8bb94f91-e10f-40fe-8026-edd90bbbdb36",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 46,
+   "akhir": 58,
+   "teks": "toko penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa peran tanpa nama diri diambil terpendek tanpa menyertakan objek minyak goreng yang dijual."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 59,
+   "akhir": 72,
+   "teks": "minyak goreng",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 77,
+   "akhir": 88,
+   "teks": "harga murah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Berfungsi sebagai iming-iming pelaku namun berbentuk frasa keterangan singkat pada toko penjual."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 90,
+   "akhir": 94,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Dipisah pada garis miring dari kata penipu karena keduanya merupakan dua kata peran pelaku yang dikoordinasikan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 95,
+   "akhir": 101,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Dipisah pada garis miring dari kata toko karena keduanya merupakan dua kata peran pelaku yang dikoordinasikan."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 112,
+   "akhir": 116,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 117,
+   "akhir": 134,
+   "teks": "minta ganti kurir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 141,
+   "akhir": 147,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 150,
+   "akhir": 184,
+   "teks": "mengirimkan link penggantian kurir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 210,
+   "akhir": 219,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 275,
+   "akhir": 280,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 291,
+   "akhir": 297,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 302,
+   "akhir": 321,
+   "teks": "membeli pulsa xl 3x",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Memuat entitas OBJEK pulsa xl di dalam frasa perbuatan pelaku memindahkan uang, namun juga dapat dipandang sebagai akibat kerugian."
+  },
+  {
+   "id": "e14",
+   "tipe": "OBJEK",
+   "mulai": 310,
+   "akhir": 318,
+   "teks": "pulsa xl",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Bertumpuk di dalam rentang MODUS membeli pulsa xl 3x pada tahap pilot."
+  },
+  {
+   "id": "e15",
+   "tipe": "NOMINAL",
+   "mulai": 335,
+   "akhir": 348,
+   "teks": "750 rb rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e14 (OBJEK) di dalam e13 (MODUS) bukan pola yang diizinkan"
+ ]
+}

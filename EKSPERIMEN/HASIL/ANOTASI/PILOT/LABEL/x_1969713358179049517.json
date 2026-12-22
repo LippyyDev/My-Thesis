@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1969713358179049517",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 33,
+   "akhir": 36,
+   "teks": "BRI",
+   "varian": "BAKU",
+   "kanonik": "BRI",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "BRI adalah nama bank dalam kategori PLATFORM, tetapi disebut dalam konteks utang yang tidak terkait langsung dengan peristiwa penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 266,
+   "akhir": 271,
+   "teks": "20 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
