@@ -1,0 +1,108 @@
+{
+ "doc_id": "x:2061491529521500215",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 1108,
+   "akhir": 1116,
+   "teks": "temannya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai kemungkinan pihak yang menipu dalam pengamatan dugaan ('Bisa jadi di tipu temannya'), bukan pernyataan pasti."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 1331,
+   "akhir": 1352,
+   "teks": "penarikan harta karun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut dalih atau skema penipuan tanpa kata kerja tindakan pelaku sehingga batasnya dengan tema penipuan agak kabur."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 1624,
+   "akhir": 1644,
+   "teks": "penarikan harta gaib",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut dalih atau skema penipuan yang membuat korban tertipu, tetapi tanpa kata kerja tindakan pelaku secara eksplisit."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 2234,
+   "akhir": 2239,
+   "teks": "mekar",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Mekaar",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk lembaga pembiayaan mikro PNM Mekaar yang cenderung luring dan disebut bersama koperasi sehingga meragukan apakah termasuk layanan digital PLATFORM."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 2273,
+   "akhir": 2281,
+   "teks": "400 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 2448,
+   "akhir": 2456,
+   "teks": "700 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 2471,
+   "akhir": 2477,
+   "teks": "2 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 2883,
+   "akhir": 2897,
+   "teks": "tanah persawah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Hanya disebut sebagai aset yang ingin dijual penulis ('saya mau jual') di luar transaksi penipuan sehingga meragukan apakah lolos uji objek yang ditawarkan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

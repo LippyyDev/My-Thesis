@@ -1,0 +1,143 @@
+{
+ "doc_id": "playstore:83c61ee5-8bba-409b-a9f3-b2a416ad74bb",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 20,
+   "akhir": 22,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 25,
+   "akhir": 32,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 40,
+   "akhir": 45,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 46,
+   "akhir": 63,
+   "teks": "pake foto akulaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa modus ini memuat entitas PLATFORM di dalamnya pada tahap PILOT tanpa pemotongan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 56,
+   "akhir": 63,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini bertumpuk di dalam rentang MODUS di luar dua pola standar pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 77,
+   "akhir": 97,
+   "teks": "mau memberi cashback",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 127,
+   "akhir": 166,
+   "teks": "minta segala d kirimin pulsa yg 500.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa modus ini memuat entitas OBJEK di dalamnya pada tahap PILOT tanpa pemotongan."
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 150,
+   "akhir": 155,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Pulsa diminta pelaku untuk dikirim alih-alih dipesan atau ditawarkan secara langsung, dan bertumpuk di dalam MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e9",
+   "tipe": "NOMINAL",
+   "mulai": 159,
+   "akhir": 166,
+   "teks": "500.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 214,
+   "akhir": 221,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 260,
+   "akhir": 267,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (PLATFORM) di dalam e4 (MODUS) bukan pola yang diizinkan",
+  "V7: e8 (OBJEK) di dalam e7 (MODUS) bukan pola yang diizinkan"
+ ]
+}

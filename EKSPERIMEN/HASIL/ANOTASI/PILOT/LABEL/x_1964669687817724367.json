@@ -1,0 +1,72 @@
+{
+ "doc_id": "x:1964669687817724367",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 39,
+   "akhir": 41,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang terpendek dipilih karena 'rent' berfungsi seperti kata kerja transaksi, meski 'rent hp' dapat pula dipandang sebagai jasa sewa."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 55,
+   "akhir": 58,
+   "teks": "50k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 80,
+   "akhir": 81,
+   "teks": "x",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 86,
+   "akhir": 88,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 93,
+   "akhir": 111,
+   "teks": "di blokir sama dia",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang predikat terpendek dipilih sebagai perbuatan inti pelaku, meski klausa yang lebih panjang juga mencakup saluran obrolan dan nama platform."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT",
+  "DI_LUAR_ATURAN"
+ ],
+ "catatan": "Terdapat tagar yang memuat nama orang dan deretan angka mirip nomor telepon yang tampak belum disamarkan; keduanya tidak ditandai karena tagar dikecualikan oleh aturan 2.11.",
+ "peringatan_validator": []
+}

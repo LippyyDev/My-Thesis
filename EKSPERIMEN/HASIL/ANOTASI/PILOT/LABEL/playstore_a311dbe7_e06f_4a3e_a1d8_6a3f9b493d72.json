@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:a311dbe7-e06f-4a3e-a1d8-6a3f9b493d72",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 11,
+   "akhir": 19,
+   "teks": "aku laku",
+   "varian": "SPASI",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

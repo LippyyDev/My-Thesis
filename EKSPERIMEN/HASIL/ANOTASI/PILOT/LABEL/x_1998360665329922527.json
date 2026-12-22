@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1998360665329922527",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 63,
+   "akhir": 71,
+   "teks": "milyaran",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 201,
+   "akhir": 204,
+   "teks": "tim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pihak yang disebut \"maling\" saat direkrut, tetapi konteksnya kegagalan bisnis dan tidak eksplisit menyebut penipuan atau pengambilan uang."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 397,
+   "akhir": 409,
+   "teks": "puluhan juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

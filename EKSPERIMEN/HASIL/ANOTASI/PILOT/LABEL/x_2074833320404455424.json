@@ -1,0 +1,415 @@
+{
+ "doc_id": "x:2074833320404455424",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 102,
+   "akhir": 119,
+   "teks": "orang Disdukcapil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 207,
+   "akhir": 211,
+   "teks": "42jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 284,
+   "akhir": 286,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 318,
+   "akhir": 327,
+   "teks": "kecamatan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 344,
+   "akhir": 366,
+   "teks": "ada pertemuan buat IKD",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM IKD di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 363,
+   "akhir": 366,
+   "teks": "IKD",
+   "varian": "SINGKATAN",
+   "kanonik": "Identitas Kependudukan Digital",
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "IKD merupakan aplikasi atau layanan digital pemerintah yang dicatut, namun di luar kategori komersial contoh pada 3.3, dan bertumpuk di dalam MODUS."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 468,
+   "akhir": 471,
+   "teks": "ikd",
+   "varian": "SINGKATAN",
+   "kanonik": "Identitas Kependudukan Digital",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "IKD merupakan aplikasi atau layanan digital pemerintah yang dicatut, namun di luar kategori komersial contoh pada 3.3."
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 577,
+   "akhir": 588,
+   "teks": "disdukcapil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 600,
+   "akhir": 619,
+   "teks": "mau bantu prosesnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 621,
+   "akhir": 670,
+   "teks": "Disuruhlah brubah k vidcall sambil screen sharing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 782,
+   "akhir": 790,
+   "teks": "penelpon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 849,
+   "akhir": 857,
+   "teks": "penelpon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata umpatan taik di belakang penelpon dikeluarkan untuk mengambil rentang inti terpendek."
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 867,
+   "akhir": 897,
+   "teks": "ngarahin ke website ikd bodong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM ikd di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e14",
+   "tipe": "PLATFORM",
+   "mulai": 887,
+   "akhir": 890,
+   "teks": "ikd",
+   "varian": "SINGKATAN",
+   "kanonik": "Identitas Kependudukan Digital",
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "IKD merupakan aplikasi atau layanan digital pemerintah yang dicatut, namun di luar kategori komersial contoh pada 3.3, dan bertumpuk di dalam MODUS."
+  },
+  {
+   "id": "e15",
+   "tipe": "MODUS",
+   "mulai": 904,
+   "akhir": 926,
+   "teks": "download + install apk",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e16",
+   "tipe": "MODUS",
+   "mulai": 1166,
+   "akhir": 1189,
+   "teks": "proses verififkasi data",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "MODUS",
+   "mulai": 1200,
+   "akhir": 1214,
+   "teks": "diajak ngobrol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan mengajak korban mengobrol dipakai sebagai taktik pengalihan pelaku, namun batasnya sebagai MODUS agak kabur tanpa klausa tujuan."
+  },
+  {
+   "id": "e18",
+   "tipe": "PELAKU",
+   "mulai": 1245,
+   "akhir": 1253,
+   "teks": "penelpon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "MODUS",
+   "mulai": 1280,
+   "akhir": 1302,
+   "teks": "disuruh verifikasi ktp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e20",
+   "tipe": "MODUS",
+   "mulai": 1407,
+   "akhir": 1421,
+   "teks": "apk ikd bodong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM ikd di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e21",
+   "tipe": "PLATFORM",
+   "mulai": 1411,
+   "akhir": 1414,
+   "teks": "ikd",
+   "varian": "SINGKATAN",
+   "kanonik": "Identitas Kependudukan Digital",
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "IKD merupakan aplikasi atau layanan digital pemerintah yang dicatut, namun di luar kategori komersial contoh pada 3.3, dan bertumpuk di dalam MODUS."
+  },
+  {
+   "id": "e22",
+   "tipe": "MODUS",
+   "mulai": 1644,
+   "akhir": 1671,
+   "teks": "minta tf biaya materai 10rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e23",
+   "tipe": "NOMINAL",
+   "mulai": 1667,
+   "akhir": 1671,
+   "teks": "10rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e24",
+   "tipe": "PELAKU",
+   "mulai": 1900,
+   "akhir": 1906,
+   "teks": "Penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e25",
+   "tipe": "MODUS",
+   "mulai": 2035,
+   "akhir": 2072,
+   "teks": "harus dri bank yg sama dg pemilik ktp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e26",
+   "tipe": "NOMINAL",
+   "mulai": 2147,
+   "akhir": 2151,
+   "teks": "10rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e27",
+   "tipe": "MODUS",
+   "mulai": 2487,
+   "akhir": 2502,
+   "teks": "hrus bayar 10rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merujuk syarat pembayaran dalam alur penipuan, namun dituturkan dari sudut pandang tahap yang dijalani korban."
+  },
+  {
+   "id": "e28",
+   "tipe": "NOMINAL",
+   "mulai": 2498,
+   "akhir": 2502,
+   "teks": "10rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e29",
+   "tipe": "MODUS",
+   "mulai": 3390,
+   "akhir": 3404,
+   "teks": "diajak ngobrol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan mengajak korban mengobrol dipakai sebagai taktik pengalihan pelaku, namun batasnya sebagai MODUS agak kabur secara permukaan."
+  },
+  {
+   "id": "e30",
+   "tipe": "PELAKU",
+   "mulai": 3410,
+   "akhir": 3416,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata umpatan taik di belakang penipu dikeluarkan untuk mengambil rentang inti terpendek."
+  },
+  {
+   "id": "e31",
+   "tipe": "PELAKU",
+   "mulai": 3555,
+   "akhir": 3564,
+   "teks": "penipunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e32",
+   "tipe": "PLATFORM",
+   "mulai": 3661,
+   "akhir": 3663,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e33",
+   "tipe": "NOMINAL",
+   "mulai": 3948,
+   "akhir": 3953,
+   "teks": "10 rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e34",
+   "tipe": "NOMINAL",
+   "mulai": 3981,
+   "akhir": 3985,
+   "teks": "42jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan",
+  "V7: e14 (PLATFORM) di dalam e13 (MODUS) bukan pola yang diizinkan",
+  "V7: e21 (PLATFORM) di dalam e20 (MODUS) bukan pola yang diizinkan"
+ ]
+}

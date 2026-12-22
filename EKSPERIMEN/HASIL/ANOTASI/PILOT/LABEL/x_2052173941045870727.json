@@ -1,0 +1,172 @@
+{
+ "doc_id": "x:2052173941045870727",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 32,
+   "akhir": 39,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rangkaian peran pelaku ditulis beruntun tanpa tanda baca sehingga batas antarrentang bisa digabung; diambil rentang terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 40,
+   "akhir": 46,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rangkaian peran pelaku ditulis beruntun tanpa tanda baca sehingga batas antarrentang bisa digabung; diambil rentang terpendek."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 47,
+   "akhir": 54,
+   "teks": "PENJUAL",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas rentang dapat mencakup nama barang di belakangnya atau digabung dengan peran sebelumnya; diambil rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 55,
+   "akhir": 64,
+   "teks": "IPHONE 15",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 73,
+   "akhir": 85,
+   "teks": "ZAHRA KUSUMA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 96,
+   "akhir": 111,
+   "teks": "0829-6361-15174",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 122,
+   "akhir": 132,
+   "teks": "2665010525",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 136,
+   "teks": "BNI",
+   "varian": "BAKU",
+   "kanonik": "BNI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 140,
+   "akhir": 149,
+   "teks": "SHOPEEPAY",
+   "varian": "BAKU",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 151,
+   "akhir": 165,
+   "teks": "0830-1541-2655",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PLATFORM",
+   "mulai": 171,
+   "akhir": 172,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 173,
+   "akhir": 186,
+   "teks": "@olshop.ika23",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "OBJEK",
+   "mulai": 231,
+   "akhir": 240,
+   "teks": "iphone 15",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "NOMINAL",
+   "mulai": 263,
+   "akhir": 275,
+   "teks": "Rp.8.921.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Dokumen memuat nomor telepon, nomor rekening, dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

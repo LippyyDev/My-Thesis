@@ -1,0 +1,97 @@
+{
+ "doc_id": "x:1982814246103593306",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 15,
+   "akhir": 22,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 23,
+   "akhir": 33,
+   "teks": "@teguhkpop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 70,
+   "akhir": 87,
+   "teks": "BIG FLAT KKYUPING",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 100,
+   "akhir": 126,
+   "teks": "PUNYA BIG KKYUPING SECURED",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 106,
+   "akhir": 118,
+   "teks": "BIG KKYUPING",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 145,
+   "akhir": 171,
+   "teks": "IKUT POP UP OFFLINE JEPANG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini tampak sebagai dalih palsu yang diklaim pelaku, namun posisinya terpisah dari kata isyarat sebelumnya oleh klausa 'padahal gak ada'."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 192,
+   "akhir": 197,
+   "teks": "NANDA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun X yang tampak belum disamarkan menjadi format pseudonim.",
+ "peringatan_validator": [
+  "V7: e5 (OBJEK) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "doc_id": "playstore:7fd25bbf-ab62-4be0-98d3-9b7761146798",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 20,
+   "akhir": 23,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 190,
+   "akhir": 194,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar atau kanal pembayaran digital, bukan aplikasi atau situs mandiri, sehingga keberadaannya sebagai PLATFORM masih meragukan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 269,
+   "akhir": 276,
+   "teks": "youtube",
+   "varian": "BAKU",
+   "kanonik": "YouTube",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 315,
+   "akhir": 318,
+   "teks": "ovo",
+   "varian": "BAKU",
+   "kanonik": "OVO",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 326,
+   "akhir": 333,
+   "teks": "youtube",
+   "varian": "BAKU",
+   "kanonik": "YouTube",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 387,
+   "akhir": 391,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar atau kanal pembayaran digital, bukan aplikasi atau situs mandiri, sehingga keberadaannya sebagai PLATFORM masih meragukan."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 433,
+   "akhir": 437,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar atau kanal pembayaran digital, bukan aplikasi atau situs mandiri, sehingga keberadaannya sebagai PLATFORM masih meragukan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

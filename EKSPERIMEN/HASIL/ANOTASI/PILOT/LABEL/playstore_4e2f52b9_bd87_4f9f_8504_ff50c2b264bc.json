@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:4e2f52b9-bd87-4f9f-8504-ff50c2b264bc",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 7,
+   "akhir": 25,
+   "teks": "akun hoax penipuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merujuk secara umum pada akun palsu pelaku penipuan seperti pola toko penipu, namun tidak menunjuk pelaku spesifik dan memuat kata penipuan sehingga perlu konfirmasi keberadaan."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 43,
+   "akhir": 48,
+   "teks": "700rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,141 @@
+{
+ "doc_id": "playstore:6dd8672c-071e-4749-8d50-255c1327fd5f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 24,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 79,
+   "akhir": 85,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata akun di depan seller bisa dianggap bagian frasa peran pelaku atau hanya kata pengantar nama toko."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 96,
+   "akhir": 106,
+   "teks": "Tiwice new",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 134,
+   "akhir": 149,
+   "teks": "paket skintific",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 160,
+   "akhir": 179,
+   "teks": "dikirim bedak padat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah pengiriman barang pengganti ini dihitung MODUS dan apakah keterangan harga di belakangnya ikut."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 191,
+   "akhir": 196,
+   "teks": "7rban",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 238,
+   "akhir": 244,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 275,
+   "akhir": 281,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "OBJEK",
+   "mulai": 290,
+   "akhir": 312,
+   "teks": "voucher potongan harga",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Voucher diskon gratis dari platform mungkin gagal uji OBJEK karena tidak dibeli atau dijual terpisah."
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 432,
+   "akhir": 438,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 440,
+   "akhir": 454,
+   "teks": "seller nipunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Merujuk penjual penipu secara umum di platform lain dan memuat kata kerja informal nipu berklitik."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

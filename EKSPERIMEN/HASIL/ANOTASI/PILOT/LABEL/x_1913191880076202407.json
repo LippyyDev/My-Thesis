@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:1913191880076202407",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 45,
+   "akhir": 66,
+   "teks": "melia sehat sejahtera",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama organisasi atau entitas yang dikaitkan dengan peristiwa hampir kena tipu, tetapi tidak secara eksplisit disebut sebagai pelaku perorangan atau toko."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 237,
+   "akhir": 261,
+   "teks": "kl join begitu lsg tajir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan iming-iming ajakan yang diparafrasakan penulis setelah kata seolah2, sehingga agak kabur antara opini dan MODUS."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:2090456187821289886",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 34,
+   "akhir": 47,
+   "teks": "tiket redline",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 61,
+   "akhir": 66,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 264,
+   "akhir": 276,
+   "teks": "pyramid scam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut nama skema penipuan spesifik yang diperkenalkan sebagai modus baru, tetapi berupa istilah jenis penipuan bukan uraian tindakan langsung pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
