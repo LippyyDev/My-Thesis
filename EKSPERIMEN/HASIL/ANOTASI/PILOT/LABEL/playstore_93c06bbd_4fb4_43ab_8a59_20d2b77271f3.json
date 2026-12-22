@@ -1,0 +1,71 @@
+{
+ "doc_id": "playstore:93c06bbd-4fb4-43ab-8a59-20d2b77271f3",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 5,
+   "akhir": 12,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'Akun' di depan 'penjual' perlu disertakan dalam rentang PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 16,
+   "akhir": 26,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 27,
+   "akhir": 33,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' berfungsi sebagai predikat bagi penjual, ragu apakah ditandai terpisah sebagai PELAKU."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 89,
+   "akhir": 93,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada 'saldo dana saya' ambigu antara dompet digital DANA atau istilah umum uang."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 152,
+   "akhir": 162,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

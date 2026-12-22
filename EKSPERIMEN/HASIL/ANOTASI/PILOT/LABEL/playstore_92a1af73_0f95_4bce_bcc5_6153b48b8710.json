@@ -1,0 +1,65 @@
+{
+ "doc_id": "playstore:92a1af73-0f95-4bce-bcc5-6153b48b8710",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 16,
+   "akhir": 26,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 53,
+   "akhir": 63,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 93,
+   "akhir": 97,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 111,
+   "akhir": 120,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 121,
+   "akhir": 129,
+   "teks": "150 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:298f94bd-bc3b-417a-ae4f-7060ddbbb994",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 2,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 114,
+   "akhir": 116,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

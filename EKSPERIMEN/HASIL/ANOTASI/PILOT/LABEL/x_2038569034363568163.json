@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:2038569034363568163",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 85,
+   "akhir": 101,
+   "teks": "disuruh DP dluan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 115,
+   "akhir": 118,
+   "teks": "kos",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kos adalah tempat sewa yang hendak dilihat dan dipesan, namun bukan barang fisik yang dibeli putus sehingga ragu apakah termasuk OBJEK."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 142,
+   "akhir": 145,
+   "teks": "kos",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kos adalah tempat sewa dan kemunculan ini berada dalam kalimat saran umum sehingga ragu apakah termasuk OBJEK."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 170,
+   "akhir": 187,
+   "teks": "disuruh bayar dlu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyebut perintah membayar di awal sebagai cara penipuan yang diperingatkan, tetapi muncul dalam kalimat saran hipotetik."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:c04c4626-549b-421b-9d76-74f0a5360f76",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 7,
+   "akhir": 13,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' merujuk pada pelaku secara umum dalam frasa 'banyak penipu', bukan satu pelaku spesifik, sehingga ditandai ragu keberadaan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

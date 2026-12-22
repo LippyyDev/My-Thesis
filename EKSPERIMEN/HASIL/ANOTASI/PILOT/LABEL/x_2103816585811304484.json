@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2103816585811304484",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 18,
+   "akhir": 24,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'ping' setelah 'penipu' tidak pasti apakah nama/julukan pelaku atau kata pemicu/sapaan, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 57,
+   "akhir": 62,
+   "teks": "album",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

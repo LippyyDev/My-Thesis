@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:1893700268988199314",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 21,
+   "akhir": 38,
+   "teks": "+62 846-3377-0081",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 43,
+   "akhir": 49,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 105,
+   "akhir": 124,
+   "teks": "udh payment+send ss",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata blg sebelum frasa dapat dipandang sebagai kata isyarat pelapor atau bagian tindakan pelaku, sehingga diambil rentang terpendek yang masih memuat dalih dan perbuatan pelaku."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 178,
+   "akhir": 184,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 204,
+   "akhir": 205,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

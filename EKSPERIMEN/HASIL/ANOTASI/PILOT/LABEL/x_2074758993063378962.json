@@ -1,0 +1,24 @@
+{
+ "doc_id": "x:2074758993063378962",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 106,
+   "akhir": 119,
+   "teks": "jurnal bodong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_TIPE"
+   ],
+   "alasan": "Frasa ini disebut sebagai pihak yang hampir menipu (serupa toko penipu), tetapi karena berupa entitas publikasi non-orang, keberadaannya sebagai PELAKU atau kemungkinan MODUS perlu diperiksa."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

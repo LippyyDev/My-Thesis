@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:399b21e8-349a-4b58-baf8-c3527fcef13b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 48,
+   "akhir": 65,
+   "teks": "WhatsApp business",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp Business",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

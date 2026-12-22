@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:3867c5e9-48f0-4d45-a0b2-6e8918741e59",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 0,
+   "akhir": 20,
+   "teks": "NIK KTP saya dipakai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan penyalahgunaan data KTP oleh pelaku, namun berbentuk pasif sehingga dapat diperdebatkan sebagai dampak di sisi korban."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 21,
+   "akhir": 31,
+   "teks": "orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa memiliki penjelas 'lain' dan menunjuk pihak penyalahguna NIK KTP, tetapi masih cukup umum dibandingkan contoh peran pelaku yang lebih spesifik."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 38,
+   "akhir": 43,
+   "teks": "s pay",
+   "varian": "SINGKATAN",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 112,
+   "akhir": 116,
+   "teks": "spay",
+   "varian": "SINGKATAN",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

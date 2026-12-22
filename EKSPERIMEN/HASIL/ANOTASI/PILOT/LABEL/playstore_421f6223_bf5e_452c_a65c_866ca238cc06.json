@@ -1,0 +1,128 @@
+{
+ "doc_id": "playstore:421f6223-bf5e-452c-a65c-866ca238cc06",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 30,
+   "akhir": 39,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 61,
+   "akhir": 78,
+   "teks": "seller penjualnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 79,
+   "akhir": 85,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Berfungsi sebagai predikat bagi seller penjualnya sehingga meragukan apakah ditandai sebagai rentang PELAKU terpisah."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 103,
+   "akhir": 107,
+   "teks": "buku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 186,
+   "akhir": 207,
+   "teks": "dimintai ongkir balik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan biaya ongkir balik terjadi dalam sengketa pengembalian sehingga meragukan apakah termasuk modus penipuan."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 233,
+   "akhir": 240,
+   "teks": "bukunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "OBJEK",
+   "mulai": 322,
+   "akhir": 326,
+   "teks": "buku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Rujukan tidak pasti antara buku yang dibeli atau buku edisi 2016 pengganti yang dikembalikan."
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 380,
+   "akhir": 384,
+   "teks": "buku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Rujukan tidak pasti antara buku yang dibeli atau buku edisi 2016 pengganti yang dikembalikan."
+  },
+  {
+   "id": "e9",
+   "tipe": "OBJEK",
+   "mulai": 476,
+   "akhir": 483,
+   "teks": "bukunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 490,
+   "akhir": 499,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

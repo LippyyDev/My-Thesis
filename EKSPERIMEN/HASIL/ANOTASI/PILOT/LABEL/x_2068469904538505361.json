@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:2068469904538505361",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 34,
+   "akhir": 38,
+   "teks": "220k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 183,
+   "akhir": 195,
+   "teks": "mokondo boti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa slang yang merujuk pihak peminjam yang memanipulasi penulis dengan cerita sedih, namun tidak disebut secara eksplisit sebagai penipu."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 196,
+   "akhir": 213,
+   "teks": "jual cerita sedih",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Dalih manipulatif untuk memperoleh pinjaman uang, namun peristiwanya lebih dekat ke utang-piutang pribadi daripada penipuan daring eksplisit."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 226,
+   "akhir": 231,
+   "teks": "2,5jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": "Angka tanpa satuan 120, 50, dan 50 merupakan rincian kerugian dari 220k tetapi tidak ditandai karena tidak langsung mengikuti kata transaksi sesuai aturan 3.2 butir 6.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,120 @@
+{
+ "doc_id": "x:1937900468111593843",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "Tokped",
+   "varian": "SINGKATAN",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 54,
+   "akhir": 69,
+   "teks": "adminnya tokped",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 63,
+   "akhir": 69,
+   "teks": "tokped",
+   "varian": "SINGKATAN",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 98,
+   "akhir": 109,
+   "teks": "tiktok shop",
+   "varian": "BAKU",
+   "kanonik": "TikTok Shop",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 135,
+   "akhir": 150,
+   "teks": "adminnya tokped",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 144,
+   "akhir": 150,
+   "teks": "tokped",
+   "varian": "SINGKATAN",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 155,
+   "akhir": 173,
+   "teks": "minta alamat email",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 182,
+   "akhir": 198,
+   "teks": "di suruh TF uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 221,
+   "akhir": 232,
+   "teks": "tiktok shop",
+   "varian": "BAKU",
+   "kanonik": "TikTok Shop",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 252,
+   "akhir": 256,
+   "teks": "sopi",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
