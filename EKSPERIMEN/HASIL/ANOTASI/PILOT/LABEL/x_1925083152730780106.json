@@ -1,0 +1,32 @@
+{
+ "doc_id": "x:1925083152730780106",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 33,
+   "akhir": 38,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 62,
+   "akhir": 68,
+   "teks": "1,2 JT",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

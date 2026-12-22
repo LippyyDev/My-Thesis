@@ -1,0 +1,157 @@
+{
+ "doc_id": "x:1992463413751230515",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 9,
+   "akhir": 23,
+   "teks": "SCAMMER REKBER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 52,
+   "akhir": 58,
+   "teks": "rekber",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas peran pelaku dapat hanya 'rekber' atau memuat platform 'rekber ig', sehingga diambil rentang terpendek karena 'ig' juga mengantar nama akun."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 59,
+   "akhir": 61,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 62,
+   "akhir": 81,
+   "teks": "@/galih33collection",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 82,
+   "akhir": 86,
+   "teks": "125k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 91,
+   "akhir": 119,
+   "teks": "disuruh tf masing masing 1jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 116,
+   "akhir": 119,
+   "teks": "1jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 193,
+   "akhir": 205,
+   "teks": "088315034134",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 206,
+   "akhir": 211,
+   "teks": "FAHMI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 213,
+   "akhir": 217,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 219,
+   "akhir": 231,
+   "teks": "306448476716",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 232,
+   "akhir": 245,
+   "teks": "ZAKIA FEBIANA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "PLATFORM",
+   "mulai": 247,
+   "akhir": 254,
+   "teks": "SEABANK",
+   "varian": "BAKU",
+   "kanonik": "SeaBank",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon, nomor rekening, nama lengkap, dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

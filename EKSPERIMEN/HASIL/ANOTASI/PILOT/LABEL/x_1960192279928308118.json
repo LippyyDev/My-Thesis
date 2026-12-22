@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1960192279928308118",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 31,
+   "akhir": 36,
+   "teks": "merch",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'merch' di kalimat peringatan cukup umum dan tidak menyebut jenis barang lebih rinci."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 207,
+   "akhir": 225,
+   "teks": "merch fanmeet pier",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah singkatan 'hc' (handcarry) termasuk bagian frasa jasa atau dikeluarkan sebagai cara transaksi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 243,
+   "akhir": 250,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:25a394a2-b483-4db6-9b2b-9757085b2273",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 70,
+   "akhir": 106,
+   "teks": "top up game tanpa sepengetahuan saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut transaksi tidak sah yang memindahkan uang, namun tidak menyebut pelaku secara eksplisit sehingga bisa juga dipandang sekadar catatan akibat pada riwayat."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

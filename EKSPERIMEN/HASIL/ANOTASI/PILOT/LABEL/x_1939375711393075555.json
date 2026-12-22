@@ -1,0 +1,37 @@
+{
+ "doc_id": "x:1939375711393075555",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 38,
+   "akhir": 45,
+   "teks": "mutulan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Disebut sebagai pihak yang hampir menipu, tetapi akunnya diretas sehingga ragu apakah terhitung pelaku dan apakah kata 'ku' ikut rentang."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 151,
+   "akhir": 202,
+   "teks": "sengaja/tidak sengaja laporin kalo akunku kalo nipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Uraian dalih pelaku melebihi 8 kata sehingga dipotong sebelum 'atau' agar tetap menjadi klausa inti yang bermakna dalam batas 8 kata."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

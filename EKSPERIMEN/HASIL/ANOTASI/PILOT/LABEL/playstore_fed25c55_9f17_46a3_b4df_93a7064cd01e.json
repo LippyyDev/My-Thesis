@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:fed25c55-9f17-46a3-b4df-93a7064cd01e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 75,
+   "akhir": 81,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 82,
+   "akhir": 103,
+   "teks": "menggunakan data saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyebut perbuatan pelaku menyalahgunakan data korban, namun bersifat cukup umum tanpa rincian cara memperoleh data."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 197,
+   "akhir": 204,
+   "teks": "linkaja",
+   "varian": "BAKU",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,38 @@
+{
+ "doc_id": "x:1972238918520283492",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 81,
+   "akhir": 86,
+   "teks": "bapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rujukan peran keluarga dalam konteks sindiran politik serta dipisah dari frasa koordinasi 'bapak & anak'."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 89,
+   "akhir": 93,
+   "teks": "anak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rujukan peran keluarga dalam konteks sindiran politik serta dipisah dari frasa koordinasi 'bapak & anak'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

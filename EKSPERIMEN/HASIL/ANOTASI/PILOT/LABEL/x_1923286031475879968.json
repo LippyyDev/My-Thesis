@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:1923286031475879968",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 31,
+   "akhir": 35,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 148,
+   "akhir": 158,
+   "teks": "pihak DANA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa persona yang diklaim pelaku berupa kata umum pihak disertai nama platform; ragu apakah cukup dianggap peran atau hanya pengantar nama platform."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 154,
+   "akhir": 158,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 174,
+   "akhir": 206,
+   "teks": "perlu melakukan pembaruan sistem",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 260,
+   "akhir": 276,
+   "teks": "meminta kode PIN",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": "Teks terpotong di akhir pada ak- sehingga rentang MODUS terakhir berhenti di meminta kode PIN.",
+ "peringatan_validator": []
+}

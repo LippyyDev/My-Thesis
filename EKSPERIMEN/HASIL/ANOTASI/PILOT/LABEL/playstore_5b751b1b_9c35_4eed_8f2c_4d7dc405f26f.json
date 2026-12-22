@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:5b751b1b-9c35-4eed-8f2c-4d7dc405f26f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 41,
+   "akhir": 46,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'paket' setelahnya ikut membentuk frasa 'pulsa paket' (paket data); diambil rentang terpendek yang memenuhi definisi OBJEK."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 234,
+   "akhir": 240,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata umpatan 'anj***ng' setelah 'penipu' dikeluarkan sehingga diambil rentang terpendek yang memenuhi definisi PELAKU."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 305,
+   "akhir": 312,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 401,
+   "akhir": 408,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

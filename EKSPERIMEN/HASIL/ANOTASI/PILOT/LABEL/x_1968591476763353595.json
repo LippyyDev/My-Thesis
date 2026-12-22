@@ -1,0 +1,80 @@
+{
+ "doc_id": "x:1968591476763353595",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 61,
+   "akhir": 65,
+   "teks": "100k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 70,
+   "akhir": 90,
+   "teks": "biaya lain2 nya 200k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut dalih biaya tambahan yang dibebankan pelaku, tetapi tidak memuat kata kerja permintaan secara eksplisit."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 86,
+   "akhir": 90,
+   "teks": "200k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 99,
+   "akhir": 115,
+   "teks": "gabisa di cancel",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menggambarkan penolakan pembatalan sebagai taktik pelaku, tetapi berbentuk pasif tanpa subjek pelaku yang eksplisit."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 127,
+   "akhir": 159,
+   "teks": "stelah proses regist bakal di tf",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 177,
+   "akhir": 181,
+   "teks": "320k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

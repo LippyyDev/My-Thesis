@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:3987ee44-db43-4b69-8fca-201bc4113f24",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 15,
+   "akhir": 42,
+   "teks": "dikasih hutang bunga tinggi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Meragukan apakah pemberian utang sepihak oleh aplikasi termasuk MODUS atau dampak keluhan layanan."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 97,
+   "akhir": 99,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 417,
+   "akhir": 420,
+   "teks": "2jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

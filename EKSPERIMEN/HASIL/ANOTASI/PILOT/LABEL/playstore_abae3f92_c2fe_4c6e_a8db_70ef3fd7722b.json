@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:abae3f92-c2fe-4c6e-a8db-70ef3fd7722b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 20,
+   "akhir": 24,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada 'saldo dana' ambigu antara nama platform DANA dan istilah umum uang tanpa petunjuk lain di teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 50,
+   "akhir": 56,
+   "teks": "google",
+   "varian": "BAKU",
+   "kanonik": "Google",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 90,
+   "akhir": 97,
+   "teks": "342.990",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:554a4d03-eeb1-4e7e-a4d1-858fc50f1128",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 66,
+   "akhir": 74,
+   "teks": "sipenipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata penunjuk 'si' menempel tanpa spasi pada 'penipu', sehingga ditandai utuh mengikuti aturan batas kata 2.4."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

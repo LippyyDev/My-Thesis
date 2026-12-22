@@ -1,0 +1,62 @@
+{
+ "doc_id": "x:2038121145707438083",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 79,
+   "akhir": 95,
+   "teks": "acc dia pun gone",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menggambarkan akun pelaku menghilang setelah penipuan, tetapi ditulis sebagai pernyataan keadaan sehingga ragu apakah termasuk MODUS."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 154,
+   "akhir": 170,
+   "teks": "@sintacollection",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 171,
+   "akhir": 185,
+   "teks": "bg aku ic copy",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan pelaku memberikan salinan identitas ini mungkin bagian dari cara meyakinkan korban, tetapi teks tidak menyatakan secara eksplisit bahwa itu dalih penipuan."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 228,
+   "akhir": 231,
+   "teks": "tix",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata ini merujuk jenis barang (tiket), tetapi dalam teks hanya disebut sebagai permintaan gratis dalam candaan dan bukan benda yang ditawarkan, dipesan, dijanjikan, atau dibeli secara langsung."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan menjadi pseudonim; teks berbahasa Melayu Malaysia informal.",
+ "peringatan_validator": []
+}
