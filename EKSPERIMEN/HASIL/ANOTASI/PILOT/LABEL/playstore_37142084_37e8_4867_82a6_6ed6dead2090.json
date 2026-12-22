@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:37142084-37e8-4867-82a6-6ed6dead2090",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 13,
+   "akhir": 15,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 44,
+   "akhir": 64,
+   "teks": "dituker sama biskuit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

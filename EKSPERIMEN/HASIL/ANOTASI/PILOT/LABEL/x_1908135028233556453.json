@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1908135028233556453",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 31,
+   "akhir": 33,
+   "teks": "wp",
+   "varian": "SINGKATAN",
+   "kanonik": "Wattpad",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Singkatan Wattpad disebut sebagai sumber cerita fiksi, bukan tempat kejadian atau saluran penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 142,
+   "akhir": 153,
+   "teks": "loker palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

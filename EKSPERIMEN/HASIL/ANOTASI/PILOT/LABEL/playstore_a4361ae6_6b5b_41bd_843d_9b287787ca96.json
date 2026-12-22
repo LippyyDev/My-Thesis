@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:a4361ae6-6b5b-41bd-843d-9b287787ca96",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 126,
+   "akhir": 133,
+   "teks": "mandiri",
+   "varian": "BAKU",
+   "kanonik": "Mandiri",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 134,
+   "akhir": 140,
+   "teks": "paypro",
+   "varian": "BAKU",
+   "kanonik": "PayPro",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 145,
+   "akhir": 151,
+   "teks": "e-cash",
+   "varian": "SINGKATAN",
+   "kanonik": "Mandiri e-cash",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk layanan dompet digital Mandiri e-cash, namun bentuk e-cash juga dapat dibaca sebagai istilah umum uang elektronik."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 164,
+   "akhir": 173,
+   "teks": "corausell",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

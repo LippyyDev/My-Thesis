@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1883729248395104269",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 59,
+   "akhir": 79,
+   "teks": "pakai 2 akun berbeda",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut cara pelaku menyamarkan diri pada percobaan penipuan, tetapi tidak menjelaskan cara inti penipuannya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

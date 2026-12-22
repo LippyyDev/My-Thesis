@@ -1,0 +1,32 @@
+{
+ "doc_id": "x:2104885159208395238",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 181,
+   "akhir": 188,
+   "teks": "seabank",
+   "varian": "BAKU",
+   "kanonik": "SeaBank",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 195,
+   "akhir": 199,
+   "teks": "spay",
+   "varian": "SINGKATAN",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

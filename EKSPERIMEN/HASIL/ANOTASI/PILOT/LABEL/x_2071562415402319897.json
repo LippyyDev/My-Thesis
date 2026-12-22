@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2071562415402319897",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 17,
+   "akhir": 24,
+   "teks": "twitter",
+   "varian": "BAKU",
+   "kanonik": "Twitter",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama layanan disebut sebagai sapaan kepada pengguna platform, bukan secara eksplisit sebagai tempat kejadian, saluran kontak pelaku, sarana pembayaran, atau pihak yang dicatut."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 181,
+   "akhir": 188,
+   "teks": "20 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

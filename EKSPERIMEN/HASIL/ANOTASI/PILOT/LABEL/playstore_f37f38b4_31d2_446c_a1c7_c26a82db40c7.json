@@ -1,0 +1,78 @@
+{
+ "doc_id": "playstore:f37f38b4-31d2-446c-a1c7-c26a82db40c7",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 70,
+   "akhir": 76,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 100,
+   "akhir": 102,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 112,
+   "akhir": 127,
+   "teks": "barang tertukar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 133,
+   "akhir": 158,
+   "teks": "dikasih pengembalian dana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 193,
+   "akhir": 213,
+   "teks": "barcode yg diberikan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal bisa mencakup kata 'scan', namun 'scan' merupakan tindakan korban sehingga diambil rentang terpendek yang masih memenuhi definisi sarana tipuan."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 367,
+   "akhir": 373,
+   "teks": "Lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

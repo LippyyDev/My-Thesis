@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:9bf9d072-2261-4f38-b378-fb2b8386626c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 182,
+   "akhir": 184,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 206,
+   "akhir": 218,
+   "teks": "kurir lazada",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 212,
+   "akhir": 218,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 223,
+   "akhir": 246,
+   "teks": "minta transfer uang nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas akhir MODUS diambil pada frasa inti tanpa keterangan waktu 'pada waktu itu juga' karena frasa sudah memenuhi definisi permintaan pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 276,
+   "akhir": 293,
+   "teks": "pesanan nya gagal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Dalih ancaman pelaku dipotong pada klausa inti tanpa konjungsi syarat 'kalo gak', namun batas awal perlu dipastikan apakah 'kalo gak' ikut masuk rentang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,21 @@
+{
+ "doc_id": "x:1971824472018899363",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 22,
+   "akhir": 29,
+   "teks": "twitter",
+   "varian": "BAKU",
+   "kanonik": "Twitter",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,82 @@
+{
+ "doc_id": "x:1955279964569473372",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 23,
+   "akhir": 29,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 84,
+   "akhir": 121,
+   "teks": "minta transfer dana sekian puluh juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 104,
+   "akhir": 121,
+   "teks": "sekian puluh juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ungkapan perkiraan jumlah uang tanpa angka dengan satuan puluh juta; ditandai sebagai NOMINAL untuk diperiksa."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 146,
+   "akhir": 149,
+   "teks": "BRI",
+   "varian": "BAKU",
+   "kanonik": "BRI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 152,
+   "akhir": 165,
+   "teks": "Muhammad bayu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama pemilik rekening tujuan transfer pelaku, namun kalimat akhir menyiratkan rekening mungkin disalahgunakan."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 168,
+   "akhir": 183,
+   "teks": "620640387221584",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening dan nama pemilik rekening yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

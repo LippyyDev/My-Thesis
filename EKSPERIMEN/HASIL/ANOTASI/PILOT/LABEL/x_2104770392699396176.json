@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2104770392699396176",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 25,
+   "akhir": 30,
+   "teks": "cat 1",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa merujuk kategori tiket konser yang lazim diperjualbelikan, tetapi disebut setelah kata 'seharga' sehingga tidak pasti apakah benda yang dibeli atau sekadar perbandingan nilai."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 66,
+   "akhir": 72,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

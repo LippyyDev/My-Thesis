@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2070859221017702537",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 57,
+   "akhir": 72,
+   "teks": "langsung diblok",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk perbuatan pelaku memblokir korban setelah menerima DP mirip kabur setelah dp, namun dapat juga dipandang sebagai akibat di sisi korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

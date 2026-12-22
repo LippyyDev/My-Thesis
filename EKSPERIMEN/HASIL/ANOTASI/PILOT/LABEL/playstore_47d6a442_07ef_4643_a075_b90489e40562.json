@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:47d6a442-07ef-4643-a075-b90489e40562",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 46,
+   "akhir": 54,
+   "teks": "ada kami",
+   "varian": "SPASI",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

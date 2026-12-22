@@ -1,0 +1,93 @@
+{
+ "doc_id": "playstore:6f3849a1-6482-42e5-a4d6-10ffe46825ff",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 63,
+   "akhir": 78,
+   "teks": "pihak bukalapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 69,
+   "akhir": 78,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 79,
+   "akhir": 90,
+   "teks": "ngasih link",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 138,
+   "akhir": 153,
+   "teks": "pihak Bukalapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 144,
+   "akhir": 153,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 158,
+   "akhir": 175,
+   "teks": "meminta kode dana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS ini memuat entitas PLATFORM 'dana' di dalamnya, yang merupakan tumpukan di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 171,
+   "akhir": 175,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM ini berada di dalam rentang MODUS 'meminta kode dana', yang merupakan tumpukan di luar dua pola T2 pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e7 (PLATFORM) di dalam e6 (MODUS) bukan pola yang diizinkan"
+ ]
+}

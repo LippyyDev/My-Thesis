@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:a2dcb17d-7c62-4270-af6e-bac770704f55",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 5,
+   "akhir": 11,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 17,
+   "akhir": 24,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 62,
+   "akhir": 79,
+   "teks": "tb' dikirim paket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'tb'' disertakan untuk menegaskan pengiriman tanpa pesanan, sedangkan rentang dihentikan sebelum 'pdhl' sesuai aturan batas klausa."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 165,
+   "akhir": 193,
+   "teks": "dikirim barang keadaan rusak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

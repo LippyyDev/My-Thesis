@@ -1,0 +1,62 @@
+{
+ "doc_id": "x:2068329859227750627",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 185,
+   "akhir": 205,
+   "teks": "nge prompt porn cewe",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Perbuatan membuat konten AI palsu untuk dijual berhenti sebelum kata buat dan bertumpuk dengan OBJEK di dalamnya pada tahap pilot."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 196,
+   "akhir": 205,
+   "teks": "porn cewe",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Merujuk jenis konten digital yang dijual di platform, tetapi bentuknya tidak lazim sebagai barang/jasa dan bertumpuk di dalam MODUS."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 221,
+   "akhir": 229,
+   "teks": "trakteer",
+   "varian": "BAKU",
+   "kanonik": "Trakteer",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 290,
+   "akhir": 298,
+   "teks": "trakteer",
+   "varian": "BAKU",
+   "kanonik": "Trakteer",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (OBJEK) di dalam e1 (MODUS) bukan pola yang diizinkan"
+ ]
+}
