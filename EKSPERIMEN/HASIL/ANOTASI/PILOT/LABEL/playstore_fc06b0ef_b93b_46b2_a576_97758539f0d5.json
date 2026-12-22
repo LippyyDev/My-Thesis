@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:fc06b0ef-b93b-46b2-a576-97758539f0d5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 24,
+   "teks": "shoppe",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 128,
+   "akhir": 134,
+   "teks": "shoppe",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

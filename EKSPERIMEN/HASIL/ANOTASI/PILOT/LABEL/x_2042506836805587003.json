@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2042506836805587003",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 18,
+   "akhir": 29,
+   "teks": "akun scamer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 96,
+   "akhir": 110,
+   "teks": "beauty.wahyu15",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah awalan sensor mention @/ ikut masuk rentang nama akun atau hanya nilai username-nya."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama akun di akhir teks tampak belum dipseudonimkan karena disisipi garis miring setelah tanda @.",
+ "peringatan_validator": []
+}

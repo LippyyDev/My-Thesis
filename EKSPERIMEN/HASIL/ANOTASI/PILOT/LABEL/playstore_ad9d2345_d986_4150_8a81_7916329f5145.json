@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:ad9d2345-d986-4150-8a81-7916329f5145",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 16,
+   "akhir": 28,
+   "teks": "vocer cantik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 36,
+   "akhir": 49,
+   "teks": "joran pancing",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 74,
+   "akhir": 80,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 118,
+   "akhir": 124,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 125,
+   "akhir": 129,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada toko penjual yang dilaporkan karena menipu, namun hanya berupa kata peran tanpa nama diri maupun penjelas."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

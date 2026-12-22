@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:076e82f9-068d-42ca-8b63-8d8b0b7076f7",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 55,
+   "akhir": 97,
+   "teks": "mendownload dan mengisi data dan identitas",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa arahan lengkapnya dimulai dari 'mengarahkan saya untuk' tetapi dipotong setelah kata penghubung 'untuk' dan sebelum 'di easycash' agar tidak melewati batas 8 kata dan tidak memuat PLATFORM."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 101,
+   "akhir": 109,
+   "teks": "easycash",
+   "varian": "BAKU",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 254,
+   "akhir": 262,
+   "teks": "easycash",
+   "varian": "BAKU",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

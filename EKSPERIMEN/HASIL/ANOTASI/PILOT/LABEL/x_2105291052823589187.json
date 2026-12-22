@@ -1,0 +1,71 @@
+{
+ "doc_id": "x:2105291052823589187",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 19,
+   "akhir": 33,
+   "teks": "@reza32trusted",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 46,
+   "akhir": 52,
+   "teks": "8 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 53,
+   "akhir": 62,
+   "teks": "Pemerasan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Hanya terdiri dari satu kata sehingga ragu apakah termasuk frasa cara pelaku atau istilah tindak kejahatan umum."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 68,
+   "akhir": 86,
+   "teks": "ngarahin ke pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 152,
+   "akhir": 193,
+   "teks": "data saya di gunakan di 3 aplikasi pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Berada di batas antara akibat di sisi korban dan perbuatan penyalahgunaan data oleh pelaku."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun yang tampak belum disamarkan menjadi pseudonim.",
+ "peringatan_validator": []
+}

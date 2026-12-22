@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:929f0efc-1b31-4ed4-9444-c6897b598ea1",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 149,
+   "akhir": 155,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 178,
+   "akhir": 185,
+   "teks": "adakami",
+   "varian": "BAKU",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

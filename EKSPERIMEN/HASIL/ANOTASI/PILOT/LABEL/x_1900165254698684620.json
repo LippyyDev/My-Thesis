@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:1900165254698684620",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 29,
+   "akhir": 33,
+   "teks": "spay",
+   "varian": "SINGKATAN",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 37,
+   "akhir": 42,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 55,
+   "akhir": 63,
+   "teks": "di block",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan pelaku memblokir korban dapat dipandang sebagai perbuatan inti penipuan seperti kabur, namun juga dekat dengan dampak pascakejadian."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 75,
+   "akhir": 86,
+   "teks": "ganti uname",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan pelaku mengganti nama akun merupakan upaya menghilang pascapenipuan dan disampaikan sebagai dugaan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

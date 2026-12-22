@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2017570748270055485",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 10,
+   "akhir": 21,
+   "teks": "street food",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa kategori makanan yang dibeli dalam peristiwa, namun agak umum dibanding jenis barang spesifik pada uji 3.5."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

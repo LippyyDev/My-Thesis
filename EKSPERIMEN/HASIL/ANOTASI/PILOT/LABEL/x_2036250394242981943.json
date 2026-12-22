@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:2036250394242981943",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 114,
+   "akhir": 134,
+   "teks": "nabung dulu di mamah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang MODUS memuat PELAKU di dalamnya pada tahap PILOT, dan batas awal ragu apakah kata pengantar 'Sini' perlu ikut."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 129,
+   "akhir": 134,
+   "teks": "mamah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Berada di dalam rentang MODUS pada tahap PILOT, dan ragu keberadaan karena disebut sebagai rujukan diri di dalam kutipan candaan."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 136,
+   "akhir": 164,
+   "teks": "tar kalo udah banyak beli hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat OBJEK di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 162,
+   "akhir": 164,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK berada di dalam rentang MODUS pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PELAKU) di dalam e1 (MODUS) bukan pola yang diizinkan",
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

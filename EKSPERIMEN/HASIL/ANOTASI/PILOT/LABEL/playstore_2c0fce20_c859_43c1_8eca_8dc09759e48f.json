@@ -1,0 +1,131 @@
+{
+ "doc_id": "playstore:2c0fce20-c859-43c1-8eca-8dc09759e48f",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 64,
+   "akhir": 73,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 82,
+   "akhir": 88,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 163,
+   "akhir": 165,
+   "teks": "HP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 172,
+   "akhir": 179,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 186,
+   "akhir": 205,
+   "teks": "membatalkan pesanan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pembatalan pesanan adalah tindakan awal penjual dalam kronologi penipuan, namun bisa juga dipandang sebagai peristiwa transaksi biasa sebelum pengambilalihan akun."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 280,
+   "akhir": 296,
+   "teks": "nomor HP diganti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Penggantian nomor HP merupakan tindakan spesifik pelaku untuk menguasai akun, tetapi bentuk pasifnya bisa juga dibaca sebagai dampak pengambilalihan akun."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 329,
+   "akhir": 339,
+   "teks": "beli pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang ini memuat OBJEK pulsa di dalam MODUS pada tahap PILOT, dan dipilih rentang terpendek tanpa menyertakan frasa nilai uang di belakangnya."
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 334,
+   "akhir": 339,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS beli pulsa sehingga bertumpuk di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e9",
+   "tipe": "NOMINAL",
+   "mulai": 359,
+   "akhir": 372,
+   "teks": "1 juta rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 401,
+   "akhir": 410,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e8 (OBJEK) di dalam e7 (MODUS) bukan pola yang diizinkan"
+ ]
+}

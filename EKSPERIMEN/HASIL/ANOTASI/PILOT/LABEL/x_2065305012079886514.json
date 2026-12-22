@@ -1,0 +1,78 @@
+{
+ "doc_id": "x:2065305012079886514",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 11,
+   "akhir": 18,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 94,
+   "akhir": 110,
+   "teks": "tiket konser BTS",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 120,
+   "akhir": 138,
+   "teks": "+62 804-9442-37289",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 150,
+   "akhir": 160,
+   "teks": "6951739273",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 161,
+   "akhir": 164,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 169,
+   "akhir": 189,
+   "teks": "Tika Wijaya Setiawan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Dokumen memuat nomor telepon, nomor rekening, dan nama lengkap yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:76a13029-b45a-4a5c-b9d6-aea67df709b2",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 90,
+   "akhir": 99,
+   "teks": "Carousell",
+   "varian": "BAKU",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

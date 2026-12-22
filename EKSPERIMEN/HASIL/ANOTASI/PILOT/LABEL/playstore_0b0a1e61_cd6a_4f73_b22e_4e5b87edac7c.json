@@ -1,0 +1,49 @@
+{
+ "doc_id": "playstore:0b0a1e61-cd6a-4f73-b22e-4e5b87edac7c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 32,
+   "akhir": 38,
+   "teks": "100000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa Rp, titik, maupun satuan, namun konteks tertipu dan tidak bisa ditransfer menunjuk jumlah uang."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 96,
+   "akhir": 101,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut dalam konteks negasi kemampuan aplikasi (ga bisa beli pulsa), bukan transaksi pembelian spesifik yang terjadi."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 102,
+   "akhir": 106,
+   "teks": "data",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk paket data dalam konteks negasi kemampuan aplikasi (ga bisa beli pulsa/data), meski tertulis tanpa kata paket."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

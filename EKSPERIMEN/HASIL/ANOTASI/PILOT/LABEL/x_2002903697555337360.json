@@ -1,0 +1,61 @@
+{
+ "doc_id": "x:2002903697555337360",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 164,
+   "akhir": 168,
+   "teks": "850k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 186,
+   "akhir": 201,
+   "teks": "penjual taneman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa peran pelaku memuat kata benda jenis barang yang bertumpuk dengan OBJEK di luar dua pola T2."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 194,
+   "akhir": 201,
+   "teks": "taneman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Berada di dalam frasa PELAKU (tumpukan di luar dua pola T2) dan hanya disebut sebagai pewatas peran penjual tanpa pernyataan eksplisit pembelian."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 208,
+   "akhir": 212,
+   "teks": "300k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (OBJEK) di dalam e2 (PELAKU) bukan pola yang diizinkan"
+ ]
+}
