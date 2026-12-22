@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:1967865894073491815",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 33,
+   "akhir": 37,
+   "teks": "350K",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 145,
+   "akhir": 149,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar atau sarana pembayaran digital, bukan satu aplikasi atau merek penyedia layanan tertentu, sehingga statusnya sebagai PLATFORM masih diragukan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 196,
+   "akhir": 200,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar pembayaran digital dan di sini merujuk pada kode pembayaran pelaku, sehingga statusnya sebagai PLATFORM masih diragukan."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 205,
+   "akhir": 207,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

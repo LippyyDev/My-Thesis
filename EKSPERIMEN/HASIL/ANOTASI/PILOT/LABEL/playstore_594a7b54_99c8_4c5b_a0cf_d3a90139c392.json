@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:594a7b54-99c8-4c5b-a0cf-d3a90139c392",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 15,
+   "akhir": 25,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 49,
+   "akhir": 56,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,74 @@
+{
+ "doc_id": "x:1928327528600551504",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 62,
+   "akhir": 66,
+   "teks": "500k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 75,
+   "akhir": 81,
+   "teks": "LS NCT",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 95,
+   "akhir": 111,
+   "teks": "akun X nya deact",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa ini dapat dianggap perbuatan pelaku melarikan diri setelah menerima uang muka, dan pada tahap pilot dibiarkan memuat PLATFORM di dalamnya."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 100,
+   "akhir": 101,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM ini bertumpuk di dalam rentang MODUS pada tahap pilot."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 112,
+   "akhir": 124,
+   "teks": "@vina_corner",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan menjadi bentuk pseudonim.",
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

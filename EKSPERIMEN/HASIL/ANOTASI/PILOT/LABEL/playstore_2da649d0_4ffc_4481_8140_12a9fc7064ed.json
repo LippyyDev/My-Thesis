@@ -1,0 +1,76 @@
+{
+ "doc_id": "playstore:2da649d0-4ffc-4481-8140-12a9fc7064ed",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 2,
+   "teks": "FB",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 92,
+   "akhir": 94,
+   "teks": "FB",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 110,
+   "akhir": 112,
+   "teks": "FB",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 133,
+   "akhir": 135,
+   "teks": "Fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 198,
+   "akhir": 200,
+   "teks": "fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 230,
+   "akhir": 232,
+   "teks": "fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

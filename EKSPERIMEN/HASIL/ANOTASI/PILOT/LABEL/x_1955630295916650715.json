@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1955630295916650715",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 63,
+   "akhir": 79,
+   "teks": "keperluan sosmed",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini adalah hal yang dibeli korban, tetapi bersifat agak umum sehingga ragu apakah memenuhi syarat jenis spesifik pada definisi OBJEK."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 110,
+   "akhir": 123,
+   "teks": "lgsg di block",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek untuk perbuatan pelaku tanpa menyertakan tindakan korban sebelumnya, tetapi ragu apakah keterangan waktu atau adverbia di tepi perlu ikut masuk batas MODUS."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 151,
+   "akhir": 154,
+   "teks": "20k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

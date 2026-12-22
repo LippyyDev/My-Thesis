@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:c803ed80-9077-46f2-8f8b-db130d952416",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 23,
+   "akhir": 41,
+   "teks": "ngancam sebar data",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan tindakan intimidasi penagihan pinjaman, bukan cara tipu daya langsung, sehingga ragu apakah memenuhi definisi MODUS."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 67,
+   "akhir": 71,
+   "teks": "500k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

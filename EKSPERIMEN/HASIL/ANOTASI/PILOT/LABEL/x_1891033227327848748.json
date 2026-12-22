@@ -1,0 +1,56 @@
+{
+ "doc_id": "x:1891033227327848748",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 65,
+   "akhir": 71,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 117,
+   "akhir": 140,
+   "teks": "bisa dilunasin di venue",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 149,
+   "akhir": 164,
+   "teks": "DP 50k juga mau",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyatakan kesediaan pelaku menerima DP kecil sebagai tawaran pemancing, bukan perintah langsung, sehingga statusnya sebagai MODUS perlu diperiksa."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 152,
+   "akhir": 155,
+   "teks": "50k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

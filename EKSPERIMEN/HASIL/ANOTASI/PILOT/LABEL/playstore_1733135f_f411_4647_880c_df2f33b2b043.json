@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:1733135f-f411-4647-880c-df2f33b2b043",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 36,
+   "akhir": 42,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 43,
+   "akhir": 53,
+   "teks": "penjualnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk penjual di Lazada secara umum dalam kalimat permintaan, bukan secara langsung menyebut penjual tertentu yang menipu penulis."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

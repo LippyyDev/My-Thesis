@@ -1,0 +1,62 @@
+{
+ "doc_id": "x:1903749966520291647",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 91,
+   "akhir": 95,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'toko' merujuk pada pihak penjual yang dituduh menipu, tetapi berdiri sendiri tanpa nama diri maupun penjelas peran."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 210,
+   "akhir": 214,
+   "teks": "baju",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 242,
+   "akhir": 261,
+   "teks": "bajunya gak dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya sehingga termasuk tumpukan di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 242,
+   "akhir": 249,
+   "teks": "bajunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS sehingga termasuk tumpukan di luar dua pola T2 pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

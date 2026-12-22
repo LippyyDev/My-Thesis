@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2059602025814556939",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 45,
+   "akhir": 57,
+   "teks": "tiket konser",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah 'jastip' ikut dalam rentang sebagai frasa jasa ('jastip tiket konser') atau dikeluarkan sebagai cara transaksi sehingga dipilih rentang terpendek 'tiket konser'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
