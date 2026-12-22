@@ -1,0 +1,111 @@
+{
+ "doc_id": "x:2068305864793161790",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 184,
+   "akhir": 192,
+   "teks": "Rp5 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 255,
+   "akhir": 261,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 263,
+   "akhir": 271,
+   "teks": "Indodana",
+   "varian": "BAKU",
+   "kanonik": "Indodana",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 277,
+   "akhir": 285,
+   "teks": "Easycash",
+   "varian": "BAKU",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 287,
+   "akhir": 289,
+   "teks": "EC",
+   "varian": "SINGKATAN",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 310,
+   "akhir": 312,
+   "teks": "EC",
+   "varian": "SINGKATAN",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 334,
+   "akhir": 343,
+   "teks": "dua digit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk perkiraan jumlah uang dalam konteks tagihan, tetapi tidak mencantumkan satuan mata uang secara eksplisit."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 396,
+   "akhir": 402,
+   "teks": "Shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 404,
+   "akhir": 412,
+   "teks": "Indodana",
+   "varian": "BAKU",
+   "kanonik": "Indodana",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

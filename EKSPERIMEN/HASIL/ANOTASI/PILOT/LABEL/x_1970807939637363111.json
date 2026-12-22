@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:1970807939637363111",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 20,
+   "akhir": 30,
+   "teks": "Cek kosong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 136,
+   "akhir": 141,
+   "teks": "100jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 147,
+   "akhir": 153,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 172,
+   "akhir": 181,
+   "teks": "Proyek AC",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah Proyek AC memenuhi uji OBJEK sebagai jasa yang dipesan atau hanya tema penipuan karena tidak ada kata kerja transaksi."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 182,
+   "akhir": 186,
+   "teks": "85jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

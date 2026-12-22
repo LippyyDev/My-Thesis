@@ -1,0 +1,25 @@
+{
+ "doc_id": "x:1896597604844335591",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 108,
+   "akhir": 120,
+   "teks": "@dimas_house",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ambigu dari teks apakah akun tersebut adalah pelaku penipuan atau pihak yang dimintai tolong."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun yang belum disamarkan menjadi bentuk pseudonim.",
+ "peringatan_validator": []
+}

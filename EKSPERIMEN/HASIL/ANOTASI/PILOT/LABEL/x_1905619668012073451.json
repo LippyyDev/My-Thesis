@@ -1,0 +1,76 @@
+{
+ "doc_id": "x:1905619668012073451",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 61,
+   "akhir": 66,
+   "teks": "rm400",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 132,
+   "akhir": 137,
+   "teks": "cat 6",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada kategori tiket konser yang dibeli, tetapi tidak menyertakan kata inti tiket sehingga keberadaannya sebagai OBJEK masih ragu."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 201,
+   "akhir": 210,
+   "teks": "dia drive",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan alasan pelaku untuk menunda penyerahan tiket, namun frasanya sangat singkat sehingga keberadaannya sebagai MODUS masih ragu."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 215,
+   "akhir": 248,
+   "teks": "nanti balik rumah dia bagi ticket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan dalih atau janji pelaku untuk menunda penyerahan tiket dan memuat OBJEK di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 242,
+   "akhir": 248,
+   "teks": "ticket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Berada di dalam rentang MODUS pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (OBJEK) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

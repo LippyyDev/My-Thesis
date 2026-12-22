@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:0209ec67-7f08-4f9e-919c-f50d911ecd72",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 28,
+   "akhir": 35,
+   "teks": "adakami",
+   "varian": "BAKU",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 41,
+   "akhir": 74,
+   "teks": "nomor saya digunakan untuk pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa pasif ini menyatakan penyalahgunaan nomor korban untuk pinjol sebagai perbuatan pelaku, namun dapat juga dipandang sebagai kondisi di sisi korban dan memuat kata 'untuk'."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 127,
+   "akhir": 134,
+   "teks": "adakami",
+   "varian": "BAKU",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 207,
+   "akhir": 214,
+   "teks": "adakami",
+   "varian": "BAKU",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 233,
+   "akhir": 265,
+   "teks": "nomor hp nya dipake untuk pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pengulangan pernyataan penyalahgunaan nomor korban untuk pinjol yang ragu apakah termasuk perbuatan pelaku (MODUS) atau kondisi korban, serta memuat kata 'untuk'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

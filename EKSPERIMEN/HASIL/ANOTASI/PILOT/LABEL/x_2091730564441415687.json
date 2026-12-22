@@ -1,0 +1,104 @@
+{
+ "doc_id": "x:2091730564441415687",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata SCAMMER berada di dalam frasa judul peringatan 'SCAMMER ALERT' sehingga meragukan apakah dihitung sebagai sebutan pelaku."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 53,
+   "akhir": 75,
+   "teks": "jastip Korea handcarry",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai jenis jasa dalam konteks imbauan 'cari jastip Korea handcarry', bukan pernyataan pemesanan eksplisit dalam kronologi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 127,
+   "akhir": 141,
+   "teks": "@/vina27gadget",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 269,
+   "akhir": 276,
+   "teks": "linenya",
+   "varian": "LAINNYA",
+   "kanonik": "LINE",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 367,
+   "akhir": 383,
+   "teks": "Aisyah Anggraini",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 389,
+   "akhir": 398,
+   "teks": "Allo Bank",
+   "varian": "BAKU",
+   "kanonik": "Allo Bank",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 403,
+   "akhir": 407,
+   "teks": "Dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 410,
+   "akhir": 422,
+   "teks": "084357777783",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Dokumen memuat nomor akun/telepon serta nama akun media sosial yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:1d2c4ce5-b601-4249-931a-c1da70020302",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 6,
+   "akhir": 10,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 87,
+   "akhir": 93,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah frasa 'tiktok coin recharge' merupakan satu nama layanan utuh atau hanya 'tiktok' yang menjadi nama platform, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 213,
+   "akhir": 217,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 228,
+   "akhir": 232,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'dana' pada 'dana saya hilang lagi' ambigu antara bermakna uang umum atau merujuk ke saldo platform DANA."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2104873514100789645",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 4,
+   "akhir": 12,
+   "teks": "admin go",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Peran admin go disebut menghilang ('nyelem') dalam konteks tidak mengembalikan uang, tetapi tidak secara eksplisit disebut menipu."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

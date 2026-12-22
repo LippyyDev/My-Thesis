@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1921353295915782443",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 128,
+   "akhir": 146,
+   "teks": "deact akun ngilang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal ragu antara mengambil klausa inti atau menyertakan frasa temporal 'habis di DP malah' di depannya."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
