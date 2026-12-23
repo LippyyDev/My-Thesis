@@ -1,0 +1,21 @@
+{
+ "doc_id": "x:1965568159609725408",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 33,
+   "akhir": 40,
+   "teks": "30 JUTA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

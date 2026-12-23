@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:7b9405bf-ac38-4d10-a663-6b9b3fce078c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 40,
+   "akhir": 43,
+   "teks": "300",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan langsung mengikuti kata limit dalam konteks pinjaman dan dibaca sebagai jumlah uang, tetapi limit bukan kata transaksi yang disebut di 3.2 butir 6."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

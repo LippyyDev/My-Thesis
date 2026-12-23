@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1900286407773766075",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 14,
+   "akhir": 21,
+   "teks": "webtoon",
+   "varian": "BAKU",
+   "kanonik": "Webtoon",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata webtoon dapat merujuk pada nama aplikasi atau layanan digital Webtoon maupun sekadar istilah umum komik digital, serta perannya sebagai tempat kejadian hanya tersirat."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

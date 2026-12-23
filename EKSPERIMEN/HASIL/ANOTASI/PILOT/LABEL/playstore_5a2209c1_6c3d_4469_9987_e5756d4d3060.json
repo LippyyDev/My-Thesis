@@ -1,0 +1,80 @@
+{
+ "doc_id": "playstore:5a2209c1-6c3d-4469-9987-e5756d4d3060",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 5,
+   "akhir": 12,
+   "teks": "Adakami",
+   "varian": "BAKU",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 174,
+   "akhir": 177,
+   "teks": "5jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 296,
+   "akhir": 301,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 305,
+   "akhir": 330,
+   "teks": "menyalahgunakan data saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan pelaku berupa penyalahgunaan data pribadi sebagai dugaan penulis tanpa rincian cara teknis, sehingga ditandai dengan RAGU_ADA."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 366,
+   "akhir": 371,
+   "teks": "oknum",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 375,
+   "akhir": 390,
+   "teks": "pakai data saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini mengulang dugaan perbuatan pelaku memakai data pribadi penulis tanpa rincian cara teknis, sehingga ditandai dengan RAGU_ADA."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

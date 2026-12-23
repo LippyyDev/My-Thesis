@@ -1,0 +1,102 @@
+{
+ "doc_id": "x:1889375221813223934",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 4,
+   "akhir": 23,
+   "teks": "suruh transfer uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 63,
+   "akhir": 68,
+   "teks": "1,8jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 73,
+   "akhir": 78,
+   "teks": "4,2jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 101,
+   "akhir": 116,
+   "teks": "kerja freelance",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dipandang sebagai dalih tawaran kerja fiktif pelaku, tetapi juga mendekati sebutan tema penipuan umum."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 161,
+   "akhir": 174,
+   "teks": "harus tf uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merujuk syarat transfer dari pelaku, tetapi diungkapkan dalam pertanyaan retoris dari sudut pandang korban."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 190,
+   "akhir": 220,
+   "teks": "balesin chat doang sehari 100k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 216,
+   "akhir": 220,
+   "teks": "100k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 253,
+   "akhir": 256,
+   "teks": "90k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

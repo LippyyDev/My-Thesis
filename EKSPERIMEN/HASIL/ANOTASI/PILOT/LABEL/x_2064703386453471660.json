@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2064703386453471660",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 128,
+   "akhir": 138,
+   "teks": "getcontact",
+   "varian": "BAKU",
+   "kanonik": "Getcontact",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Getcontact adalah nama aplikasi digital, tetapi di teks dipakai sebagai alat pengecekan nomor, bukan tempat kejadian atau saluran penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 177,
+   "akhir": 183,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

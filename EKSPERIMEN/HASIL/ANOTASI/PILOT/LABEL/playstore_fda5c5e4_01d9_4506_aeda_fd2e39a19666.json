@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:fda5c5e4-01d9-4506-aeda-fd2e39a19666",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 165,
+   "akhir": 169,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'dana' di akhir kalimat tanpa tanda baca atau kata pengantar agak ambigu, namun konteks gagal transaksi dan uji substitusi mengarah pada platform DANA."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

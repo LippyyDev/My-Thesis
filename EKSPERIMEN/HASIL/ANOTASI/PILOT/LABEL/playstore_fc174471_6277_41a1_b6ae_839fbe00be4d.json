@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:fc174471-6277-41a1-b6ae-839fbe00be4d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 14,
+   "akhir": 23,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 49,
+   "akhir": 61,
+   "teks": "kabel type C",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa merek joyseus tidak disertakan agar tetap dalam batas 1 sampai 4 kata untuk OBJEK, meski ia menyebut merek barang yang dibeli."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 76,
+   "akhir": 94,
+   "teks": "dikirim type micro",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut perbuatan pelaku mengirim barang berbeda dari pesanan, tetapi sifat tipuannya bergantung pada kontras dengan barang yang dibeli sebelumnya."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 100,
+   "akhir": 113,
+   "teks": "seller penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 152,
+   "akhir": 161,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

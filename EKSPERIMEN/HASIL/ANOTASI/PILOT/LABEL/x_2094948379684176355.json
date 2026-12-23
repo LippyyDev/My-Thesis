@@ -1,0 +1,69 @@
+{
+ "doc_id": "x:2094948379684176355",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 73,
+   "akhir": 81,
+   "teks": "rp1 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 395,
+   "akhir": 402,
+   "teks": "petugas",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menceritakan dugaan pungli, bukan penipuan daring, sehingga status petugas sebagai pelaku perlu dipastikan."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 410,
+   "akhir": 418,
+   "teks": "rp1 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 902,
+   "akhir": 909,
+   "teks": "petugas",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menceritakan dugaan pungli, bukan penipuan daring, sehingga status petugas sebagai pelaku perlu dipastikan."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 1063,
+   "akhir": 1071,
+   "teks": "rp1 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

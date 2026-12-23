@@ -1,0 +1,74 @@
+{
+ "doc_id": "playstore:bb8f831e-2fae-4e72-b0bd-b7fa408e9795",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 32,
+   "akhir": 41,
+   "teks": "PENIPUNYA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 163,
+   "akhir": 195,
+   "teks": "TRANSFER NYA HARUS PAKE BANK BCA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa modus memuat nama platform yang tidak dapat dipotong tanpa kehilangan makna, dan keterangan (ONE KLIK) di belakangnya dikeluarkan agar tidak melanggar aturan tanda baca tepi."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 192,
+   "akhir": 195,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Nama platform bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 196,
+   "akhir": 204,
+   "teks": "ONE KLIK",
+   "varian": "SPASI",
+   "kanonik": "OneKlik",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan fitur layanan pembayaran digital milik BCA yang ditulis terpisah di dalam tanda kurung sehingga ditandai dengan ragu keberadaan."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 214,
+   "akhir": 236,
+   "teks": "DIMINTAIN NO SERI BANK",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

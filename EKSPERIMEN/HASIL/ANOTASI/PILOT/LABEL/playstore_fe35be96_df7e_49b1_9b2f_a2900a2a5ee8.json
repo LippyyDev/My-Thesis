@@ -1,0 +1,69 @@
+{
+ "doc_id": "playstore:fe35be96-df7e-49b1-9b2f-a2900a2a5ee8",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 25,
+   "teks": "carosel",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 65,
+   "akhir": 74,
+   "teks": "akun nipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Berfungsi sebagai frasa peran pelaku seperti 'akun penipu', namun kata 'nipu' berbentuk kata kerja kolokial."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 98,
+   "akhir": 105,
+   "teks": "make up",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 126,
+   "akhir": 146,
+   "teks": "resi tidak diberikan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas dapat mencakup 'minta resi tidak diberikan', dipilih rentang terpendek yang tidak menyertakan tindakan korban."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 208,
+   "akhir": 215,
+   "teks": "carosel",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Carousell",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

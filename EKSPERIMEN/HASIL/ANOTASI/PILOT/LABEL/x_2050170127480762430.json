@@ -1,0 +1,135 @@
+{
+ "doc_id": "x:2050170127480762430",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 10,
+   "akhir": 22,
+   "teks": "@rizal_tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 37,
+   "akhir": 43,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 44,
+   "akhir": 57,
+   "teks": "CLAUDE AI PRO",
+   "varian": "BAKU",
+   "kanonik": "Claude AI Pro",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Nama layanan digital berbayar yang diperjualbelikan; ditandai PLATFORM sesuai aturan nama layanan digital, namun berpotensi dipandang OBJEK karena menyebut paket Pro."
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 98,
+   "akhir": 102,
+   "teks": "125K",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 132,
+   "akhir": 134,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 171,
+   "akhir": 177,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 188,
+   "akhir": 190,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 193,
+   "akhir": 210,
+   "teks": "+62 861-1992-1228",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 216,
+   "akhir": 217,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 220,
+   "akhir": 232,
+   "teks": "@rizal_tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2041520246771876033",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 25,
+   "akhir": 36,
+   "teks": "kakak kakak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menunjuk pihak yang hampir menipu tetapi bersifat sebutan deskriptif umum tanpa peran pelaku yang eksplisit setelah klausa relatif dikeluarkan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
