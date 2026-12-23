@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:700cdeb7-83e7-42e4-80aa-f71fdbf8f3a9",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 241,
+   "akhir": 245,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada 'transaksi dana' ambigu antara nama platform DANA dan kata umum dana (uang) tanpa penjelas eksplisit di teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 358,
+   "akhir": 363,
+   "teks": "Diana",
+   "varian": "BAKU",
+   "kanonik": "Diana",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Diana adalah nama asisten AI layanan bantuan, sehingga meragukan apakah termasuk PLATFORM atau sekadar fitur layanan pelanggan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

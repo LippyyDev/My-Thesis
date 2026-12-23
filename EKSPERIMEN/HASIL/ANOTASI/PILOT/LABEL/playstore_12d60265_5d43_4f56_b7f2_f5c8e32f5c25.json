@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:12d60265-5d43-4f56-b7f2-f5c8e32f5c25",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 22,
+   "akhir": 26,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata toko berdiri sendiri tanpa nama diri atau penjelas, merujuk penjual yang menipu dalam frasa kena tipu toko."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 43,
+   "akhir": 48,
+   "teks": "gmail",
+   "varian": "BAKU",
+   "kanonik": "Gmail",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 49,
+   "akhir": 55,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 184,
+   "akhir": 188,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

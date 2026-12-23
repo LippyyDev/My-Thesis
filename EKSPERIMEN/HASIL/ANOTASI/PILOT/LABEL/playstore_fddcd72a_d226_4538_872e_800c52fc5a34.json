@@ -1,0 +1,133 @@
+{
+ "doc_id": "playstore:fddcd72a-d226-4538-872e-800c52fc5a34",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 9,
+   "akhir": 24,
+   "teks": "@zone.kartika12",
+   "varian": "LAINNYA",
+   "kanonik": "@zone.kartika12",
+   "penanda": [
+    "RAGU_TIPE",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Disebut sebagai aplikasi tempat kejadian dan pihak yang dikeluhkan, namun berbentuk nama akun berawalan '@' tanpa nama platform baku yang jelas."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 69,
+   "akhir": 82,
+   "teks": "@store.budi63",
+   "varian": "LAINNYA",
+   "kanonik": "@store.budi63",
+   "penanda": [
+    "RAGU_TIPE",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Disebut sebagai aplikasi saluran kejadian dan pihak yang dikeluhkan, namun berbentuk nama akun berawalan '@' tanpa nama platform baku yang jelas."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 108,
+   "akhir": 118,
+   "teks": "Rp 1489000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 127,
+   "akhir": 158,
+   "teks": "pihak yg tidak bertanggungjawab",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa memakai kata umum 'pihak' dengan penjelas 'yg tidak bertanggungjawab' yang serupa 'orang tidak dikenal', namun memuat kata penghubung 'yg'."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 166,
+   "akhir": 190,
+   "teks": "pembelian voucher pluang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa nomina yang menjelaskan cara pemindahan dana oleh pelaku dan bertumpuk dengan OBJEK serta PLATFORM pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 176,
+   "akhir": 183,
+   "teks": "voucher",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 184,
+   "akhir": 190,
+   "teks": "pluang",
+   "varian": "BAKU",
+   "kanonik": "Pluang",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 330,
+   "akhir": 345,
+   "teks": "@zone.kartika12",
+   "varian": "LAINNYA",
+   "kanonik": "@zone.kartika12",
+   "penanda": [
+    "RAGU_TIPE",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Disebut sebagai aplikasi yang dikeluhkan, namun berbentuk nama akun berawalan '@' tanpa nama platform baku yang jelas."
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 359,
+   "akhir": 372,
+   "teks": "@store.budi63",
+   "varian": "LAINNYA",
+   "kanonik": "@store.budi63",
+   "penanda": [
+    "RAGU_TIPE",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Disebut sebagai aplikasi yang dikeluhkan, namun berbentuk nama akun berawalan '@' tanpa nama platform baku yang jelas."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (OBJEK) di dalam e5 (MODUS) bukan pola yang diizinkan",
+  "V7: e7 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

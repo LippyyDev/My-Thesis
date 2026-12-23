@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:ba246c4d-a582-45ff-a2b5-4ef81913dac3",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 115,
+   "akhir": 122,
+   "teks": "1000000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka ditulis tanpa lambang mata uang, titik pemisah, maupun satuan, namun konteks kerugian jelas menunjuk jumlah uang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

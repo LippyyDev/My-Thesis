@@ -1,0 +1,108 @@
+{
+ "doc_id": "x:1897580382956183800",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 27,
+   "akhir": 33,
+   "teks": "hirono",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 49,
+   "akhir": 61,
+   "teks": "@aisyahmurah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 84,
+   "akhir": 94,
+   "teks": "kena block",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pemblokiran oleh pelaku merupakan tindakan menghindar setelah transaksi, namun ditulis sebagai dampak pada korban sehingga meragukan apakah termasuk MODUS."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 119,
+   "akhir": 133,
+   "teks": "0872-7377-6417",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 137,
+   "akhir": 148,
+   "teks": "dinda halim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 174,
+   "akhir": 181,
+   "teks": "echonya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tampak merujuk pada seri atau model barang yang kondisinya dibandingkan, namun kurang eksplisit tanpa konteks di luar teks."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 213,
+   "akhir": 223,
+   "teks": "getcontact",
+   "varian": "BAKU",
+   "kanonik": "Getcontact",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama aplikasi digital yang hanya disebut sebagai sarana pengecekan nomor pelaku, bukan tempat transaksi atau saluran kontak penipuan."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 226,
+   "akhir": 229,
+   "teks": "twt",
+   "varian": "SINGKATAN",
+   "kanonik": "Twitter",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Singkatan platform media sosial yang hanya disebut sebagai tempat mengecek nomor pelaku, bukan tempat kejadian atau saluran kontak secara eksplisit."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Teks memuat nomor telepon, nama akun, dan nama pribadi yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,106 @@
+{
+ "doc_id": "x:2104193513504329872",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 28,
+   "akhir": 36,
+   "teks": "stranger",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kemunculan pertama bersifat penolakan umum atau hipotetik, bukan pelaku yang sudah menipu."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 37,
+   "akhir": 48,
+   "teks": "minjem duit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa pinjam uang muncul dalam konteks penolakan umum atau percobaan yang ditolak."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 102,
+   "akhir": 110,
+   "teks": "stranger",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 111,
+   "akhir": 115,
+   "teks": "700k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 122,
+   "akhir": 128,
+   "teks": "mantan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata ganti posesif gue dikeluarkan untuk mengambil rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 133,
+   "akhir": 137,
+   "teks": "400k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 144,
+   "akhir": 149,
+   "teks": "temen",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata ganti posesif gue dikeluarkan untuk mengambil rentang terpendek yang memenuhi definisi."
+  },
+  {
+   "id": "e8",
+   "tipe": "NOMINAL",
+   "mulai": 160,
+   "akhir": 163,
+   "teks": "10k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

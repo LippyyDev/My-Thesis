@@ -1,0 +1,56 @@
+{
+ "doc_id": "x:1982819533242155413",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 93,
+   "akhir": 104,
+   "teks": "antek antek",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata makian 'kontol' setelah 'antek antek' ikut masuk rentang PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 185,
+   "akhir": 195,
+   "teks": "cimb niaga",
+   "varian": "BAKU",
+   "kanonik": "CIMB Niaga",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 199,
+   "akhir": 209,
+   "teks": "cimb niaga",
+   "varian": "BAKU",
+   "kanonik": "CIMB Niaga",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 250,
+   "akhir": 256,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:1929417444239499315",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 123,
+   "akhir": 152,
+   "teks": "Thailand Digital Arrival Card",
+   "varian": "BAKU",
+   "kanonik": "Thailand Digital Arrival Card",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan nama situs layanan digital resmi yang dicatut situs penipu, namun bukan platform komersial seperti contoh pada panduan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 158,
+   "akhir": 182,
+   "teks": "disuruh bayar 1,2 jutaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 172,
+   "akhir": 182,
+   "teks": "1,2 jutaan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 198,
+   "akhir": 206,
+   "teks": "web scam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut sarana tipuan berupa situs penipuan, namun hadir sebagai pernyataan predikatif umum."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan menjadi bentuk pseudonim.",
+ "peringatan_validator": []
+}

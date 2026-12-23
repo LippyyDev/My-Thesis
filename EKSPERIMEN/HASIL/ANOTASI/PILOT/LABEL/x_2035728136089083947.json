@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:2035728136089083947",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 25,
+   "akhir": 32,
+   "teks": "50 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 54,
+   "akhir": 87,
+   "teks": "sertifikat tanah dijadiin jaminan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 93,
+   "akhir": 98,
+   "teks": "tante",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata ganti posesif 'gua' pada 'tante gua' ikut masuk rentang; diambil rentang terpendek 'tante' sesuai prinsip 1.4 butir 6."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 207,
+   "akhir": 214,
+   "teks": "mamanya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk ulang pada pelaku (tante) tetapi dalam konteks relasi keluarga ('urusan mamanya'), bukan langsung sebagai subjek tindakan penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

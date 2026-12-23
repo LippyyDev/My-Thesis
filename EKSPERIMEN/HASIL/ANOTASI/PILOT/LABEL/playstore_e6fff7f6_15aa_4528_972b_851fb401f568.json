@@ -1,0 +1,87 @@
+{
+ "doc_id": "playstore:e6fff7f6-15aa-4528-972b-851fb401f568",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 75,
+   "akhir": 88,
+   "teks": "paket ketuker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 95,
+   "akhir": 125,
+   "teks": "di suruh login dana verifikasi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM 'dana' di dalamnya yang berada di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 110,
+   "akhir": 114,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM 'dana' bertumpuk di dalam rentang MODUS di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 141,
+   "akhir": 165,
+   "teks": "refund pengembalian dana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merupakan dalih pelaku setelah kata isyarat 'katanya' dan penghubung 'untuk', namun keberadaannya sebagai MODUS terpisah masih agak meragukan."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 212,
+   "akhir": 228,
+   "teks": "non cod jadi cod",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Bagian dalih pelaku setelah kata isyarat 'katanya', tetapi klausa lengkapnya melebihi batas delapan kata sehingga diambil rentang inti terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

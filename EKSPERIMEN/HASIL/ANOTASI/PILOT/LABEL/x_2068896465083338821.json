@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2068896465083338821",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 55,
+   "akhir": 61,
+   "teks": "jastip",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata jastip (jasa titip) merujuk pada jenis jasa yang dipesan dalam peristiwa yang diceritakan, tetapi dipakai secara verbal setelah kata Yang sehingga meragukan apakah memenuhi syarat frasa nomina OBJEK."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

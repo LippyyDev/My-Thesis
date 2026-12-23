@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1938631892464812136",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 28,
+   "akhir": 41,
+   "teks": "TIKET KONSERR",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 54,
+   "akhir": 66,
+   "teks": "tiket konser",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 176,
+   "akhir": 186,
+   "teks": "id.anisa34",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah awalan penyebutan akun dengan garis miring di depan nama akun ikut masuk rentang atau hanya nama akunnya saja."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama akun pelaku tampak belum disamarkan menjadi format pseudonim karena menggunakan garis miring setelah tanda @.",
+ "peringatan_validator": []
+}

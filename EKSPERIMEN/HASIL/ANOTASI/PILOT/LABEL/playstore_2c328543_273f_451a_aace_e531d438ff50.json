@@ -1,0 +1,87 @@
+{
+ "doc_id": "playstore:2c328543-273f-451a-aace-e531d438ff50",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 49,
+   "akhir": 56,
+   "teks": "AdaKami",
+   "varian": "BAKU",
+   "kanonik": "AdaKami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 87,
+   "akhir": 116,
+   "teks": "ajukan pinjaman senilai 800rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 111,
+   "akhir": 116,
+   "teks": "800rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 227,
+   "akhir": 232,
+   "teks": "800rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 236,
+   "akhir": 243,
+   "teks": "AdaKami",
+   "varian": "BAKU",
+   "kanonik": "AdaKami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 288,
+   "akhir": 295,
+   "teks": "AdaKami",
+   "varian": "BAKU",
+   "kanonik": "AdaKami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 426,
+   "akhir": 433,
+   "teks": "AdaKami",
+   "varian": "BAKU",
+   "kanonik": "AdaKami",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

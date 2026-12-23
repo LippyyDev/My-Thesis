@@ -1,0 +1,73 @@
+{
+ "doc_id": "playstore:1b94ff51-5285-4fd3-a333-e62de16abca3",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 39,
+   "akhir": 74,
+   "teks": "barang yang kami pesan tidak sesuai",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut ketidaksesuaian barang pesanan sebagai inti keluhan penipuan, tetapi berbentuk keadaan barang dan bukan tindakan eksplisit pelaku."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 190,
+   "akhir": 197,
+   "teks": "youtube",
+   "varian": "BAKU",
+   "kanonik": "YouTube",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai saluran untuk mengunggah keluhan, bukan tempat kejadian, saluran kontak pelaku, sarana pembayaran, pihak yang dicatut, atau pihak yang dikeluhkan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 206,
+   "akhir": 212,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai saluran untuk mengunggah keluhan, bukan tempat kejadian, saluran kontak pelaku, sarana pembayaran, pihak yang dicatut, atau pihak yang dikeluhkan."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 273,
+   "akhir": 282,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 301,
+   "akhir": 328,
+   "teks": "toko online penipuan barang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa peran toko penipu tanpa nama diri, tetapi disebut secara umum sebagai pihak yang disediakan aplikasi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

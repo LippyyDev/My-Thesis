@@ -1,0 +1,82 @@
+{
+ "doc_id": "x:2089974885867294980",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 14,
+   "akhir": 30,
+   "teks": "nomer ga dikenal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk pada penelepon yang dicurigai menipu secara metonimia seperti orang tidak dikenal, namun berupa frasa umum tanpa nomor spesifik dalam konteks pertanyaan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 45,
+   "akhir": 85,
+   "teks": "ada barang atas nama aku yg udah dibayar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 92,
+   "akhir": 110,
+   "teks": "mau ngeluarin resi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 115,
+   "akhir": 147,
+   "teks": "harus dikonfirmasi sama aku lgsg",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 186,
+   "akhir": 207,
+   "teks": "konfirmasi pakai link",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek yang memenuhi definisi karena batasnya dapat diperluas mencakup kata harus di awal atau keterangan waktu di akhir."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 246,
+   "akhir": 252,
+   "teks": "Penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Muncul sebagai predikat dalam kalimat tanya untuk mempertanyakan apakah penelepon adalah pelaku penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
