@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:e306a767-0532-444f-a806-4b099346774b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 103,
+   "akhir": 119,
+   "teks": "kurir/pengiriman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Frasa persona dihubungkan garis miring sehingga belum pasti apakah ditandai utuh atau dipisah."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 192,
+   "akhir": 201,
+   "teks": "ekspedisi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 208,
+   "akhir": 243,
+   "teks": "meminta pembayaran di luar aplikasi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 287,
+   "akhir": 293,
+   "teks": "Lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

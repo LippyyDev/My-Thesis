@@ -1,0 +1,96 @@
+{
+ "doc_id": "x:1967150934989189619",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 34,
+   "akhir": 40,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 81,
+   "akhir": 98,
+   "teks": "minta tf sebagian",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 100,
+   "akhir": 109,
+   "teks": "gbsa oren",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Frasa modus menolak transaksi lewat marketplace ini memuat entitas PLATFORM di dalamnya, sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 105,
+   "akhir": 109,
+   "teks": "oren",
+   "varian": "LAINNYA",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Kata 'oren' merupakan julukan warna tidak resmi untuk Shopee sehingga diberi RAGU_ADA, dan bertumpuk di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 111,
+   "akhir": 132,
+   "teks": "minta bayar buru-buru",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 177,
+   "akhir": 199,
+   "teks": "di minta tf secepatnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 215,
+   "akhir": 232,
+   "teks": "mamanya lgi sakit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal frasa dalih dapat mencakup kata 'biaya', sehingga dipilih rentang terpendek yang masih memenuhi definisi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

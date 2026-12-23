@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2026283101933154751",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 59,
+   "akhir": 78,
+   "teks": "disuruh ttd kontrak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klausa lanjutan mengenai isi kontrak yang menguntungkan satu pihak tidak dimasukkan agar rentang tetap pada klausa inti dan tidak melebihi delapan kata."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 193,
+   "akhir": 227,
+   "teks": "sisa uang pembayaran tdk diberikan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini sejajar dengan perbuatan pelaku menahan hak korban seperti barang tidak dikirim, namun dapat pula dipandang sebagai akibat kerugian di sisi korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

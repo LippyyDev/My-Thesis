@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:3f7d90c3-dd7e-4c0a-b4d1-5dcf2a3c456c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 17,
+   "akhir": 63,
+   "teks": "melakukan transaksi tanpa persetujuan pengguna",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan memindahkan uang tanpa izin, namun pelakunya adalah aplikasi umum dan bukan tipu daya eksplisit sehingga keberadaannya sebagai MODUS perlu diperiksa."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 64,
+   "akhir": 83,
+   "teks": "asal maen bayar aja",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini mengulang perbuatan pembayaran sembarangan oleh aplikasi secara kolokial sehingga dapat dipandang sebagai MODUS atau sekadar keluhan opini."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

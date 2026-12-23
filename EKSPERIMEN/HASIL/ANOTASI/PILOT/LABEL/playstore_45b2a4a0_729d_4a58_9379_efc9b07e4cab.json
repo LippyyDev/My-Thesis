@@ -1,0 +1,87 @@
+{
+ "doc_id": "playstore:45b2a4a0-729d-4a58-9379-efc9b07e4cab",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 169,
+   "akhir": 171,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 191,
+   "akhir": 193,
+   "teks": "cs",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 243,
+   "akhir": 247,
+   "teks": "50rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 279,
+   "akhir": 295,
+   "teks": "meminta kode OTP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 324,
+   "akhir": 326,
+   "teks": "cs",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "NOMINAL",
+   "mulai": 415,
+   "akhir": 420,
+   "teks": "350rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 445,
+   "akhir": 453,
+   "teks": "link aja",
+   "varian": "SPASI",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

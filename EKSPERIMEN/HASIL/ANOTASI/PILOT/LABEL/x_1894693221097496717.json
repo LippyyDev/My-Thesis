@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:1894693221097496717",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 99,
+   "akhir": 105,
+   "teks": "taspen",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 174,
+   "akhir": 180,
+   "teks": "taspen",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata pihak di depan taspen ikut masuk rentang persona pelaku atau hanya nama institusi yang dicatut."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,37 @@
+{
+ "doc_id": "playstore:400a144e-efff-42bd-88ad-2985120ad74d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 45,
+   "akhir": 55,
+   "teks": "sebar data",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menyebut penyebaran data oleh DC pinjol tanpa unsur penipuan eksplisit, sehingga keberadaannya sebagai MODUS masih ragu."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 61,
+   "akhir": 70,
+   "teks": "DC pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Pihak disebut menyebar data tanpa pernyataan penipuan langsung, dan batas akhir ragu apakah kata 'lain' perlu disertakan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

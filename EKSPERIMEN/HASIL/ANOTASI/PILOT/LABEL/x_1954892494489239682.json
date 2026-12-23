@@ -1,0 +1,37 @@
+{
+ "doc_id": "x:1954892494489239682",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 14,
+   "akhir": 31,
+   "teks": "KUNTET WARNA PINK",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Merujuk pihak yang dituduh menipu lewat julukan fisik dalam konteks gim/candaan, dan kata 'BOUNTY' di depannya berpotensi termasuk rentang."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 55,
+   "akhir": 64,
+   "teks": "2 JT MORA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Mora adalah mata uang fiksi dalam gim yang mirip koin/diamond (bukan NOMINAL), namun dalam teks dipakai sebagai satuan jumlah uang kerugian."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

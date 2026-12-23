@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:1937382228813860958",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 202,
+   "akhir": 208,
+   "teks": "SH*PEE",
+   "varian": "LAINNYA",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Platform disebut dalam konteks tawaran jasa checkout dan bukan bagian peristiwa penipuan, serta ditulis dengan sensor tanda bintang."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 212,
+   "akhir": 218,
+   "teks": "T*KTOK",
+   "varian": "LAINNYA",
+   "kanonik": "TikTok",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Platform disebut dalam konteks tawaran jasa checkout dan bukan bagian peristiwa penipuan, serta ditulis dengan sensor tanda bintang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2104890737548812778",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 37,
+   "akhir": 43,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata penipu merujuk pelaku secara umum dalam komentar, bukan pelaku pada peristiwa penipuan tertentu yang dirinci di teks."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,91 @@
+{
+ "doc_id": "x:2000738093222256908",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 50,
+   "akhir": 53,
+   "teks": "7jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tanda '+' di akhir '7jt+' dikeluarkan mengikuti aturan 2.2 agar rentang tidak diakhiri simbol atau tanda baca."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 73,
+   "akhir": 90,
+   "teks": "+62 852‐1201‐3290",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 91,
+   "akhir": 108,
+   "teks": "+62 833-7103-1001",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 109,
+   "akhir": 126,
+   "teks": "+62 812‐1348‐4393",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 127,
+   "akhir": 144,
+   "teks": "+62 838‐2495‐8489",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 145,
+   "akhir": 162,
+   "teks": "+62 858‐1002‐0235",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 163,
+   "akhir": 181,
+   "teks": "+62 823-5120-71755",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat enam nomor telepon yang tampak belum disamarkan dalam teks.",
+ "peringatan_validator": []
+}

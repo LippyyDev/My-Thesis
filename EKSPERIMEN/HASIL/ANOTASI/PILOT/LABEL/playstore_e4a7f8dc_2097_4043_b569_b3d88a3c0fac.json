@@ -1,0 +1,48 @@
+{
+ "doc_id": "playstore:e4a7f8dc-2097-4043-b569-b3d88a3c0fac",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 27,
+   "akhir": 40,
+   "teks": "langganan vip",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 45,
+   "akhir": 56,
+   "teks": "vcer diskon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Voucher promo ini tidak dibeli terpisah melainkan dijanjikan sebelum berlangganan, dan angka 99% dikeluarkan agar rentang tidak berakhir tanda persen."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 100,
+   "akhir": 103,
+   "teks": "vcr",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kemunculan ulang voucher promo yang dijanjikan sebelum berlangganan, bukan benda yang dibeli terpisah."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

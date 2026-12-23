@@ -1,0 +1,35 @@
+{
+ "doc_id": "x:2065942657076244983",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 48,
+   "akhir": 57,
+   "teks": "jasa hack",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS",
+    "RAGU_TIPE"
+   ],
+   "alasan": "Ragu apakah kata 'orang' ikut sebagai batas jenis jasa dan apakah frasa ini lebih tepat OBJEK atau PELAKU karena didahului 'ketipu lagi sama'."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 77,
+   "akhir": 82,
+   "teks": "5juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,60 @@
+{
+ "doc_id": "playstore:3555f49e-ed75-4e91-9bb5-3b20b247b6d6",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 53,
+   "akhir": 60,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 62,
+   "akhir": 81,
+   "teks": "barang tidak datang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Keterangan lanjutan sampai sekarang setelah uang ditransfer tidak disertakan agar tetap pada klausa inti dan tidak melebihi batas kata."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 165,
+   "akhir": 185,
+   "teks": "langsung tidak aktif",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyatakan akun atau kontak pelaku mendadak nonaktif saat ditanya resi, tetapi berbentuk keterangan keadaan bukan kata kerja aksi eksplisit."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 237,
+   "akhir": 240,
+   "teks": "jnt",
+   "varian": "SINGKATAN",
+   "kanonik": "J&T Express",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "J&T Express adalah jasa ekspedisi yang disebut sebagai lokasi packing dalam video pelaku dan belum jelas apakah jasa pengiriman termasuk cakupan PLATFORM."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

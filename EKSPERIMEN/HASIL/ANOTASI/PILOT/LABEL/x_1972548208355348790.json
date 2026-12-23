@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:1972548208355348790",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 72,
+   "akhir": 78,
+   "teks": "merch2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah 'merch2' cukup spesifik sebagai jenis barang dagangan fandom atau masih tergolong kata benda generik pada uji 2 definisi OBJEK."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 171,
+   "akhir": 179,
+   "teks": "merchnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kemunculan ulang dari 'merch2' yang sama-sama meragukan tingkat kekhususannya pada uji 2 definisi OBJEK."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
