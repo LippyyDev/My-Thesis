@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:1958243766701355265",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 7,
+   "akhir": 13,
+   "teks": "iphone",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Hanya disebut di frasa pembuka tanpa disebut dibeli oleh penulis, tetapi merujuk jenis barang yang ditawarkan pelaku."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 14,
+   "akhir": 18,
+   "teks": "ipad",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 59,
+   "akhir": 63,
+   "teks": "ipad",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 266,
+   "akhir": 278,
+   "teks": "@store.nia85",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2104591751881326594",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 74,
+   "akhir": 78,
+   "teks": "ayam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Barang disebut dalam konteks lupa dibeli, bukan pembelian yang terlaksana atau bagian transaksi penipuan, sehingga pemenuhan uji ketiga OBJEK meragukan."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 111,
+   "akhir": 115,
+   "teks": "ayam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Barang hanya disebut sebagai rencana penggunaan uang yang hilang, bukan benar-benar ditawarkan, dipesan, dijanjikan, atau dibeli, sehingga pemenuhan uji ketiga OBJEK meragukan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

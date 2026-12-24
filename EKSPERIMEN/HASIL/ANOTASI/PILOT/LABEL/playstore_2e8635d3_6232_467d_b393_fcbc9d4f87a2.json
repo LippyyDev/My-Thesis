@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:2e8635d3-6232-467d-b393-fcbc9d4f87a2",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 25,
+   "akhir": 30,
+   "teks": "100rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 115,
+   "akhir": 119,
+   "teks": "400k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 237,
+   "akhir": 241,
+   "teks": "100k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 249,
+   "akhir": 252,
+   "teks": "IOH",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "IOH disebut sebagai penerima transfer tanpa izin (a/n IOH), namun belum jelas dari teks apakah merujuk pihak pelaku atau nama perusahaan/layanan."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 255,
+   "akhir": 259,
+   "teks": "Dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

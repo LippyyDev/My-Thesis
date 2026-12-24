@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2038977686459367594",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 56,
+   "akhir": 60,
+   "teks": "elon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Nama orang disebut langsung sebagai pihak yang menipu, namun konteksnya keluhan bernada candaan terhadap pemilik platform."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 77,
+   "akhir": 97,
+   "teks": "bisa ngetwit panjang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa klaim fitur muncul setelah kata isyarat katanya sebagai janji yang tidak terpenuhi, namun konteksnya keluhan candaan bukan penipuan langsung."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

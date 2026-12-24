@@ -1,0 +1,86 @@
+{
+ "doc_id": "playstore:17545aea-c2a8-497c-9158-99723560bf5b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'PENIPU' berdiri sendiri di awal teks tanpa menyebut aplikasi atau platform, sehingga meragukan apakah merujuk pada pelaku atau predikat tuduhan terhadap aplikasi."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 26,
+   "akhir": 33,
+   "teks": "VOUCHER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'voucher' termasuk contoh OBJEK, tetapi dalam konteks 'KLIK VOUCHER' bisa berupa fitur promo aplikasi dan bukan barang yang dibeli atau dipesan terpisah."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 47,
+   "akhir": 80,
+   "teks": "NAGIH 100,000 DALAM BENTUK.HUTANG",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'LANGSUNG' di depan atau frasa 'DALAM BENTUK.HUTANG' di akhir perlu masuk ke rentang MODUS."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 53,
+   "akhir": 60,
+   "teks": "100,000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 112,
+   "akhir": 127,
+   "teks": "ditelpon2 semua",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Meragukan apakah tindakan penagihan dengan menelepon semua kontak termasuk MODUS penipuan atau sekadar dampak penagihan."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 155,
+   "akhir": 166,
+   "teks": "minta bayar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek 'minta bayar' karena ragu apakah keterangan 'belum.waktunya udah ribet' perlu masuk ke rentang MODUS."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

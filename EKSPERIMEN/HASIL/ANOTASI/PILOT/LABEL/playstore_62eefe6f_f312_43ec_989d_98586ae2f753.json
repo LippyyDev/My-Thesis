@@ -1,0 +1,78 @@
+{
+ "doc_id": "playstore:62eefe6f-f312-43ec-989d-98586ae2f753",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 37,
+   "akhir": 40,
+   "teks": "500",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang merujuk pada jumlah uang ('uang saya kah yg 500'), namun tidak langsung mengikuti kata transaksi sebagaimana aturan 3.2 butir 6."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 247,
+   "akhir": 255,
+   "teks": "adminnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 263,
+   "akhir": 286,
+   "teks": "harus tf kembali 500 rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 280,
+   "akhir": 286,
+   "teks": "500 rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 308,
+   "akhir": 312,
+   "teks": "1 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 390,
+   "akhir": 403,
+   "teks": "oknum2 penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

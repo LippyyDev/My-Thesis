@@ -1,0 +1,62 @@
+{
+ "doc_id": "playstore:945f0455-129c-43e0-a8ae-2804af5edee3",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 182,
+   "akhir": 190,
+   "teks": "indomart",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Indomaret",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Indomaret adalah gerai ritel fisik bukan layanan digital murni, namun disebut sebagai sarana pembayaran."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 191,
+   "akhir": 199,
+   "teks": "alfamidi",
+   "varian": "BAKU",
+   "kanonik": "Alfamidi",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Alfamidi adalah gerai ritel fisik bukan layanan digital murni, namun disebut sebagai sarana pembayaran."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 213,
+   "akhir": 219,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'orang' di depannya ikut masuk sebagai frasa nomina 'orang penipu', sehingga dipilih rentang terpendek."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 331,
+   "akhir": 351,
+   "teks": "pembayaran lewat OTP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut cara atau dalih penipuan dalam bentuk peringatan umum tanpa kata kerja tindakan pelaku secara eksplisit."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

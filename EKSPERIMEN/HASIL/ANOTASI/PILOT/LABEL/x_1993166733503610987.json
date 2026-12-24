@@ -1,0 +1,47 @@
+{
+ "doc_id": "x:1993166733503610987",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 51,
+   "akhir": 62,
+   "teks": "tukang nipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 98,
+   "akhir": 106,
+   "teks": "tika42id",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah awalan simbol akun bergaris miring ikut masuk rentang atau hanya nama penggunanya saja."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 111,
+   "akhir": 131,
+   "teks": "engga mau balikin dp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Nama akun pelaku tampak belum disamarkan menjadi pseudonim karena penulisan simbol akun dipisah garis miring.",
+ "peringatan_validator": []
+}

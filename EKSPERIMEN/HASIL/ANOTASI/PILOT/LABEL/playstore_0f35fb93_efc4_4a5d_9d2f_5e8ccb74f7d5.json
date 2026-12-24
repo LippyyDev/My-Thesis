@@ -1,0 +1,100 @@
+{
+ "doc_id": "playstore:0f35fb93-efc4-4a5d-9d2f-5e8ccb74f7d5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 159,
+   "akhir": 188,
+   "teks": "limit pinjaman yang bertambah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Iming-iming berasal dari panggilan spam aplikasi sehingga belum jelas apakah termasuk modus penipuan atau sekadar penawaran promosi."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 209,
+   "akhir": 214,
+   "teks": "80 jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 271,
+   "akhir": 273,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 291,
+   "akhir": 302,
+   "teks": "dc eazycash",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 294,
+   "akhir": 302,
+   "teks": "eazycash",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Easycash",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 337,
+   "akhir": 359,
+   "teks": "minta otp melalui form",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 374,
+   "akhir": 404,
+   "teks": "tidak boleh menyebutkan disini",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 406,
+   "akhir": 408,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,70 @@
+{
+ "doc_id": "playstore:9654c643-b173-433d-af50-37dae317ef6a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 17,
+   "akhir": 21,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'toko' merujuk pihak penjual yang menipu setelah klausa relatif 'yang jualan disini' dikeluarkan, namun berdiri sendiri tanpa penjelas seperti 'penipu'."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 102,
+   "akhir": 112,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 122,
+   "akhir": 128,
+   "teks": "tokped",
+   "varian": "SINGKATAN",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 134,
+   "akhir": 139,
+   "teks": "shope",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 152,
+   "akhir": 165,
+   "teks": "buka lapaknga",
+   "varian": "LAINNYA",
+   "kanonik": "Bukalapak",
+   "penanda": [
+    "RAGU_BATAS",
+    "DI_LUAR_ATURAN"
+   ],
+   "alasan": "Kata 'nga' menempel tanpa spasi di akhir nama platform 'buka lapak' sehingga rentang mencakup seluruh token agar tidak melanggar batas kata pada aturan 2.4."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

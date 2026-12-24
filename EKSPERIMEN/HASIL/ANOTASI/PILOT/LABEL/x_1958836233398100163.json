@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:1958836233398100163",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 14,
+   "akhir": 18,
+   "teks": "dipo",
+   "varian": "LAINNYA",
+   "kanonik": "Kredivo",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bentuk pendek atau variasi 'dipo' diduga merujuk ke layanan pinjaman daring Kredivo, tetapi tidak disebut secara eksplisit dalam teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 201,
+   "akhir": 205,
+   "teks": "dipo",
+   "varian": "LAINNYA",
+   "kanonik": "Kredivo",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Bentuk pendek atau variasi 'dipo' diduga merujuk ke layanan pinjaman daring Kredivo, tetapi tidak disebut secara eksplisit dalam teks."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,143 @@
+{
+ "doc_id": "x:2079587583299117491",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 38,
+   "akhir": 46,
+   "teks": "Rp5 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 1150,
+   "akhir": 1160,
+   "teks": "Rp5 miliar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 2391,
+   "akhir": 2397,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' merujuk pada pelaku secara hipotetik dalam konteks panduan, bukan pelaku spesifik pada peristiwa nyata."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 2647,
+   "akhir": 2653,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' merujuk pada pelaku secara hipotetik dalam konteks panduan pelaporan, bukan pelaku spesifik pada peristiwa nyata."
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 2829,
+   "akhir": 2835,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' digunakan sebagai penjelas generik pada frasa 'rekening penipu' dalam konteks edukasi."
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 2867,
+   "akhir": 2873,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' digunakan sebagai penjelas generik pada frasa 'rekening penipu' dalam konteks edukasi."
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 2984,
+   "akhir": 2997,
+   "teks": "jutaan rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 3005,
+   "akhir": 3019,
+   "teks": "salah transfer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Muncul tepat setelah kata isyarat 'Modus' sebagai nama modus penipuan, namun di bagian lain teks merujuk pada kesalahan transfer biasa."
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 3072,
+   "akhir": 3103,
+   "teks": "sengaja transfer ke rekening lo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "MODUS",
+   "mulai": 3109,
+   "akhir": 3149,
+   "teks": "minta dikembalikan ke nomor yang berbeda",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "MODUS",
+   "mulai": 3168,
+   "akhir": 3197,
+   "teks": "nomor rekening saya yang baru",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'itu' di awal kutipan langsung dalih perlu masuk ke rentang MODUS."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

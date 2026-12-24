@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:f5f987df-9e84-4b13-98f7-4a6e08e0883d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 18,
+   "akhir": 27,
+   "teks": "easy plus",
+   "varian": "BAKU",
+   "kanonik": "Easy Plus",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk nama layanan atau fitur digital yang dikeluhkan memunculkan tagihan, namun tidak pasti dari teks apakah merupakan platform tersendiri atau fitur internal aplikasi."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 54,
+   "akhir": 57,
+   "teks": "100",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Angka tanpa satuan yang langsung mengikuti kata tagihan dan merujuk jumlah uang berdasarkan konteks tagihan 100 RB pada frasa berikutnya."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 89,
+   "akhir": 95,
+   "teks": "100 RB",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

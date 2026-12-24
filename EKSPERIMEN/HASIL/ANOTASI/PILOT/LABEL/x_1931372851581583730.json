@@ -1,0 +1,49 @@
+{
+ "doc_id": "x:1931372851581583730",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 19,
+   "akhir": 22,
+   "teks": "gom",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menyebut gom kena scam sehingga awalnya mungkin korban, namun ia menunda refund bertahun-tahun lalu menghilang."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 93,
+   "akhir": 122,
+   "teks": "take time lama gila to refund",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan mengulur waktu pengembalian dana berbatasan antara perbuatan inti pelaku dan keluhan atas lambatnya penanganan."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 179,
+   "akhir": 181,
+   "teks": "pc",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Photocard diminta penulis sebagai tukar ganti pengembalian dana, bukan barang yang sejak awal ditawarkan atau dipesan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
