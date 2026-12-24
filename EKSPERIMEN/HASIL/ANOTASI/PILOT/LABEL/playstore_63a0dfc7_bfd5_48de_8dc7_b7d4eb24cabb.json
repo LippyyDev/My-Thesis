@@ -1,0 +1,105 @@
+{
+ "doc_id": "playstore:63a0dfc7-bfd5-48de-8dc7-b7d4eb24cabb",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 0,
+   "akhir": 6,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 53,
+   "akhir": 59,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 67,
+   "akhir": 100,
+   "teks": "resi bocor dan di jadiin penipuan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah pemanfaatan resi bocor sebagai penipuan tergolong MODUS serta apakah batasnya cukup 'resi bocor' atau mencakup 'dan di jadiin penipuan'."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 134,
+   "akhir": 140,
+   "teks": "seller",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek 'seller' karena ragu apakah penjelas 'ga amanah' perlu dimasukkan ke dalam frasa peran pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 154,
+   "akhir": 176,
+   "teks": "beli apa datangnya apa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 184,
+   "akhir": 188,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'toko' ditandai sebagai PELAKU karena diikuti klausa relatif 'yg nipu' yang dikeluarkan dari rentang, tetapi ragu karena tanpa penjelas peran di dalam rentang."
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 340,
+   "akhir": 346,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 395,
+   "akhir": 401,
+   "teks": "LAZADA",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

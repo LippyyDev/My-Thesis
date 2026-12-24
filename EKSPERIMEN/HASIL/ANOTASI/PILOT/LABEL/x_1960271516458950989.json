@@ -1,0 +1,87 @@
+{
+ "doc_id": "x:1960271516458950989",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 68,
+   "akhir": 75,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 76,
+   "akhir": 107,
+   "teks": "guna nama dan gambar orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 150,
+   "akhir": 194,
+   "teks": "buat servis cashoutspaylater ambik cas 3% je",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS ini memuat entitas OBJEK di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 155,
+   "akhir": 178,
+   "teks": "servis cashoutspaylater",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Jasa cashout SPayLater bertumpuk di dalam MODUS pada tahap PILOT dan meragukan karena menyatu dengan nama platform tanpa spasi."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 217,
+   "akhir": 248,
+   "teks": "Janji tengahari tadi dapat duit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 252,
+   "akhir": 275,
+   "teks": "kena transfer duit lagi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa memakai bentuk pasif kena sehingga dapat dibaca sebagai permintaan pelaku maupun tindakan korban."
+  }
+ ],
+ "penanda_dokumen": [
+  "DI_LUAR_ATURAN"
+ ],
+ "catatan": "Nama platform SPayLater menempel di tengah token cashoutspaylater tanpa awalan di-/ke-/dr- sehingga tidak dapat dipotong sebagai PLATFORM menurut aturan 2.4.",
+ "peringatan_validator": [
+  "V7: e4 (OBJEK) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

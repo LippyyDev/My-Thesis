@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:1d86398a-1ce1-48b3-bfe4-23a5acc5a938",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 111,
+   "akhir": 118,
+   "teks": "SEPERAK",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ungkapan jumlah uang terbilang dengan satuan informal 'perak' dalam konteks harga, namun dipakai secara hiperbolis."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 148,
+   "akhir": 154,
+   "teks": "PENIPU",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menunjuk peran pelaku secara umum dan bukan secara eksplisit pelaku spesifik pada kejadian penulis."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

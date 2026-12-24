@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:2104848553491505630",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 105,
+   "akhir": 113,
+   "teks": "albumnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 204,
+   "akhir": 208,
+   "teks": "360k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 216,
+   "akhir": 228,
+   "teks": "@cahya51real",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan menjadi pseudonim.",
+ "peringatan_validator": []
+}

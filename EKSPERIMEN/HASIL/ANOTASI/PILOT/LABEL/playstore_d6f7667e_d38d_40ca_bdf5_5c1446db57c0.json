@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:d6f7667e-d38d-40ca-bdf5-5c1446db57c0",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 57,
+   "akhir": 63,
+   "teks": "tiktok",
+   "varian": "BAKU",
+   "kanonik": "TikTok",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 64,
+   "akhir": 68,
+   "teks": "coin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Aset digital coin muncul dalam label transaksi pemotongan otomatis tanpa sepengetahuan penulis, bukan barang yang dipesan secara sadar."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 127,
+   "akhir": 131,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

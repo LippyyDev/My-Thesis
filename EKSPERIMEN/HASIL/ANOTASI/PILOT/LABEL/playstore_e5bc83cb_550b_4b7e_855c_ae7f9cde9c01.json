@@ -1,0 +1,65 @@
+{
+ "doc_id": "playstore:e5bc83cb-550b-4b7e-855c-ae7f9cde9c01",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 70,
+   "akhir": 78,
+   "teks": "IndiHome",
+   "varian": "BAKU",
+   "kanonik": "IndiHome",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 91,
+   "akhir": 99,
+   "teks": "IndiHome",
+   "varian": "BAKU",
+   "kanonik": "IndiHome",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 128,
+   "akhir": 136,
+   "teks": "link aja",
+   "varian": "SPASI",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 171,
+   "akhir": 179,
+   "teks": "link aja",
+   "varian": "SPASI",
+   "kanonik": "LinkAja",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 250,
+   "akhir": 258,
+   "teks": "IndiHome",
+   "varian": "BAKU",
+   "kanonik": "IndiHome",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

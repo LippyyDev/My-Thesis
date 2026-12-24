@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:2105379980821844130",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 36,
+   "akhir": 53,
+   "teks": "nawarin affiliate",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 55,
+   "akhir": 67,
+   "teks": "Co co barang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa singkat ini menjelaskan skema tugas check out dalam tawaran penipuan, namun bersifat eliptis sehingga agak meragukan apakah termasuk MODUS terpisah."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 74,
+   "akhir": 92,
+   "teks": "Di modalin di awal",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 110,
+   "akhir": 130,
+   "teks": "mesti aktifin pinjol",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 247,
+   "akhir": 264,
+   "teks": "Mrsti bayar pajak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

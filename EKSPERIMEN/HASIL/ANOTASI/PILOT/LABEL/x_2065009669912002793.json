@@ -1,0 +1,235 @@
+{
+ "doc_id": "x:2065009669912002793",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 0,
+   "akhir": 7,
+   "teks": "SCAMMER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 8,
+   "akhir": 17,
+   "teks": "TIKET BTS",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah seluruh nama konser setelahnya ikut masuk rentang OBJEK karena akan melebihi batas 1-4 kata."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 147,
+   "akhir": 148,
+   "teks": "x",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 149,
+   "akhir": 161,
+   "teks": "@dewi_olshop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 162,
+   "akhir": 164,
+   "teks": "ig",
+   "varian": "SINGKATAN",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 165,
+   "akhir": 178,
+   "teks": "@yuli_trusted",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 213,
+   "akhir": 217,
+   "teks": "zaki",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "PELAKU",
+   "mulai": 225,
+   "akhir": 237,
+   "teks": "082482910453",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 250,
+   "akhir": 254,
+   "teks": "qris",
+   "varian": "BAKU",
+   "kanonik": "QRIS",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "QRIS adalah standar sarana pembayaran digital sehingga ragu apakah dihitung sebagai entitas PLATFORM tersendiri."
+  },
+  {
+   "id": "e10",
+   "tipe": "PLATFORM",
+   "mulai": 260,
+   "akhir": 272,
+   "teks": "neo commerce",
+   "varian": "BAKU",
+   "kanonik": "Neo Commerce",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'bank' dikeluarkan sebagai kata jenis, namun ragu apakah merupakan bagian nama resmi bank tersebut."
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 282,
+   "akhir": 292,
+   "teks": "imaji play",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata 'toko' dan keterangan lokasi beserta kode pos setelahnya ikut menjadi bagian nama merchant pelaku."
+  },
+  {
+   "id": "e12",
+   "tipe": "PELAKU",
+   "mulai": 326,
+   "akhir": 345,
+   "teks": "5194582366134325777",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "PLATFORM",
+   "mulai": 349,
+   "akhir": 353,
+   "teks": "DANA",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "PELAKU",
+   "mulai": 354,
+   "akhir": 364,
+   "teks": "TicketZone",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "PELAKU",
+   "mulai": 368,
+   "akhir": 373,
+   "teks": "10350",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah angka setelah kata 'ID' ini adalah pengenal akun merchant pelaku yang termasuk PELAKU."
+  },
+  {
+   "id": "e16",
+   "tipe": "PELAKU",
+   "mulai": 387,
+   "akhir": 406,
+   "teks": "9205156098839500233",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "OBJEK",
+   "mulai": 462,
+   "akhir": 469,
+   "teks": "e tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "MODUS",
+   "mulai": 470,
+   "akhir": 482,
+   "teks": "langsung off",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah tindakan pelaku langsung tidak aktif setelah diminta e-tiket termasuk MODUS inti penipuan."
+  },
+  {
+   "id": "e19",
+   "tipe": "MODUS",
+   "mulai": 632,
+   "akhir": 641,
+   "teks": "di blokir",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah tindakan pemblokiran korban setelah diminta pengembalian dana termasuk MODUS atau sekadar akibat."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Dokumen memuat nomor telepon, nomor identifikasi merchant, dan nama akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

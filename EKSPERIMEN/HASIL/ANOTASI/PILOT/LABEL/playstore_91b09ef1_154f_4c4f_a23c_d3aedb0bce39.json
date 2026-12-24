@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:91b09ef1-154f-4c4f-a23c-d3aedb0bce39",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 74,
+   "akhir": 97,
+   "teks": "Pelapak mitra Bukalapak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 88,
+   "akhir": 97,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata mitra sebelum Bukalapak dapat berupa bagian nama sub-merek Mitra Bukalapak atau keterangan peran, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 129,
+   "akhir": 138,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata mitra sebelum Bukalapak dapat berupa bagian nama sub-merek Mitra Bukalapak atau keterangan layanan mitra, sehingga diambil rentang terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

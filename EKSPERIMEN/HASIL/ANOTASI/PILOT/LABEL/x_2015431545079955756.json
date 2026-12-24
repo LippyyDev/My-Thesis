@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:2015431545079955756",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 3,
+   "akhir": 9,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Tidak yakin apakah angka penomoran '2' pada 'penipu 2' ikut masuk rentang PELAKU, sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 39,
+   "akhir": 47,
+   "teks": "200 juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 165,
+   "akhir": 174,
+   "teks": "edit resi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:d8a18c58-97dd-4c73-8fe6-48734a4f3765",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 33,
+   "akhir": 42,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 49,
+   "akhir": 53,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada 'saldo dana yang ada diakun saya' ambigu antara dompet digital DANA dan kata umum dana (uang)."
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 139,
+   "akhir": 149,
+   "teks": "orang lain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa 'orang lain' merujuk pihak penerima pemotongan dana tanpa izin, namun cukup umum sehingga meragukan apakah termasuk PELAKU."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:94c7a291-19a5-4598-ab5a-f8305e06e73a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 17,
+   "akhir": 27,
+   "teks": "toko pedia",
+   "varian": "SPASI",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 36,
+   "akhir": 45,
+   "teks": "menipunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kemungkinan salah ketik dari 'penipunya' (PELAKU), tetapi bentuk permukaannya menyerupai kata kerja."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 63,
+   "akhir": 69,
+   "teks": "sepatu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 93,
+   "akhir": 114,
+   "teks": "barang tidak di kirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

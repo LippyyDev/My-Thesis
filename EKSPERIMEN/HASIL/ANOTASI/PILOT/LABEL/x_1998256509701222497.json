@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:1998256509701222497",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 109,
+   "akhir": 120,
+   "teks": "minjem uang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan pelaku meminta atau meminjam uang, namun bersifat umum dan tidak memuat dalih penipuan yang spesifik."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 173,
+   "akhir": 188,
+   "teks": "minjemnya maksa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menggambarkan cara memaksa saat meminjam uang, namun konteks penipuannya hanya disebut secara tidak langsung dalam komentar."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

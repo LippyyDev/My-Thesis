@@ -1,0 +1,67 @@
+{
+ "doc_id": "playstore:ca9fb720-e899-4d90-8a48-641510f6a219",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 78,
+   "akhir": 86,
+   "teks": "indodana",
+   "varian": "BAKU",
+   "kanonik": "Indodana",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 96,
+   "akhir": 136,
+   "teks": "harus melunasi tagihan sebesar 1.600.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 127,
+   "akhir": 136,
+   "teks": "1.600.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 222,
+   "akhir": 254,
+   "teks": "mngancam dngn kta2 yg tak pantas",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 258,
+   "akhir": 286,
+   "teks": "data diri sy disebar luaskan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Masih ragu apakah frasa ini merupakan ancaman pelaku (MODUS) atau akibat yang dialami korban."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
