@@ -1,0 +1,34 @@
+{
+ "doc_id": "playstore:99329d94-4c42-40e2-bc1f-eb6953056657",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 26,
+   "akhir": 31,
+   "teks": "pulsa",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'data' setelah 'pulsa' dapat dibaca sebagai bagian frasa 'pulsa data' atau subjek klausa 'tiba tiba kepotong', sehingga diambil rentang terpendek."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 76,
+   "akhir": 80,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,130 @@
+{
+ "doc_id": "x:2095880723123294551",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 32,
+   "akhir": 40,
+   "teks": "stranger",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah keterangan asal 'dari Afrika' perlu dimasukkan ke dalam rentang frasa nomina PELAKU."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 161,
+   "akhir": 183,
+   "teks": "nggak bisa order Gojek",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Dalih pelaku dalam kutipan dialog yang memuat PLATFORM di dalam MODUS pada tahap PILOT, dan ragu apakah dalih pembuka tidak langsung ini perlu ditandai sebagai MODUS."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 178,
+   "akhir": 183,
+   "teks": "Gojek",
+   "varian": "BAKU",
+   "kanonik": "Gojek",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang MODUS di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 250,
+   "akhir": 262,
+   "teks": "top up saldo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata permintaan 'bisa bantu' di awal dan pronomina 'gue' di akhir perlu dimasukkan ke dalam rentang MODUS."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 292,
+   "akhir": 309,
+   "teks": "kasih WhatsApp lo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Permintaan kontak pelaku dalam kutipan dialog memuat PLATFORM di dalam MODUS pada tahap PILOT, dan ragu apakah permintaan saluran kontak cukup spesifik sebagai MODUS."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 298,
+   "akhir": 306,
+   "teks": "WhatsApp",
+   "varian": "BAKU",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang MODUS di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 316,
+   "akhir": 339,
+   "teks": "nanti gue bayar di sana",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa berupa janji pelaku dalam kutipan dialog sehingga ragu apakah perlu ditandai sebagai dalih MODUS."
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 521,
+   "akhir": 544,
+   "teks": "top up e-wallet/e-money",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PLATFORM",
+   "mulai": 600,
+   "akhir": 607,
+   "teks": "Threads",
+   "varian": "BAKU",
+   "kanonik": "Threads",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Threads adalah nama platform media sosial, tetapi hanya disebut sebagai tempat membaca informasi modus dan bukan lokasi kejadian atau saluran transaksi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan",
+  "V7: e6 (PLATFORM) di dalam e5 (MODUS) bukan pola yang diizinkan"
+ ]
+}

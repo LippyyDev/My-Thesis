@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:6a4d9602-14fd-4884-ae37-f1ab70e51eaa",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 35,
+   "akhir": 39,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada 'saldo dana saya terkuras' ambigu antara dompet digital DANA atau istilah umum uang tanpa petunjuk lain yang tegas di teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 70,
+   "akhir": 80,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 136,
+   "akhir": 146,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 198,
+   "akhir": 208,
+   "teks": "playsotore",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Play Store",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Play Store merupakan nama layanan digital, tetapi di teks hanya disebut sebagai tempat distribusi aplikasi, bukan saluran penipuan atau pihak yang dicatut."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

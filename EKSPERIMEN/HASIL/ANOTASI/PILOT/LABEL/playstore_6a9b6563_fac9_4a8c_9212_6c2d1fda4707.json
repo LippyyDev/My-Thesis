@@ -1,0 +1,32 @@
+{
+ "doc_id": "playstore:6a9b6563-fac9-4a8c-9212-6c2d1fda4707",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 15,
+   "akhir": 23,
+   "teks": "ada kami",
+   "varian": "SPASI",
+   "kanonik": "Adakami",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 103,
+   "akhir": 129,
+   "teks": "di suruh download aplikasi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

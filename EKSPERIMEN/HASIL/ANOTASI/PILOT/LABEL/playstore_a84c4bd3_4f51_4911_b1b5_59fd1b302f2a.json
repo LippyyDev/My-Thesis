@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:a84c4bd3-4f51-4911-b1b5-59fd1b302f2a",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 21,
+   "akhir": 27,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata penipu merujuk pihak di dalam aplikasi, namun konteksnya mendekati keluhan umum terhadap aplikasi."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 103,
+   "akhir": 120,
+   "teks": "barang ga dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang inti diambil tanpa keterangan waktu sampe hari ini sesuai prinsip batas terpendek."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

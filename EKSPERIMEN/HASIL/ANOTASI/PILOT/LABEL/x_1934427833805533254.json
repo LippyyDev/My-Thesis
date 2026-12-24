@@ -1,0 +1,348 @@
+{
+ "doc_id": "x:1934427833805533254",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 171,
+   "akhir": 190,
+   "teks": "sales penjual lampu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 234,
+   "akhir": 239,
+   "teks": "lampu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 247,
+   "akhir": 260,
+   "teks": "Lunaled Magic",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 324,
+   "akhir": 330,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 347,
+   "akhir": 355,
+   "teks": "lampunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 408,
+   "akhir": 413,
+   "teks": "lampu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk kebutuhan lampu secara umum, namun berkaitan langsung dengan barang yang ditawarkan."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 442,
+   "akhir": 452,
+   "teks": "penjualnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 592,
+   "akhir": 597,
+   "teks": "lampu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "OBJEK",
+   "mulai": 614,
+   "akhir": 629,
+   "teks": "lampu emergency",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "OBJEK",
+   "mulai": 687,
+   "akhir": 692,
+   "teks": "lampu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "OBJEK",
+   "mulai": 757,
+   "akhir": 762,
+   "teks": "lampu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 835,
+   "akhir": 877,
+   "teks": "mohon dibantu utk membeli sisa dagangannya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'utk' dipertahankan karena frasa 'mohon dibantu' saja kurang jelas sebagai cara memperdaya."
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 882,
+   "akhir": 917,
+   "teks": "hari ini terakhir tanggal targetnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "OBJEK",
+   "mulai": 1049,
+   "akhir": 1057,
+   "teks": "lampunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "NOMINAL",
+   "mulai": 1100,
+   "akhir": 1104,
+   "teks": "85rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e16",
+   "tipe": "MODUS",
+   "mulai": 1117,
+   "akhir": 1142,
+   "teks": "hanya menghabiskan target",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "NOMINAL",
+   "mulai": 1164,
+   "akhir": 1168,
+   "teks": "60rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "PLATFORM",
+   "mulai": 1210,
+   "akhir": 1216,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "PLATFORM",
+   "mulai": 1236,
+   "akhir": 1242,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e20",
+   "tipe": "MODUS",
+   "mulai": 1291,
+   "akhir": 1315,
+   "teks": "menjanjikan bisa garansi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas akhir dapat berhenti di 'garansi' atau diperpanjang hingga 'kerusakan' sebelum 'utk'."
+  },
+  {
+   "id": "e21",
+   "tipe": "OBJEK",
+   "mulai": 1422,
+   "akhir": 1427,
+   "teks": "lampu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e22",
+   "tipe": "OBJEK",
+   "mulai": 1489,
+   "akhir": 1497,
+   "teks": "lampunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e23",
+   "tipe": "PELAKU",
+   "mulai": 1595,
+   "akhir": 1602,
+   "teks": "bintang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e24",
+   "tipe": "PELAKU",
+   "mulai": 1648,
+   "akhir": 1669,
+   "teks": "MAYA MAHARANI SUSANTI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e25",
+   "tipe": "PELAKU",
+   "mulai": 1692,
+   "akhir": 1701,
+   "teks": "atasannya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai pemilik rekening penerima transfer menurut pengakuan pelaku, namun perannya tidak dinyatakan langsung."
+  },
+  {
+   "id": "e26",
+   "tipe": "OBJEK",
+   "mulai": 1799,
+   "akhir": 1807,
+   "teks": "lampunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e27",
+   "tipe": "PLATFORM",
+   "mulai": 1823,
+   "akhir": 1825,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e28",
+   "tipe": "PELAKU",
+   "mulai": 1970,
+   "akhir": 1976,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e29",
+   "tipe": "PELAKU",
+   "mulai": 2026,
+   "akhir": 2032,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e30",
+   "tipe": "PELAKU",
+   "mulai": 2105,
+   "akhir": 2111,
+   "teks": "pelaku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,431 @@
+{
+ "doc_id": "x:2046817635015565782",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 20,
+   "akhir": 21,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 64,
+   "akhir": 65,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 116,
+   "akhir": 117,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 163,
+   "akhir": 184,
+   "teks": "Givway ataupun crypto",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 197,
+   "akhir": 213,
+   "teks": "kirim link di Dm",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 348,
+   "akhir": 349,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 371,
+   "akhir": 377,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 404,
+   "akhir": 425,
+   "teks": "Giveaway crypto palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "PELAKU",
+   "mulai": 427,
+   "akhir": 437,
+   "teks": "akun palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 453,
+   "akhir": 462,
+   "teks": "selebriti",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "PELAKU",
+   "mulai": 468,
+   "akhir": 473,
+   "teks": "teman",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 475,
+   "akhir": 494,
+   "teks": "link phishing di DM",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 503,
+   "akhir": 543,
+   "teks": "investasi kilat yang janji kaya mendadak",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "PLATFORM",
+   "mulai": 755,
+   "akhir": 756,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "PELAKU",
+   "mulai": 867,
+   "akhir": 878,
+   "teks": "Akun penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e16",
+   "tipe": "MODUS",
+   "mulai": 933,
+   "akhir": 947,
+   "teks": "promosi crypto",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Disebut sebagai ciri aktivitas akun penipu sehingga masih ragu apakah dihitung sebagai modus penipuan langsung."
+  },
+  {
+   "id": "e17",
+   "tipe": "MODUS",
+   "mulai": 1064,
+   "akhir": 1093,
+   "teks": "pakai foto profil sama persis",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "MODUS",
+   "mulai": 1188,
+   "akhir": 1199,
+   "teks": "situs palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e19",
+   "tipe": "MODUS",
+   "mulai": 1205,
+   "akhir": 1218,
+   "teks": "minta login X",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e20",
+   "tipe": "PLATFORM",
+   "mulai": 1217,
+   "akhir": 1218,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e21",
+   "tipe": "MODUS",
+   "mulai": 1229,
+   "akhir": 1258,
+   "teks": "memasukkan seed phrase wallet",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e22",
+   "tipe": "PELAKU",
+   "mulai": 1508,
+   "akhir": 1517,
+   "teks": "support X",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e23",
+   "tipe": "PLATFORM",
+   "mulai": 1516,
+   "akhir": 1517,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e24",
+   "tipe": "MODUS",
+   "mulai": 1547,
+   "akhir": 1579,
+   "teks": "Kirim 0.1 BTC, dapat 1 BTC balik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e25",
+   "tipe": "NOMINAL",
+   "mulai": 1553,
+   "akhir": 1560,
+   "teks": "0.1 BTC",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e26",
+   "tipe": "NOMINAL",
+   "mulai": 1568,
+   "akhir": 1573,
+   "teks": "1 BTC",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e27",
+   "tipe": "MODUS",
+   "mulai": 1588,
+   "akhir": 1613,
+   "teks": "menang giveaway Elon Musk",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PELAKU yang dicatut di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e28",
+   "tipe": "PELAKU",
+   "mulai": 1604,
+   "akhir": 1613,
+   "teks": "Elon Musk",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Nama tokoh yang dicatut dalam dalih giveaway palsu namun tidak dinyatakan langsung sebagai persona penyamaran, serta berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e29",
+   "tipe": "MODUS",
+   "mulai": 1615,
+   "akhir": 1626,
+   "teks": "DM sekarang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e30",
+   "tipe": "MODUS",
+   "mulai": 1630,
+   "akhir": 1662,
+   "teks": "Investasi ini 10x dalam seminggu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e31",
+   "tipe": "PLATFORM",
+   "mulai": 1688,
+   "akhir": 1689,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e32",
+   "tipe": "MODUS",
+   "mulai": 1734,
+   "akhir": 1762,
+   "teks": "minta kamu kirim crypto dulu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e33",
+   "tipe": "PLATFORM",
+   "mulai": 1863,
+   "akhir": 1864,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e34",
+   "tipe": "PELAKU",
+   "mulai": 1956,
+   "akhir": 1965,
+   "teks": "akun spam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e35",
+   "tipe": "PLATFORM",
+   "mulai": 1979,
+   "akhir": 1980,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e36",
+   "tipe": "PLATFORM",
+   "mulai": 2079,
+   "akhir": 2080,
+   "teks": "X",
+   "varian": "BAKU",
+   "kanonik": "X",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e37",
+   "tipe": "PELAKU",
+   "mulai": 2409,
+   "akhir": 2415,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e20 (PLATFORM) di dalam e19 (MODUS) bukan pola yang diizinkan",
+  "V7: e28 (PELAKU) di dalam e27 (MODUS) bukan pola yang diizinkan"
+ ]
+}

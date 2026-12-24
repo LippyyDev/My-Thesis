@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:f053fa36-5703-436b-9b41-9ab30ddbe636",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 7,
+   "akhir": 19,
+   "teks": "hadiah 300rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 14,
+   "akhir": 19,
+   "teks": "300rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 139,
+   "akhir": 160,
+   "teks": "ngumpulin no hp orang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut perbuatan pengumpulan data nomor telepon, tetapi disampaikan sebagai dugaan penulis mengenai motif aplikasi."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 180,
+   "akhir": 188,
+   "teks": "1 rupiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

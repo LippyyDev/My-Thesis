@@ -1,0 +1,54 @@
+{
+ "doc_id": "x:2098768741022744979",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 30,
+   "akhir": 38,
+   "teks": "telegram",
+   "varian": "BAKU",
+   "kanonik": "Telegram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 71,
+   "akhir": 78,
+   "teks": "spinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 132,
+   "akhir": 139,
+   "teks": "spinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 153,
+   "akhir": 157,
+   "teks": "30jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

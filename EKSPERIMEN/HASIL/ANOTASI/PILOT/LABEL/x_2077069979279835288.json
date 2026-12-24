@@ -1,0 +1,107 @@
+{
+ "doc_id": "x:2077069979279835288",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 66,
+   "akhir": 70,
+   "teks": "DEWI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 78,
+   "akhir": 82,
+   "teks": "DEWI",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 102,
+   "akhir": 112,
+   "teks": "army inter",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Identitas fandom yang diklaim pelaku melalui ungkapan 'sok jadi', agak di tepi contoh persona peran resmi."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 139,
+   "akhir": 143,
+   "teks": "Dewi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 160,
+   "akhir": 165,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 183,
+   "akhir": 187,
+   "teks": "WISE",
+   "varian": "BAKU",
+   "kanonik": "Wise",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 232,
+   "akhir": 263,
+   "teks": "minta proof tiket & bank detile",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS ini memuat entitas OBJEK 'tiket' di dalamnya sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 244,
+   "akhir": 249,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS pada tahap PILOT dan muncul sebagai bagian frasa 'proof tiket'."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e8 (OBJEK) di dalam e7 (MODUS) bukan pola yang diizinkan"
+ ]
+}

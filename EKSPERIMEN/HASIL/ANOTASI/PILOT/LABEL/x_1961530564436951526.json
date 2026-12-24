@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:1961530564436951526",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 32,
+   "akhir": 43,
+   "teks": "sekian juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ungkapan 'sekian juta' memakai kata tak tentu dengan satuan uang 'juta', mirip perkiraan tanpa angka tetapi tidak dicontohkan secara eksplisit dalam panduan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

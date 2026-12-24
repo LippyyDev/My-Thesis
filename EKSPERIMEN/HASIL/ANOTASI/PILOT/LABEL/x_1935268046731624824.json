@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:1935268046731624824",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 47,
+   "akhir": 57,
+   "teks": "@galihkpop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 80,
+   "akhir": 87,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 101,
+   "akhir": 108,
+   "teks": "gdragon",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk eliptis pada tiket atau barang konser yang ditawarkan setelah kata wts tanpa menyebut kata jenis barang secara eksplisit."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 148,
+   "akhir": 153,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas terpendek diambil karena nama konser dan kata tiket dipisahkan oleh jumlah."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan menjadi pseudonim.",
+ "peringatan_validator": []
+}

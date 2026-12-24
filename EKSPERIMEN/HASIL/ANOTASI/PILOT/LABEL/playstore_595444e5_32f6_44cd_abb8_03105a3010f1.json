@@ -1,0 +1,47 @@
+{
+ "doc_id": "playstore:595444e5-32f6-44cd-abb8-03105a3010f1",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 8,
+   "akhir": 27,
+   "teks": "isi e wallet gratis",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini merupakan klaim atau iming-iming gratis pada keluhan biaya aplikasi, sehingga belum pasti apakah tergolong MODUS penipuan."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 37,
+   "akhir": 50,
+   "teks": "potong 2 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dipandang sebagai tindakan pemotongan biaya yang merugikan atau sekadar dampak biaya pada pengguna."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 44,
+   "akhir": 50,
+   "teks": "2 ribu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

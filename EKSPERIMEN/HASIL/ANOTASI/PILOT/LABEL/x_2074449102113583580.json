@@ -1,0 +1,231 @@
+{
+ "doc_id": "x:2074449102113583580",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 23,
+   "akhir": 29,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas rentang diambil terpendek pada kata inti penipu karena frasa lanjutan cod hp menyebut jenis transaksi dan objek."
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 34,
+   "akhir": 36,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata hp muncul sebagai penjelas jenis penipuan cod hp sehingga tidak pasti apakah merujuk langsung ke barang yang dibeli."
+  },
+  {
+   "id": "e3",
+   "tipe": "NOMINAL",
+   "mulai": 64,
+   "akhir": 69,
+   "teks": "8.2jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 108,
+   "akhir": 110,
+   "teks": "fb",
+   "varian": "SINGKATAN",
+   "kanonik": "Facebook",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 111,
+   "akhir": 132,
+   "teks": "jual ip 16 plus murah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK ip 16 plus sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e6",
+   "tipe": "OBJEK",
+   "mulai": 116,
+   "akhir": 126,
+   "teks": "ip 16 plus",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK berada di dalam rentang MODUS jual ip 16 plus murah pada tahap PILOT."
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 245,
+   "akhir": 265,
+   "teks": "yg anter hp ipar nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang MODUS memuat OBJEK hp pada tahap PILOT dan dimulai dengan kata yg yang diperlukan sebagai subjek klausa dalih."
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 254,
+   "akhir": 256,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang OBJEK berada di dalam rentang MODUS yg anter hp ipar nya pada tahap PILOT."
+  },
+  {
+   "id": "e9",
+   "tipe": "OBJEK",
+   "mulai": 363,
+   "akhir": 365,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 392,
+   "akhir": 399,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e11",
+   "tipe": "MODUS",
+   "mulai": 415,
+   "akhir": 442,
+   "teks": "ipar nya cuma nganter doang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil klausa inti dalih lima kata tanpa menyertakan lanjutan ga tau apa karena tanda baca menempel pada kata berikutnya."
+  },
+  {
+   "id": "e12",
+   "tipe": "MODUS",
+   "mulai": 457,
+   "akhir": 478,
+   "teks": "disuruh tf ke rek nya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e13",
+   "tipe": "MODUS",
+   "mulai": 507,
+   "akhir": 526,
+   "teks": "semua pesan ditarik",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e14",
+   "tipe": "OBJEK",
+   "mulai": 533,
+   "akhir": 541,
+   "teks": "hp ip 16",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e15",
+   "tipe": "PELAKU",
+   "mulai": 589,
+   "akhir": 593,
+   "teks": "ipar",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Status pihak yang merampas barang sebagai pelaku atau sesama korban agak samar dalam cerita dan kata nya ditulis terpisah."
+  },
+  {
+   "id": "e16",
+   "tipe": "OBJEK",
+   "mulai": 658,
+   "akhir": 660,
+   "teks": "hp",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e17",
+   "tipe": "NOMINAL",
+   "mulai": 727,
+   "akhir": 731,
+   "teks": "10jt",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e18",
+   "tipe": "PELAKU",
+   "mulai": 888,
+   "akhir": 897,
+   "teks": "kang tipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Klitik nya ditulis terpisah setelah kang tipu sehingga diambil rentang terpendek pada kata inti."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e6 (OBJEK) di dalam e5 (MODUS) bukan pola yang diizinkan",
+  "V7: e8 (OBJEK) di dalam e7 (MODUS) bukan pola yang diizinkan"
+ ]
+}
