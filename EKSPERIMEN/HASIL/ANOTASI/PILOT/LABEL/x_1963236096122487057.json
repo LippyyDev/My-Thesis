@@ -1,0 +1,45 @@
+{
+ "doc_id": "x:1963236096122487057",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 0,
+   "akhir": 2,
+   "teks": "pc",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 18,
+   "akhir": 20,
+   "teks": "pc",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kemunculan dalam frasa predikat kategori (salah satu pc kesayangan gw), ragu apakah memenuhi uji ketiga sebagai barang yang dipesan atau dibeli dalam peristiwa."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 410,
+   "akhir": 412,
+   "teks": "pc",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

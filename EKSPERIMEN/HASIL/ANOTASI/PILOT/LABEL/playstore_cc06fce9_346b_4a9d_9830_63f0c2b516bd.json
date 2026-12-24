@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:cc06fce9-346b-4a9d-9830-63f0c2b516bd",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 52,
+   "akhir": 59,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

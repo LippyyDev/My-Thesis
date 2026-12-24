@@ -1,0 +1,71 @@
+{
+ "doc_id": "x:1933893219584245795",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 6,
+   "akhir": 13,
+   "teks": "temenku",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 28,
+   "akhir": 47,
+   "teks": "di jambret di kreta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 67,
+   "akhir": 88,
+   "teks": "anaknya sakit berobat",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang dibatasi pada dalih setelah kata penghubung buat sesuai aturan 3.4 butir 2; frasa alesan minjem buat dikeluarkan."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 141,
+   "akhir": 148,
+   "teks": "100-200",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Rentang angka tanpa satuan yang menunjuk jumlah uang setelah kata ketipu."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 179,
+   "akhir": 195,
+   "teks": "minjem sana sini",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan meminjam ke banyak pihak dapat dipandang sebagai cara pelaku memperoleh uang, tetapi bisa juga hanya latar perilaku utang."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

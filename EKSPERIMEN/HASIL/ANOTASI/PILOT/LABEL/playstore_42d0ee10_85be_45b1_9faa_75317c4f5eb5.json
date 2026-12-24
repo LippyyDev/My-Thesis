@@ -1,0 +1,89 @@
+{
+ "doc_id": "playstore:42d0ee10-85be-45b1-9faa-75317c4f5eb5",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 19,
+   "akhir": 24,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 31,
+   "akhir": 40,
+   "teks": "penipunya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa bnyak penipunya menyebut peran penipu secara umum, tetapi konteks cerita sebenarnya keluhan top up yang belum masuk pada layanan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 161,
+   "akhir": 166,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 206,
+   "akhir": 215,
+   "teks": "sopie pay",
+   "varian": "SALAH_KETIK",
+   "kanonik": "ShopeePay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 223,
+   "akhir": 235,
+   "teks": "Rp.1.658.000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 315,
+   "akhir": 320,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "PLATFORM",
+   "mulai": 448,
+   "akhir": 453,
+   "teks": "gopay",
+   "varian": "BAKU",
+   "kanonik": "GoPay",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

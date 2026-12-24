@@ -1,0 +1,128 @@
+{
+ "doc_id": "x:2050914044824240378",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 5,
+   "akhir": 21,
+   "teks": "@official.yuli24",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 22,
+   "akhir": 28,
+   "teks": "shopee",
+   "varian": "BAKU",
+   "kanonik": "Shopee",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 31,
+   "akhir": 48,
+   "teks": "verashawardrobe02",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 49,
+   "akhir": 61,
+   "teks": "479581852508",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 62,
+   "akhir": 71,
+   "teks": "SUPERBANK",
+   "varian": "BAKU",
+   "kanonik": "Superbank",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 76,
+   "akhir": 81,
+   "teks": "CITRA",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 88,
+   "akhir": 110,
+   "teks": "nawarin barang + proof",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "MODUS",
+   "mulai": 134,
+   "akhir": 144,
+   "teks": "ga dikirim",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek tanpa klausa akibat 'sampai ke-cancel'."
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 184,
+   "akhir": 189,
+   "teks": "sakit",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan dalih palsu pelaku setelah kata isyarat 'ngaku', namun hanya terdiri dari satu kata."
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 252,
+   "akhir": 257,
+   "teks": "citra",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Pengulangan nama pelaku yang sama namun digunakan sebagai kata kunci pencarian."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor rekening dan akun yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

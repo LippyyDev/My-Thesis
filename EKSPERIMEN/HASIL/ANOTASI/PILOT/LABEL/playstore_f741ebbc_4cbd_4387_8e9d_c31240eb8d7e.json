@@ -1,0 +1,36 @@
+{
+ "doc_id": "playstore:f741ebbc-4cbd-4387-8e9d-c31240eb8d7e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 79,
+   "akhir": 89,
+   "teks": "akun palsu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Frasa ini menunjuk akun penyamar yang menerima pengembalian pinjaman seperti peran pelaku, tetapi juga dapat dipandang sebagai sarana tipuan (MODUS)."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 174,
+   "akhir": 182,
+   "teks": "Alfamart",
+   "varian": "BAKU",
+   "kanonik": "Alfamart",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Alfamart disebut sebagai sarana pembayaran, namun merupakan gerai ritel fisik dan bukan layanan digital murni."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

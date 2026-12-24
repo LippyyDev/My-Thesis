@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:6c9bec21-c90e-4598-a4ba-02f3d525e1aa",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 6,
+   "akhir": 12,
+   "teks": "Lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "OBJEK",
+   "mulai": 32,
+   "akhir": 34,
+   "teks": "HP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 133,
+   "akhir": 140,
+   "teks": "penjual",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks menyebut penulis tertipu saat membeli HP, tetapi kata penjual muncul dalam konteks pengembalian barang dan tidak secara eksplisit dituduh sebagai pelaku."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

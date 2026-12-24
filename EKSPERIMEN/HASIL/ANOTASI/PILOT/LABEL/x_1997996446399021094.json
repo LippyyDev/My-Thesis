@@ -1,0 +1,58 @@
+{
+ "doc_id": "x:1997996446399021094",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 108,
+   "akhir": 128,
+   "teks": "441K ku ga dibalikin",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini dapat dipandang sebagai perbuatan inti pelaku tidak mengembalikan uang atau sebagai akibat kerugian di sisi korban."
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 108,
+   "akhir": 112,
+   "teks": "441K",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 134,
+   "akhir": 140,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 148,
+   "akhir": 161,
+   "teks": "@olshop.ika32",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan.",
+ "peringatan_validator": []
+}

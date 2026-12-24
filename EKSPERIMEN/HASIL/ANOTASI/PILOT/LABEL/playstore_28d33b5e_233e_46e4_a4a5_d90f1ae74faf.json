@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:28d33b5e-233e-46e4-a4a5-d90f1ae74faf",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 324,
+   "akhir": 334,
+   "teks": "cs kredivo",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 327,
+   "akhir": 334,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 338,
+   "akhir": 366,
+   "teks": "mau membantu ats kluhan saya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyatakan tawaran bantuan palsu yang dipakai penyamar sebagai dalih untuk memperdaya korban, namun berbentuk klausa relatif tanpa rincian mekanisme pembobolan."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 402,
+   "akhir": 408,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

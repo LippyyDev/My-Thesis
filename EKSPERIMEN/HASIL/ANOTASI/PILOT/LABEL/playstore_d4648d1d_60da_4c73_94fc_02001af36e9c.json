@@ -1,0 +1,71 @@
+{
+ "doc_id": "playstore:d4648d1d-60da-4c73-94fc-02001af36e9c",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 13,
+   "akhir": 19,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 31,
+   "akhir": 45,
+   "teks": "pura2 mau beli",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 56,
+   "akhir": 79,
+   "teks": "bayar pake one klik bca",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 67,
+   "akhir": 79,
+   "teks": "one klik bca",
+   "varian": "SPASI",
+   "kanonik": "OneKlik BCA",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang PLATFORM berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 108,
+   "akhir": 120,
+   "teks": "one klik bca",
+   "varian": "SPASI",
+   "kanonik": "OneKlik BCA",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e4 (PLATFORM) di dalam e3 (MODUS) bukan pola yang diizinkan"
+ ]
+}

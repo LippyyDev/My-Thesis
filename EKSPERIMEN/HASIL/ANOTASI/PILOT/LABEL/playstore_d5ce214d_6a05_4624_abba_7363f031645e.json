@@ -1,0 +1,106 @@
+{
+ "doc_id": "playstore:d5ce214d-6a05-4624-abba-7363f031645e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 12,
+   "akhir": 21,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 42,
+   "akhir": 51,
+   "teks": "ditokonya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata toko tanpa nama diri atau penjelas penipu termasuk PELAKU, serta awalan di- menempel pada tokonya sehingga tidak dapat dipotong untuk selain PLATFORM."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 126,
+   "akhir": 133,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 141,
+   "akhir": 150,
+   "teks": "Bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 179,
+   "akhir": 188,
+   "teks": "bukalapak",
+   "varian": "BAKU",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 242,
+   "akhir": 246,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Ragu apakah kata toko tanpa nama diri atau penjelas penipu termasuk PELAKU dan apakah kata salah satu atau anda perlu masuk rentang."
+  },
+  {
+   "id": "e7",
+   "tipe": "PELAKU",
+   "mulai": 275,
+   "akhir": 279,
+   "teks": "toko",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah kata toko tanpa nama diri atau penjelas penipu yang merujuk ulang ke toko pelaku termasuk PELAKU."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 344,
+   "akhir": 351,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,23 @@
+{
+ "doc_id": "playstore:f0caf29d-fc87-47a0-9a69-493f395d2125",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 24,
+   "akhir": 30,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'penipu' muncul sebagai bagian frasa kiasan 'gudang penipu' yang merujuk secara umum ke para penipu di dalam aplikasi, bukan penyebutan spesifik pelaku dalam peristiwa."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

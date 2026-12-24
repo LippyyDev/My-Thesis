@@ -1,0 +1,52 @@
+{
+ "doc_id": "x:2094733931149222247",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 56,
+   "akhir": 87,
+   "teks": "nyuruh aku buat ngajuin spinjam",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di dalamnya pada tahap PILOT dan melintasi kata penghubung 'buat' karena diperlukan agar makna perintah pelaku tetap utuh."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 80,
+   "akhir": 87,
+   "teks": "spinjam",
+   "varian": "BAKU",
+   "kanonik": "SPinjam",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS di luar dua pola tumpukan T2 pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 109,
+   "akhir": 117,
+   "teks": "ngancem2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Tindakan intimidasi pelaku terhadap korban yang menolak permintaan, tetapi hanya terdiri dari satu kata tanpa rincian ancaman."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (MODUS) bukan pola yang diizinkan"
+ ]
+}

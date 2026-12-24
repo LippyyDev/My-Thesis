@@ -1,0 +1,158 @@
+{
+ "doc_id": "x:2019254152271196406",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 3,
+   "akhir": 17,
+   "teks": "SCAMMER SELLER",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek yang memenuhi peran pelaku; belum pasti apakah LNGSHOT di belakangnya ikut sebagai penjelas peran penjual."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 34,
+   "akhir": 40,
+   "teks": "Bbosil",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PELAKU",
+   "mulai": 49,
+   "akhir": 55,
+   "teks": "IdkXxr",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 71,
+   "akhir": 74,
+   "teks": "BCA",
+   "varian": "BAKU",
+   "kanonik": "BCA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PELAKU",
+   "mulai": 75,
+   "akhir": 85,
+   "teks": "2190897447",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 89,
+   "akhir": 101,
+   "teks": "RINA SIREGAR",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Diambil rentang terpendek nama pemilik rekening; tidak pasti apakah BU di belakangnya bagian nama rekening yang terpotong atau kata terpisah."
+  },
+  {
+   "id": "e7",
+   "tipe": "NOMINAL",
+   "mulai": 116,
+   "akhir": 120,
+   "teks": "50rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e8",
+   "tipe": "OBJEK",
+   "mulai": 131,
+   "akhir": 151,
+   "teks": "POB makestar lngshot",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e9",
+   "tipe": "MODUS",
+   "mulai": 166,
+   "akhir": 179,
+   "teks": "akunnya ilang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa berbentuk keadaan akun pelaku yang hilang, namun menggambarkan perbuatan inti pelaku yang menghilang setelah korban membayar DP."
+  },
+  {
+   "id": "e10",
+   "tipe": "PELAKU",
+   "mulai": 230,
+   "akhir": 237,
+   "teks": "scammer",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Muncul dalam daftar kata kunci pencarian setelah t. tanpa tanda tagar, sehingga meragukan apakah perlu ditandai sebagai PELAKU."
+  },
+  {
+   "id": "e11",
+   "tipe": "OBJEK",
+   "mulai": 238,
+   "akhir": 240,
+   "teks": "pc",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Singkatan photocard yang muncul dalam daftar kata kunci pencarian setelah t. tanpa tanda tagar, bukan dalam kalimat cerita transaksi."
+  },
+  {
+   "id": "e12",
+   "tipe": "OBJEK",
+   "mulai": 241,
+   "akhir": 250,
+   "teks": "photocard",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Muncul dalam daftar kata kunci pencarian setelah t. tanpa tanda tagar, dan tidak pasti apakah black cat di belakangnya penjelas jenis photocard atau kata kunci terpisah."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT",
+  "DI_LUAR_ATURAN"
+ ],
+ "catatan": "Nomor rekening dan nama pemilik rekening tampak belum disamarkan; selain itu terdapat daftar kata kunci pencarian setelah t. tanpa tanda tagar di akhir unggahan yang belum diatur eksplisit pada panduan.",
+ "peringatan_validator": []
+}

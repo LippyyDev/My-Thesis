@@ -1,0 +1,56 @@
+{
+ "doc_id": "playstore:7b09ef70-33f6-4a7d-bc52-2fce757ff156",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 67,
+   "akhir": 74,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 91,
+   "akhir": 108,
+   "teks": "akun saya di hack",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 120,
+   "akhir": 141,
+   "teks": "di minta untuk unlink",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Kata 'untuk' termasuk daftar penghenti A.2 namun dipertahankan agar permintaan 'unlink' tetap bermakna, sementara frasa 'di akun kredivo saya' dikeluarkan karena memuat PLATFORM."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 150,
+   "akhir": 157,
+   "teks": "kredivo",
+   "varian": "BAKU",
+   "kanonik": "Kredivo",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

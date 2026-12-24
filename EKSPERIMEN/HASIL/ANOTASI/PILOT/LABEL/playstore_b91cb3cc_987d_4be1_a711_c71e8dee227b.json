@@ -1,0 +1,100 @@
+{
+ "doc_id": "playstore:b91cb3cc-987d-4be1-a711-c71e8dee227b",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 13,
+   "akhir": 21,
+   "teks": "hp IP 13",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "NOMINAL",
+   "mulai": 87,
+   "akhir": 106,
+   "teks": "satu juta tigaratus",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 140,
+   "akhir": 142,
+   "teks": "WA",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 143,
+   "akhir": 187,
+   "teks": "minta tambahan bayaran lagi, sebayak 1000000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "NOMINAL",
+   "mulai": 180,
+   "akhir": 187,
+   "teks": "1000000",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e6",
+   "tipe": "PELAKU",
+   "mulai": 319,
+   "akhir": 330,
+   "teks": "penjualanya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e7",
+   "tipe": "MODUS",
+   "mulai": 336,
+   "akhir": 370,
+   "teks": "maksa buat dikirimin uanh tambahan",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Memuat kata penghubung 'buat' sebagai komplemen verba 'maksa'; pemotongan sebelum 'buat' menyisakan satu kata dan menghilangkan makna permintaan."
+  },
+  {
+   "id": "e8",
+   "tipe": "PLATFORM",
+   "mulai": 371,
+   "akhir": 378,
+   "teks": "akulaku",
+   "varian": "BAKU",
+   "kanonik": "Akulaku",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}
