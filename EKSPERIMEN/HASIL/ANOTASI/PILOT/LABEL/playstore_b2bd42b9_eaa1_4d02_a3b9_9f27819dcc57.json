@@ -1,0 +1,63 @@
+{
+ "doc_id": "playstore:b2bd42b9-eaa1-4d02-a3b9-9f27819dcc57",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 42,
+   "akhir": 53,
+   "teks": "vocer blibi",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa OBJEK memuat nama PLATFORM di luar dua pola T2 pada tahap PILOT, dan teks tidak menyebut secara eksplisit bahwa voucher tersebut dipesan atau dibeli penulis."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 48,
+   "akhir": 53,
+   "teks": "blibi",
+   "varian": "SALAH_KETIK",
+   "kanonik": "Blibli",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "PLATFORM berada di dalam rentang OBJEK di luar dua pola T2 pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 59,
+   "akhir": 63,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 69,
+   "akhir": 88,
+   "teks": "pembayaran otomatis",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut mekanisme pemindahan saldo, namun masih ragu apakah tergolong cara pelaku atau fitur tagihan aplikasi."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e2 (PLATFORM) di dalam e1 (OBJEK) bukan pola yang diizinkan"
+ ]
+}

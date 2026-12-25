@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:bff5b643-baf6-4386-9120-3a00d7bb0b6e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 63,
+   "akhir": 69,
+   "teks": "lazada",
+   "varian": "BAKU",
+   "kanonik": "Lazada",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,67 @@
+{
+ "doc_id": "x:1988976518006231232",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 26,
+   "akhir": 29,
+   "teks": "bri",
+   "varian": "BAKU",
+   "kanonik": "BRI",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 91,
+   "akhir": 97,
+   "teks": "penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 98,
+   "akhir": 126,
+   "teks": "bikin rekening ke semua bank",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa ini menyebut cara operasional pelaku menyiapkan rekening penampung, bukan tipu daya langsung kepada korban."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 145,
+   "akhir": 154,
+   "teks": "200-500rb",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "PLATFORM",
+   "mulai": 190,
+   "akhir": 193,
+   "teks": "bri",
+   "varian": "BAKU",
+   "kanonik": "BRI",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

@@ -1,0 +1,36 @@
+{
+ "doc_id": "x:2103628581587001649",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 3,
+   "akhir": 15,
+   "teks": "training day",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Teks hanya menyebut DP untuk training day tanpa menjelaskan apakah itu jasa atau barang yang dijual terpisah."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 31,
+   "akhir": 51,
+   "teks": "kaga direfund-refund",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Ragu apakah tidak dikembalikannya DP termasuk perbuatan inti penipuan atau hanya keluhan akibat pengembalian dana tertunda."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

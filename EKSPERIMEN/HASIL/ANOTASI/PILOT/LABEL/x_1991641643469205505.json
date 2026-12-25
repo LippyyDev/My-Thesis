@@ -1,0 +1,63 @@
+{
+ "doc_id": "x:1991641643469205505",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 51,
+   "akhir": 67,
+   "teks": "@kartika48olshop",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 68,
+   "akhir": 86,
+   "teks": "di hapus akun line",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Rentang MODUS memuat entitas PLATFORM di luar dua pola bertumpuk sehingga ditandai TUMPANG_LAIN pada tahap PILOT, dan batas akhir ragu apakah klausa 'setelah aku tf' perlu disertakan."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 82,
+   "akhir": 86,
+   "teks": "line",
+   "varian": "BAKU",
+   "kanonik": "LINE",
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas PLATFORM berada di dalam rentang MODUS di luar dua pola bertumpuk sehingga ditandai TUMPANG_LAIN pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "OBJEK",
+   "mulai": 126,
+   "akhir": 132,
+   "teks": "pc nct",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nama akun media sosial yang tampak belum disamarkan.",
+ "peringatan_validator": [
+  "V7: e3 (PLATFORM) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "doc_id": "x:1990496755096678872",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 66,
+   "akhir": 75,
+   "teks": "jasa joki",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Frasa ini menyebut jenis jasa yang dipesan sesuai definisi OBJEK, namun diikuti klausa pelaku penipu sehingga juga dapat dibaca sebagai PELAKU hipotetik."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 149,
+   "akhir": 166,
+   "teks": "+62 855-6881-4915",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 181,
+   "akhir": 187,
+   "teks": "twtnya",
+   "varian": "SINGKATAN",
+   "kanonik": "Twitter",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 222,
+   "akhir": 225,
+   "teks": "90k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 229,
+   "akhir": 240,
+   "teks": "ga di bales",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa pasif ini menggambarkan tindakan pelaku mengabaikan korban setelah pembayaran, tetapi agak umum tanpa menyebut transaksi di dalam rentangnya."
+  }
+ ],
+ "penanda_dokumen": [
+  "DATA_PRIBADI_TERLIHAT"
+ ],
+ "catatan": "Terdapat nomor telepon yang tampak belum disamarkan pada teks.",
+ "peringatan_validator": []
+}

@@ -1,0 +1,45 @@
+{
+ "doc_id": "playstore:97a6332a-6ea8-4bbf-abf0-0f0fe704b442",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 24,
+   "akhir": 28,
+   "teks": "dana",
+   "varian": "BAKU",
+   "kanonik": "DANA",
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Kata 'dana' pada frasa 'saldo dana saya' ambigu antara dompet digital DANA dan kata umum uang karena tidak ada petunjuk eksplisit lain di teks."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 56,
+   "akhir": 66,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 116,
+   "akhir": 126,
+   "teks": "buka lapak",
+   "varian": "SPASI",
+   "kanonik": "Bukalapak",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

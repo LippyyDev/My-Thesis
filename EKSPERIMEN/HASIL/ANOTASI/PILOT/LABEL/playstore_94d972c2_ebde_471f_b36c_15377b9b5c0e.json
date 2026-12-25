@@ -1,0 +1,58 @@
+{
+ "doc_id": "playstore:94d972c2-ebde-471f-b36c-15377b9b5c0e",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 9,
+   "akhir": 18,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 183,
+   "akhir": 197,
+   "teks": "penjual penipu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Batas awal ragu antara 'penjual penipu' dan 'akun penjual penipu' karena kata 'akun' mengawali frasa peran tanpa nama diri."
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 271,
+   "akhir": 280,
+   "teks": "toko Oren",
+   "varian": "LAINNYA",
+   "kanonik": "Shopee",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan julukan tak resmi untuk Shopee yang disebut sebagai kompetitor, bukan nama langsung atau pihak dalam peristiwa penipuan."
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 388,
+   "akhir": 397,
+   "teks": "Tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

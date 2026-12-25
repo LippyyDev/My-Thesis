@@ -1,0 +1,73 @@
+{
+ "doc_id": "playstore:22e8ecfd-1052-46b4-a870-5d9b11d72a0d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 94,
+   "akhir": 111,
+   "teks": "dpt hadiah dr app",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menyatakan iming-iming hadiah dari aplikasi, namun ditulis dari sudut penerima sehingga agak meragukan apakah termasuk MODUS."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 113,
+   "akhir": 134,
+   "teks": "suruh pilih hadiahnya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 147,
+   "akhir": 177,
+   "teks": "hadiah cma di kirim ga nyampe2",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyatakan pengiriman hadiah yang tidak pernah sampai seperti barang tidak dikirim, namun sebagian dapat dipandang sebagai akibat."
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 202,
+   "akhir": 230,
+   "teks": "hadiah gak dari toko manapun",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menjelaskan sifat fiktif hadiah sebagai inti tipuan, namun berbentuk temuan setelah pengecekan bukan tindakan langsung pelaku."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 390,
+   "akhir": 402,
+   "teks": "promo hadiah",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut bentuk iming-iming berupa promo hadiah, namun muncul sebagai rujukan umum pada kalimat keluhan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

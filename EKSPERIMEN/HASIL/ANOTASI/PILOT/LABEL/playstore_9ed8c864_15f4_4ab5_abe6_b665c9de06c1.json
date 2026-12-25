@@ -1,0 +1,80 @@
+{
+ "doc_id": "playstore:9ed8c864-15f4-4ab5-abe6-b665c9de06c1",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 28,
+   "akhir": 30,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Kata 'wa' dipakai sebagai kata kerja, namun merujuk saluran kontak WhatsApp."
+  },
+  {
+   "id": "e2",
+   "tipe": "PLATFORM",
+   "mulai": 38,
+   "akhir": 40,
+   "teks": "wa",
+   "varian": "SINGKATAN",
+   "kanonik": "WhatsApp",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "PLATFORM",
+   "mulai": 55,
+   "akhir": 64,
+   "teks": "Instagram",
+   "varian": "BAKU",
+   "kanonik": "Instagram",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "PLATFORM",
+   "mulai": 74,
+   "akhir": 83,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 123,
+   "akhir": 146,
+   "teks": "nyuruh saya beli barang",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_BATAS"
+   ],
+   "alasan": "Berhenti sebelum kata penghubung 'terus' sesuai aturan 3.4 butir 2, meski 'terus dibatalin' masih bagian perintah pelaku."
+  },
+  {
+   "id": "e6",
+   "tipe": "PLATFORM",
+   "mulai": 240,
+   "akhir": 249,
+   "teks": "tokopedia",
+   "varian": "BAKU",
+   "kanonik": "Tokopedia",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

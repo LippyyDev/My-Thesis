@@ -1,0 +1,21 @@
+{
+ "doc_id": "playstore:13fec26e-ee71-4fc9-a1ae-4131da51a69d",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 68,
+   "akhir": 79,
+   "teks": "buka dompet",
+   "varian": "SPASI",
+   "kanonik": "BukaDompet",
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

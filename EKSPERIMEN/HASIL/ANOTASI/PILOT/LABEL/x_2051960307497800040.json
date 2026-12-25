@@ -1,0 +1,76 @@
+{
+ "doc_id": "x:2051960307497800040",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "OBJEK",
+   "mulai": 36,
+   "akhir": 48,
+   "teks": "jaswar tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_TIPE"
+   ],
+   "alasan": "Frasa merujuk pada jasa war tiket yang dipesan (OBJEK), namun setelah kata ketipu dapat juga dibaca sebagai pihak penyedia jasa (PELAKU)."
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 84,
+   "akhir": 96,
+   "teks": "matiin reply",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Mematikan balasan merupakan perbuatan pelaku untuk menyembunyikan peringatan penipuan, namun dapat juga dipandang sekadar ciri mencurigakan."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 113,
+   "akhir": 118,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e4",
+   "tipe": "MODUS",
+   "mulai": 213,
+   "akhir": 242,
+   "teks": "tiket bareng temen aku/sepupu",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN",
+    "RAGU_BATAS"
+   ],
+   "alasan": "Dalih pelaku ini memuat entitas OBJEK di dalamnya pada tahap PILOT, dan kata penunjuk ini di awal kutipan dikeluarkan sesuai aturan tepi."
+  },
+  {
+   "id": "e5",
+   "tipe": "OBJEK",
+   "mulai": 213,
+   "akhir": 218,
+   "teks": "tiket",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS sehingga ditandai tumpang tindih pada tahap PILOT."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e5 (OBJEK) di dalam e4 (MODUS) bukan pola yang diizinkan"
+ ]
+}

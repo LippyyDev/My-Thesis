@@ -1,0 +1,84 @@
+{
+ "doc_id": "x:2084114026460758136",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PLATFORM",
+   "mulai": 32,
+   "akhir": 39,
+   "teks": "discord",
+   "varian": "BAKU",
+   "kanonik": "Discord",
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Discord disebut sebagai tempat diskusi cerita, bukan tempat kejadian penipuan atau saluran kontak pelaku."
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 581,
+   "akhir": 589,
+   "teks": "attacker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e3",
+   "tipe": "MODUS",
+   "mulai": 740,
+   "akhir": 763,
+   "teks": "smart kontrak berbahaya",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merupakan sarana tipuan seperti file APK, tetapi disebut sebagai kemungkinan penyebab setelah tindakan korban."
+  },
+  {
+   "id": "e4",
+   "tipe": "PELAKU",
+   "mulai": 1263,
+   "akhir": 1269,
+   "teks": "hacker",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Merujuk peran pelaku secara umum dalam pernyataan edukatif, bukan pelaku spesifik pada peristiwa."
+  },
+  {
+   "id": "e5",
+   "tipe": "MODUS",
+   "mulai": 1311,
+   "akhir": 1349,
+   "teks": "meng hack psikologi pengguna blokchain",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Menyebut perbuatan manipulasi pelaku secara umum dalam saran edukatif dan berdekatan dengan social engineering."
+  },
+  {
+   "id": "e6",
+   "tipe": "MODUS",
+   "mulai": 1358,
+   "akhir": 1376,
+   "teks": "social engineering",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

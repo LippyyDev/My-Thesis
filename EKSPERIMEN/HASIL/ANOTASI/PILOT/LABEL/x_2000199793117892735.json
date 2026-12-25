@@ -1,0 +1,34 @@
+{
+ "doc_id": "x:2000199793117892735",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "NOMINAL",
+   "mulai": 79,
+   "akhir": 83,
+   "teks": "200k",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "PELAKU",
+   "mulai": 112,
+   "akhir": 123,
+   "teks": "orang iseng",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Frasa menggunakan kata umum 'orang' dengan penjelas 'iseng' pada peristiwa hampir tertipu sehingga keberadaannya sebagai pelaku perlu dipastikan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

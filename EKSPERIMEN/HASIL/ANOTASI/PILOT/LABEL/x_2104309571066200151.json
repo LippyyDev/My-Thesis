@@ -1,0 +1,23 @@
+{
+ "doc_id": "x:2104309571066200151",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "MODUS",
+   "mulai": 94,
+   "akhir": 106,
+   "teks": "ngasih proof",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "RAGU_ADA"
+   ],
+   "alasan": "Perbuatan pelaku memberikan bukti untuk meyakinkan penulis dapat dianggap cara memperdaya, namun tidak secara eksplisit menyebut bukti palsu atau inti transaksi penipuan."
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": []
+}

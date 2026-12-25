@@ -1,0 +1,60 @@
+{
+ "doc_id": "x:1972952240630780382",
+ "versi_panduan": "v0.5",
+ "tahap": "PILOT",
+ "entitas": [
+  {
+   "id": "e1",
+   "tipe": "PELAKU",
+   "mulai": 20,
+   "akhir": 38,
+   "teks": "Anak di Bawah Umur",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  },
+  {
+   "id": "e2",
+   "tipe": "MODUS",
+   "mulai": 40,
+   "akhir": 74,
+   "teks": "Paket HP Rp4,6 Juta Diklaim Kosong",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Rentang MODUS memuat entitas OBJEK di dalamnya sehingga ditandai tanpa pemotongan pada tahap PILOT."
+  },
+  {
+   "id": "e3",
+   "tipe": "OBJEK",
+   "mulai": 46,
+   "akhir": 48,
+   "teks": "HP",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [
+    "TUMPANG_LAIN"
+   ],
+   "alasan": "Entitas OBJEK berada di dalam rentang MODUS pada tahap PILOT."
+  },
+  {
+   "id": "e4",
+   "tipe": "NOMINAL",
+   "mulai": 49,
+   "akhir": 59,
+   "teks": "Rp4,6 Juta",
+   "varian": null,
+   "kanonik": null,
+   "penanda": [],
+   "alasan": null
+  }
+ ],
+ "penanda_dokumen": [],
+ "catatan": null,
+ "peringatan_validator": [
+  "V7: e3 (OBJEK) di dalam e2 (MODUS) bukan pola yang diizinkan"
+ ]
+}
