@@ -36,9 +36,9 @@ def _tepi_sah(teks):
     if teks != teks.strip():
         return False
     awal, akhir = teks[0], teks[-1]
-    awal_ok = _alnum(awal) or awal in "@$+#["
+    awal_ok = _alnum(awal) or awal in "@$¥€£+#["
     # Titik di akhir hanya sah sebagai bagian singkatan bertitik (misalnya "a.n.").
-    akhir_ok = _alnum(akhir) or akhir == "]" or (akhir == "." and re.search(r"(^|\W)\w\.\w\.$", teks) is not None)
+    akhir_ok = _alnum(akhir) or akhir in "]_" or (akhir == "." and re.search(r"(^|\W)\w\.\w\.$", teks) is not None)
     return awal_ok and akhir_ok
 
 
