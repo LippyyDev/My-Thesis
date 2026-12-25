@@ -1,0 +1,15 @@
+{
+ "waktu": "2026-12-25T19:17:17",
+ "berkas": "PILOT_LABEL_V0_5.jsonl",
+ "versi_panduan": "v0.5",
+ "jumlah_lolos": 997,
+ "jumlah_gagal_final": 3,
+ "jumlah_belum_diproses": 0,
+ "sha256_berkas": "1fc745d02dcaebcc778eaa463882f7cd537fb0ea2b3eaf7f7ae3b5614fe6560a",
+ "gagal_final": [
+  "x:2068918369164894473",
+  "x:2070488568972325207",
+  "x:1948000527306080658"
+ ],
+ "belum_diproses": []
+}
