@@ -1,0 +1,26 @@
+{
+  "versi_skrip": "3.0",
+  "waktu": "2026-12-25T19:54:24",
+  "jumlah_entri_daftar": 77,
+  "sha256_sebelum": {
+    "PLAYSTORE": "ba1bc9aa8bbb102a2405495f0451bbba722202dc83338c95a96c76be48c6a7d6",
+    "X": "de23b9f4d9729d5c7c57ae2a51f5e63a0494f043a6c8d1d78b73b040a131b392"
+  },
+  "sha256_sesudah": {
+    "PLAYSTORE": "b772c9cdd8501abcec328f76cdbdc58b3e78ce35a5dabd64f14c239a38209e5a",
+    "X": "bd8c663a2fc87ab2783bdf506e1c7b3bacfd4d17152df2f499a4b81412d99041"
+  },
+  "sumber": {
+    "PLAYSTORE": {
+      "dokumen_berubah": 11,
+      "penggantian": 12
+    },
+    "X": {
+      "dokumen_berubah": 50,
+      "penggantian": 76
+    }
+  },
+  "salinan_teks_berubah": 31,
+  "berkas_label_berubah": 51,
+  "entitas_teks_berubah": 71
+}
