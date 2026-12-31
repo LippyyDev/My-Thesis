@@ -203,3 +203,16 @@ Penelitian ini diharapkan memberikan manfaat sebagai berikut:
 
 1. Manfaat teoretis: penelitian ini memberikan hasil pengujian atas gabungan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer pada teks informal berbahasa Indonesia, termasuk sumbangan CharCNN dan Leksikon Toleran terhadap F1. Hasil tersebut dapat menjadi rujukan bagi penelitian NER bahasa Indonesia yang menangani kata tidak baku dan entitas bertumpuk.
 2. Manfaat praktis: model dan *dataset* yang dihasilkan dapat dipakai untuk mengubah keluhan penipuan online menjadi data terstruktur yang memuat pelaku, nominal, platform, modus, dan objek penipuan. Data tersebut dapat membantu pihak yang menangani pengaduan untuk memetakan modus penipuan dan platform yang sering dicatut.
+
+## 1.7 Batasan Penelitian
+
+Agar penelitian ini lebih terarah, ditetapkan batasan sebagai berikut:
+
+1. Sumber data dibatasi pada tiga platform, yaitu ulasan aplikasi di Google Play Store, unggahan di X, dan unggahan di Facebook yang dapat diakses oleh publik.
+2. Data yang diolah hanya berupa teks berbahasa Indonesia. Gambar, tangkapan layar, video, dan teks yang seluruhnya ditulis dalam bahasa daerah atau bahasa asing tidak disertakan.
+3. Teks yang dipakai adalah keluhan penipuan online sebagaimana ditulis oleh penggunanya. Penelitian ini tidak memeriksa kebenaran isi keluhan dan tidak menetapkan pihak yang disebut di dalamnya sebagai pelaku penipuan.
+4. Entitas yang diekstrak dibatasi pada lima tipe, yaitu PELAKU, NOMINAL, PLATFORM, MODUS, dan OBJEK, tanpa mengekstrak hubungan antarentitas.
+5. Entitas bertumpuk dibatasi pada dua pola, yaitu PLATFORM di dalam PELAKU dan NOMINAL di dalam MODUS.
+6. Pelabelan awal dibantu oleh model kecerdasan buatan. Seluruh data uji diperiksa oleh manusia, sedangkan data latih hanya diperiksa pada sampel acak.
+7. Leksikon Toleran hanya memuat nama platform dan lembaga keuangan dari sumber eksternal. Isinya tidak diperbarui selama penelitian, sehingga nama baru yang muncul setelahnya tidak tercakup.
+8. Evaluasi dibatasi pada kinerja ekstraksi entitas dengan F1 pada pencocokan ketat (*strict span*), dan tidak mencakup pembuatan aplikasi maupun sistem deteksi penipuan.
