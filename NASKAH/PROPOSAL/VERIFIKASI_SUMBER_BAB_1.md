@@ -1,0 +1,45 @@
+# Verifikasi Sumber Bab 1 (Latar Belakang)
+
+**Tanggal**: 31 Desember 2026. Berkas kerja, tidak ikut dikumpulkan.
+
+Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago (datanya berasal dari Scopus) dan menilai terbitannya, bukan artikelnya. Baris **CEK** wajib dicari judulnya di Scopus lewat akses Unhas sebelum proposal dikumpulkan.
+
+| No | Sumber | Metadata | Scopus | Klaim yang dipakai dan dasar pemeriksaannya |
+|---|---|---|---|---|
+| 1 | Seow et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | Definisi NER; dibaca dari sebagian naskah penuh |
+| 2 | Li et al. (2022) | Crossref | **CEK** | Teks informal lebih sulit; 17% entitas GENIA bertumpuk (Li et al. mengutip Katiyar & Cardie); cuplikan arXiv |
+| 3 | Wintaka et al. (2019) | Crossref | SOTA_V3 | F1 formal 86,13 dan informal 81,17; abstrak, naskah penuh belum terbaca |
+| 4 | Arifman et al. (2026) | Halaman MDPI | SCImago, 21 Okt | Rp309,5 miliar, Rp83,6 miliar, 27,01% (mengutip OJK); bahasa informal dan slang |
+| 5 | Koning et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 11,8% dari 608 kejadian; abstrak. Bukan data Indonesia |
+| 6 | Niman et al. (2023) | Crossref | **CEK** | Laporan korban sering diabaikan; abstrak, berupa pernyataan latar, bukan hasil ukur |
+| 7 | Schraagen et al. (2017) | Dokumen SOTA_V3 | SOTA_V3 | NER pada aduan pidana daring; inisial penulis perlu dicocokkan ke halaman artikel |
+| 8 | Salsabila et al. (2018) | Crossref | **CEK** | Leksikon kata tidak baku |
+| 9 | Dave & Chowanda (2024) | Crossref | SCImago, 21 Okt | F1 0,73; turun 0,04 setelah 552 kalimat; NER domain khusus minim |
+| 10 | Yulianti et al. (2024) | Crossref | SCImago, 21 Okt | F1 0,9295 (XLM-R *large*). Terbitan 2024 masuk Scopus, tetapi cakupannya dihentikan pada 2025 |
+| 11 | Zainuddin et al. (2025) | Crossref | SCImago, 21 Okt | F1 85,11; abstrak |
+| 12 | Budi & Suryono (2023) | Crossref | SOTA_V3 | Domain penipuan tidak tercakup; data tinjauan hanya sampai 2021 |
+| 13 | Plank et al. (2020) | Crossref | **CEK** | Entitas bertumpuk dan normalisasi leksikal bahasa Denmark |
+| 14 | Zhang et al. (2024) | Crossref | SCImago, 21 Okt | Struktur MGBERT-Pointer, empat *dataset* Mandarin, redundansi |
+| 15 | Zhang et al. (2025) | Crossref | SCImago (Q3, 2023; terdaftar lagi 2025) | RoBERTa, fusi karakter dan kata, EGP, teks medis Mandarin; abstrak |
+| 16 | Koto et al. (2021) | Crossref | **CEK** | F1 NER *tweet* informal 85,4 dan 86,9; tabel di repositori resmi |
+| 17 | Zheng et al. (2024) | Crossref | SCImago, 21 Okt | CharCNN di atas DistilBioBERT |
+| 18 | Cohen & Sarawagi (2004) | Crossref | **CEK** | Kemiripan *string* dengan kamus pada NER; dari RENCANA rev8.6 |
+| 19 | Liu et al. (2024) | Crossref | SCImago, 21 Okt | Konflik kata leksikon; dari SOTA_V3 |
+
+"SCImago, 21 Okt" dan "SOTA_V3" berarti status diambil dari pemeriksaan sebelumnya di dokumen proyek, tidak diulang hari ini.
+
+## Angka prapenelitian
+
+Semua angka berasal dari RENCANA_SINGKAT_TESIS.md rev8.6 (Bagian 3 dan Lampiran A) dan berlaku untuk **kandidat** keluhan penipuan. Ketepatan kandidat belum diukur, sehingga angkanya belum final.
+
+## Sumber proposal lama yang tidak dipakai
+
+| Sumber | Alasan |
+|---|---|
+| APJII (2024), Pusiknas Polri (2025), Kemenkominfo (2024), Kurnia et al. (2022) | Laporan lembaga atau berita, bukan terbitan Scopus |
+| Su et al. (2022), GlobalPointer | *Preprint* arXiv. Tetap perlu dikutip di Kajian Teori sebagai sumber asli metode |
+| Klaim OOV, LC-Gate, 28,6% entitas tumpang tindih | Sudah gugur atau diganti di RENCANA rev8.6 |
+
+## Koreksi yang disarankan untuk RENCANA_SINGKAT_TESIS.md
+
+Bagian 4.5 menulis Zhang et al. (2025, *Informatica*) sebagai "RoBERTa + fusi karakter-kata + kamus + EGP". Menurut abstraknya, kamus medis dipakai untuk augmentasi data lewat *remote supervision*, bukan sebagai fitur di dalam model.
