@@ -25,3 +25,11 @@ Entitas bertumpuk ditangani oleh bagian dekoder, karena dekoder CRF dengan skema
 Keempat komponen tersebut digabungkan ke dalam satu model yang dilatih bersama. Keluaran CharCNN dan Leksikon Toleran ditambahkan ke representasi IndoBERTweet di antara lapisan pertama dan kedua, mengikuti posisi adaptor pada MGBERT-Pointer (Zhang et al., 2024). Lapisan berikutnya membaca ulang representasi itu bersama konteks kalimat, lalu Efficient GlobalPointer menentukan batas dan tipe entitasnya. Setiap komponen sudah dikenal dalam literatur, sehingga yang diuji oleh penelitian ini adalah gabungannya pada teks informal berbahasa Indonesia. Gabungan ini diduga meningkatkan F1 dibandingkan IndoBERTweet dengan Efficient GlobalPointer saja. Dugaan tersebut akan diuji melalui ablasi, dan hasilnya akan dilaporkan apa adanya termasuk jika ada komponen yang tidak meningkatkan F1.
 
 Pengujian itu memerlukan data berlabel dari domain yang sama. Karena *dataset* NER untuk keluhan penipuan online berbahasa Indonesia belum ditemukan, penelitian ini juga menyusun *dataset* dengan lima tipe entitas, yaitu PELAKU, NOMINAL, PLATFORM, MODUS, dan OBJEK, sebagai sarana untuk menguji arsitektur yang diusulkan. Berdasarkan uraian tersebut, maka penelitian ini mengangkat judul "Ekstraksi Informasi pada Teks Keluhan Penipuan Online Menggunakan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer". Hasilnya diharapkan dapat membantu mengubah keluhan yang tersebar menjadi data terstruktur untuk memetakan modus penipuan dan platform yang sering dicatut.
+
+## 1.3 Rumusan Masalah
+
+Bagaimana meningkatkan akurasi ekstraksi entitas pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk, sedangkan arsitektur yang ada baru menangani sebagian dari karakteristik tersebut?
+
+## 1.5 Tujuan Penelitian
+
+Penelitian ini bertujuan untuk merancang dan mengevaluasi arsitektur ekstraksi entitas yang menggabungkan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer dalam satu model untuk meningkatkan akurasi pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk.
