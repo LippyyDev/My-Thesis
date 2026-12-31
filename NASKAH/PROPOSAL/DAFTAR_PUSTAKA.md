@@ -14,8 +14,6 @@ Dave, E., & Chowanda, A. (2024). IPerFEX-2023: Indonesian personal financial ent
 
 Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. In *Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (Vol. 1, pp. 4171–4186). https://doi.org/10.18653/v1/N19-1423
 
-Guo, T., & Zhang, Z. (2024). LB-BMBC: MHBiaffine-CNN to capture span scores with BERT injected with lexical information for Chinese NER. *International Journal of Computational Intelligence Systems*, *17*(1), 144. https://doi.org/10.1007/s44196-024-00521-9
-
 Koning, L., Junger, M., & Veldkamp, B. (2025). Reporting fraud victimization to the police: Factors that affect whether victims report. *Psychology, Crime & Law*, *32*(9), 1269–1297. https://doi.org/10.1080/1068316X.2025.2468347
 
 Koto, F., Lau, J. H., & Baldwin, T. (2021). IndoBERTweet: A pretrained language model for Indonesian Twitter with effective domain-specific vocabulary initialization. In *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing* (pp. 10660–10668). https://doi.org/10.18653/v1/2021.emnlp-main.833
