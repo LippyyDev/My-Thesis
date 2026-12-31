@@ -108,13 +108,21 @@ Data penelitian ini berupa teks keluhan penipuan online dari tiga sumber yang te
 
 ### 2.5.1 Gambaran Umum Arsitektur
 
-Pada arsitektur yang diusulkan (Gambar 2.2), teks keluhan lebih dahulu dipecah menjadi *subword* dan diproses oleh lapisan pertama IndoBERTweet. Keluaran dari lapisan ini kemudian diperkaya dengan informasi dari CharCNN dan Leksikon Toleran, lalu diteruskan ke lapisan kedua sampai kedua belas. Setelah itu, Efficient GlobalPointer memberikan skor untuk setiap *span* dan mengeluarkan entitas beserta tipenya.
+Sistem pada penelitian ini terdiri atas tiga fase yang ditunjukkan pada Gambar 2.2, yaitu persiapan data, pelatihan dan validasi, serta pengujian. Fase persiapan data mengikuti tahapan pada Bagian 2.3.2 sampai 2.3.6 dan menghasilkan data latih, data validasi, dan data uji yang sudah diberi label. Pada fase pelatihan dan validasi, setiap model dilatih dengan data latih, kemudian dinilai dengan data validasi. Jika pengaturan terbaik belum diperoleh, pengaturan model tersebut disetel dan pelatihannya diulang, sedangkan model dengan pengaturan terbaik akan dikunci.
 
-![](GAMBAR/GAMBAR_2_2_ARSITEKTUR_USULAN.png)
+Fase pengujian memakai model yang sudah dikunci untuk mengekstraksi entitas dari data uji, lalu hasilnya dinilai dengan F1 dan dipakai untuk menguji hipotesis. Hasil pada fase ini tidak dipakai lagi untuk memperbaiki model, sehingga data uji tetap dapat menunjukkan kemampuan model pada teks yang belum pernah dipakai dalam pelatihan maupun penyetelan.
 
-**Gambar 2.2 Arsitektur Model yang Diusulkan**
+![](GAMBAR/GAMBAR_2_2_ALUR_SISTEM.png)
+
+**Gambar 2.2 Alur Sistem Penelitian**
 
 ### 2.5.2 Perancangan Model
+
+Arsitektur model yang diusulkan ditunjukkan pada Gambar 2.3 dengan satu kalimat contoh yang diikuti dari masukan sampai keluaran. Teks keluhan lebih dahulu dipecah menjadi *subword* dan diproses oleh lapisan pertama IndoBERTweet. Keluaran dari lapisan ini kemudian diperkaya dengan informasi dari CharCNN dan Leksikon Toleran, lalu diteruskan ke lapisan kedua sampai kedua belas. Setelah itu, Efficient GlobalPointer memberikan skor untuk setiap *span* dan mengeluarkan entitas beserta tipenya.
+
+![](GAMBAR/GAMBAR_2_3_ARSITEKTUR_USULAN.png)
+
+**Gambar 2.3 Arsitektur Model yang Diusulkan**
 
 **Masukan.** Teks yang melebihi panjang masukan *encoder* dipotong menjadi beberapa jendela yang saling tumpang tindih, kemudian posisi entitas dari setiap jendela dikembalikan ke posisi pada teks asli dan entitas yang sama digabungkan. Ukuran jendela tersebut akan ditetapkan pada data validasi dan dibuat sama untuk semua model.
 
