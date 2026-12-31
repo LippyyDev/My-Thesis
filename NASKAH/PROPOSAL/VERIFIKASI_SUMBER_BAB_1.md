@@ -13,7 +13,7 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 5 | Koning et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 11,8% dari 608 kejadian; abstrak. Bukan data Indonesia |
 | 6 | Niman et al. (2023) | Crossref | **CEK** | Laporan korban sering diabaikan; abstrak, berupa pernyataan latar, bukan hasil ukur |
 | 7 | Schraagen et al. (2017) | Dokumen SOTA_V3 | SOTA_V3 | NER pada aduan pidana daring; inisial penulis perlu dicocokkan ke halaman artikel |
-| 8 | Salsabila et al. (2018) | Crossref | **CEK** | Leksikon kata tidak baku |
+| 8 | Cheng et al. (2026) | Crossref | **CEK** | 54.763 ulasan, 33,2%, 55,0%; naskah penuh. Topiknya aplikasi *red packet*, mayoritas pasar Tiongkok, bukan Indonesia |
 | 9 | Dave & Chowanda (2024) | Crossref | SCImago, 21 Okt | F1 0,73; turun 0,04 setelah 552 kalimat; NER domain khusus minim |
 | 10 | Yulianti et al. (2024) | Crossref | SCImago, 21 Okt | F1 0,9295 (XLM-R *large*). Terbitan 2024 masuk Scopus, tetapi cakupannya dihentikan pada 2025 |
 | 11 | Zainuddin et al. (2025) | Crossref | SCImago, 21 Okt | F1 85,11; abstrak |
@@ -34,12 +34,15 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 26 | Wilie et al. (2020) | Crossref | **CEK** | Indo4B, ukuran IndoBERT, rata-rata pelabelan urutan; naskah penuh arXiv |
 | 27 | Yang et al. (2016) | Halaman ACL Anthology | **CEK** | F1 64,67 menjadi 69,38; naskah penuh |
 | 28 | Yu et al. (2020) | Crossref | **CEK** | *Biaffine*, delapan korpus, kenaikan sampai 2,2 poin; abstrak |
+| 29 | Kurniawan & Louvan (2018) | Crossref | **CEK** | Kenaikan sekitar 4 dan 15 poin F1; naskah penuh arXiv. Fitur karakternya LSTM |
+| 30 | Loukas et al. (2022) | Crossref | **CEK** | F1 75,1, 77,3, dan 79,4; naskah penuh arXiv |
+| 31 | Wibowo et al. (2021) | Crossref | **CEK** | OOV 14,6% dan 1,5%; 204 dari 2.036 pasangan (157 + 26 + 21); naskah penuh |
 
 "SCImago, 21 Okt" dan "SOTA_V3" berarti status diambil dari pemeriksaan sebelumnya di dokumen proyek, tidak diulang hari ini.
 
-## Angka prapenelitian
+## Angka dari data hasil *scraping*
 
-Semua angka berasal dari RENCANA_SINGKAT_TESIS.md rev8.6 (Bagian 3 dan Lampiran A) dan berlaku untuk **kandidat** keluhan penipuan. Ketepatan kandidat belum diukur, sehingga angkanya belum final.
+Keputusan penulis, 31 Desember 2026: Bab 1 tidak memakai angka dari data hasil *scraping* karena prapenelitian baru dimulai. Semua angka di Bab 1 berasal dari penelitian terkait, kecuali nilai pada Tabel 1.3 dan jumlah parameter di Bagian 1.2.6 yang dihitung langsung dari rumusnya.
 
 ## Sumber proposal lama yang tidak dipakai
 
@@ -64,10 +67,10 @@ Bagian 3.3 dan 11 memakai F1 informal 85,4 untuk IndoBERTweet. Angka itu milik v
 | IndoBERT konsisten mengungguli mBERT dan XLM-R | Dikoreksi | Rata-rata pelabelan urutan: IndoBERT 77,47; mBERT 76,36; XLM-R 79,76 |
 | Indo4B hanya Wikipedia dan berita formal | Dikoreksi | Indo4B juga memuat data Twitter |
 | Kosakata IndoBERT 32.000 token | Dihapus | Makalahnya menyebut 30.522 |
-| Tabel OOV | Dihapus | *kena tipu* dan *dp kabur* tidak terpecah di tabel itu sendiri; prapenelitian juga tidak mendukung OOV |
+| Tabel OOV | Dihapus | *kena tipu* dan *dp kabur* tidak terpecah di tabel itu sendiri |
 | *kena tipu* sebagai MODUS pada Gambar 1.1 | Gambar diganti | Bertentangan dengan panduan anotasi |
 | LC-Gate dan GRU | Dihapus | Sudah tidak dipakai |
-| 28,6% entitas tumpang tindih | Dihapus | Digantikan pilot anotasi ganda |
+| 28,6% entitas tumpang tindih | Dihapus | Berasal dari data hasil *scraping* |
 | *Loss* BCE dengan *negative sampling* | Diganti Persamaan (1.7) | Tidak sesuai makalah GlobalPointer dan MGBERT-Pointer |
 | Rumus F1 *macro* berlabel F1 *micro* | Dikoreksi | Salah tulis |
 | GlobalPointer mengungguli *biaffine* dan CRF (68,10; 54,72) | Tidak dipakai | Satu korpus, hiperparameter dipilih pada data uji |
