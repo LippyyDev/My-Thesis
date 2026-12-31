@@ -8,7 +8,7 @@ Keluhan penipuan online termasuk teks informal yang isinya penting untuk diolah.
 
 Salah satu tempat pengguna menuliskan keluhan tersebut adalah ulasan aplikasi. Cheng et al. (2026) meneliti 54.763 ulasan tentang hadiah uang (*red packet*) pada aplikasi di Google Play dan tiga toko aplikasi Tiongkok, lalu 33,2% di antaranya digolongkan oleh model mereka sebagai keluhan penipuan. Pengguna menceritakan bentuk penipuan yang dialaminya, seperti hadiah yang tidak pernah diberikan dan uang yang sulit dicairkan. Data tersebut tidak dikhususkan untuk Indonesia, sehingga hanya dipakai untuk menunjukkan bahwa ulasan aplikasi dapat memuat pengalaman penipuan. Teks semacam ini ditulis bebas di luar jalur pelaporan, sehingga berbeda dari aduan pidana daring berbahasa Belanda yang diteliti oleh Schraagen et al. (2017). Informasi tentang pelaku, nominal, platform, modus, dan objek penipuan karena itu tersebar di dalam narasi dan sulit untuk dikumpulkan secara manual dalam jumlah besar.
 
-Cara pengguna menuliskan keluhan menimbulkan masalah tersendiri bagi model NER. Arifman et al. (2026) mencatat bahwa pengguna media sosial di Indonesia membahas kejahatan siber dengan bahasa informal dan slang tanpa istilah yang terstruktur. Pada Twitter berbahasa Indonesia, Wibowo et al. (2021) menemukan 14,6% kata yang berada di luar kosakata, jauh di atas berita Kompas yang hanya 1,5%. Bentuk tidak baku itu antara lain berasal dari penghilangan vokal (*jgn*) dan pemendekan kata (*inet*). Nama entitas pun ikut ditulis dengan kata tidak baku (Kurniawan & Louvan, 2018), dan pada keluhan penipuan hal serupa dapat terjadi pada nama platform (*buka lapak*, *tokped*, *shoppe*).
+Cara pengguna menuliskan keluhan menimbulkan masalah tersendiri bagi model NER. Arifman et al. (2026) mencatat bahwa pengguna media sosial di Indonesia membahas kejahatan siber dengan bahasa informal dan slang tanpa istilah yang terstruktur. Pada Twitter berbahasa Indonesia, Wibowo et al. (2021) menemukan 14,6% kata yang berada di luar kosakata, jauh di atas berita Kompas yang hanya 1,5%. Bentuk tidak baku itu antara lain berasal dari penghilangan vokal (*jgn*) dan pemendekan kata (*inet*). Nama entitas pun ikut ditulis dengan kata tidak baku (Kurniawan & Louvan, 2018), dan pada keluhan penipuan bentuk semacam itu muncul pada nama platform (*buka lapak*, *tokped*, *shoppe*).
 
 Dua karakteristik lainnya berkaitan dengan angka dan susunan entitas. Pada diskusi keuangan berbahasa Indonesia, Dave & Chowanda (2024) menemukan nominal yang ditulis dengan banyak format (*5 juta*, *Rp8.750.000*, *2 M*), sehingga pola rupiah baku tidak cukup untuk mengenalinya. Entitas juga dapat bertumpuk, yaitu satu entitas berada di dalam entitas lain. Pada frasa *tf dulu 100k*, misalnya, *100k* adalah NOMINAL yang sekaligus menjadi bagian dari MODUS, sedangkan pelabelan per token hanya dapat memberikan satu label untuk kata tersebut. Berdasarkan uraian tersebut, penelitian ini memusatkan pengujian pada empat karakteristik, yaitu kata tidak baku, variasi penulisan nama, nominal tidak baku, dan entitas bertumpuk.
 
@@ -16,11 +16,11 @@ Penelitian NER bahasa Indonesia sudah menjangkau beberapa domain. Dave & Chowand
 
 Di luar bahasa Indonesia, sebagian dari empat karakteristik tersebut sudah ditangani oleh arsitektur yang berbeda-beda. Plank et al. (2020) mengerjakan entitas bertumpuk pada teks berita dan media sosial berbahasa Denmark, tetapi kata tidak baku ditangani lewat normalisasi leksikal sebagai tahap yang terpisah dari model. Pada media sosial berbahasa Sinhala, Priyadarshana & Ranathunga (2022) mengembangkan HelaNER 2.0 dengan fitur karakter untuk mengenali batas entitas, tetapi penulisan nominal tidak dilaporkan. L. Zhang et al. (2024) mengusulkan MGBERT-Pointer yang menyisipkan adaptor karakter, entitas, dan leksikon ke dalam BERT dengan Efficient GlobalPointer sebagai dekoder. Model ini baru dievaluasi pada empat *dataset* bahasa Mandarin, dan penulisnya mengakui bahwa informasi yang disisipkan masih memuat redundansi. X. Zhang et al. (2025) juga memakai Efficient GlobalPointer bersama gabungan fitur karakter dan kata, tetapi pada teks medis berbahasa Mandarin. Sejauh penelusuran literatur yang telah dilakukan, belum ditemukan satu arsitektur yang dievaluasi pada keempat karakteristik tersebut sekaligus.
 
-Berdasarkan celah tersebut, penelitian ini menggabungkan empat komponen yang masing-masing ditujukan untuk karakteristik yang berbeda. IndoBERTweet dipakai sebagai calon *encoder* karena dilatih lanjut dengan teks Twitter berbahasa Indonesia (Koto et al., 2021), dan akan dibandingkan dengan IndoBERT. CharCNN membaca susunan huruf di dalam kata, sehingga bentuk seperti *shoppe* dan *2jt* diharapkan tetap dapat dikenali. Leksikon Toleran mencocokkan nama berdasarkan kemiripan huruf, dengan prinsip yang sudah dipakai pada NER oleh Cohen & Sarawagi (2004), supaya *buka lapak* tetap terhubung dengan *bukalapak*. Efficient GlobalPointer menilai setiap potongan teks sebagai kandidat entitas, sehingga dua entitas yang bertumpuk dapat dikeluarkan sekaligus (L. Zhang et al., 2024).
+Berdasarkan celah tersebut, penelitian ini menggabungkan empat komponen yang masing-masing ditujukan untuk karakteristik yang berbeda. IndoBERTweet dipakai sebagai *encoder* karena dilatih lanjut dengan teks Twitter berbahasa Indonesia (Koto et al., 2021), dengan IndoBERT sebagai pembandingnya. CharCNN membaca susunan huruf di dalam kata, termasuk pada bentuk tidak baku seperti *shoppe* dan *2jt*. Leksikon Toleran mencocokkan nama berdasarkan kemiripan huruf, dengan prinsip yang sudah dipakai pada NER oleh Cohen & Sarawagi (2004), supaya *buka lapak* tetap terhubung dengan *bukalapak*. Efficient GlobalPointer menilai setiap potongan teks sebagai kandidat entitas, sehingga dua entitas yang bertumpuk dapat dikeluarkan sekaligus (L. Zhang et al., 2024).
 
-Setiap komponen tersebut sudah dikenal dalam literatur, sehingga yang diuji oleh penelitian ini adalah gabungannya dalam satu model pada teks informal berbahasa Indonesia. Gabungan ini diduga meningkatkan F1 dibandingkan IndoBERTweet dengan Efficient GlobalPointer saja. Dugaan itu akan diuji melalui ablasi, dan hasilnya akan dilaporkan apa adanya termasuk jika ada komponen yang tidak meningkatkan F1. Karena *dataset* NER untuk keluhan penipuan online berbahasa Indonesia belum ditemukan, penelitian ini juga menyusun *dataset* dengan lima tipe entitas, yaitu PELAKU, NOMINAL, PLATFORM, MODUS, dan OBJEK.
+Setiap komponen tersebut sudah dikenal dalam literatur, sehingga yang diuji oleh penelitian ini adalah gabungannya dalam satu model pada teks informal berbahasa Indonesia. Gabungan ini diduga meningkatkan F1 dibandingkan IndoBERTweet dengan Efficient GlobalPointer saja. Dugaan tersebut diuji melalui ablasi, dan hasil dari setiap komponen dilaporkan apa adanya. Karena *dataset* NER untuk keluhan penipuan online berbahasa Indonesia belum ditemukan, penelitian ini juga menyusun *dataset* dengan lima tipe entitas, yaitu PELAKU, NOMINAL, PLATFORM, MODUS, dan OBJEK.
 
-Berdasarkan uraian tersebut, maka penelitian ini mengangkat judul "Ekstraksi Informasi pada Teks Keluhan Penipuan Online Menggunakan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer". Hasilnya diharapkan dapat membantu mengubah keluhan yang tersebar menjadi data terstruktur untuk memetakan modus penipuan dan platform yang sering dicatut.
+Berdasarkan uraian tersebut, maka penelitian ini mengangkat judul "Ekstraksi Informasi pada Teks Keluhan Penipuan Online Menggunakan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer". Model yang dihasilkan ditujukan untuk mengubah keluhan yang tersebar menjadi data terstruktur untuk memetakan modus penipuan dan platform yang sering dicatut.
 
 ## 1.2 Kajian Teori
 
@@ -50,7 +50,7 @@ Entitas bertumpuk (*nested entity*) adalah entitas yang berada di dalam entitas 
 
 **Gambar 1.1 Contoh Entitas Bertumpuk dan Pelabelan BIO**
 
-Pada Gambar 1.1, token *Shopee* termasuk PLATFORM dan juga bagian dari PELAKU, sedangkan skema BIO hanya menyediakan satu label untuk token itu sehingga salah satu entitasnya harus dihilangkan. Penelitian ini memakai penilaian *span*, karena setiap *span* dinilai sendiri sehingga dua entitas yang bertumpuk dapat dikeluarkan bersama. Tingkat kemunculan entitas bertumpuk pada keluhan penipuan sendiri belum diketahui karena *dataset* berlabelnya belum tersedia.
+Pada Gambar 1.1, token *Shopee* termasuk PLATFORM dan juga bagian dari PELAKU, sedangkan skema BIO hanya menyediakan satu label untuk token itu sehingga salah satu entitasnya harus dihilangkan. Penelitian ini memakai penilaian *span*, karena setiap *span* dinilai sendiri sehingga dua entitas yang bertumpuk dapat dikeluarkan bersama. Tingkat kemunculan entitas bertumpuk pada keluhan penipuan akan dihitung dari *dataset* yang disusun pada penelitian ini.
 
 ### 1.2.3 Model Bahasa Pralatih untuk Bahasa Indonesia
 
@@ -58,13 +58,13 @@ Pada Gambar 1.1, token *Shopee* termasuk PLATFORM dan juga bagian dari PELAKU, s
 
 Untuk bahasa Indonesia, Wilie et al. (2020) melatih IndoBERT dengan korpus Indo4B yang berukuran 23,43 GB dan berisi sekitar 3,58 miliar kata dari teks web, berita, Wikipedia, takarir film, dan juga Twitter. Versi dasarnya memiliki 12 lapisan, representasi berdimensi 768, dan 124,5 juta parameter. Meski demikian, IndoBERT tidak selalu lebih baik daripada model multibahasa. Pada tugas pelabelan urutan, rata-rata F1 IndoBERT dasar sebesar 77,47, di atas mBERT yang mencapai 76,36 tetapi di bawah XLM-R dasar yang mencapai 79,76 (Wilie et al., 2020).
 
-IndoBERTweet dikembangkan oleh Koto et al. (2021) dari IndoBERT versi lain yang dilatih dengan Wikipedia, berita, dan korpus web. Model tersebut dilatih lanjut dengan 26 juta *tweet* atau sekitar 409 juta token, dan 14.584 dari 31.984 kosakatanya adalah kosakata baru dari Twitter. Tabel 1.2 menunjukkan bahwa hasilnya pada NER belum lebih tinggi daripada model asalnya, karena pada *tweet* informal IndoBERTweet yang dilatih lanjut dan IndoBERT asalnya sama-sama memperoleh F1 sebesar 86,9. Angka pada makalah itu juga tidak disertai simpangan baku, sehingga penelitian ini membandingkan kembali IndoBERT dan IndoBERTweet pada data keluhan penipuan.
+IndoBERTweet dikembangkan oleh Koto et al. (2021) dari IndoBERT versi IndoLEM yang dilatih dengan Wikipedia, berita, dan korpus web. Model tersebut dilatih lanjut dengan 26 juta *tweet* atau sekitar 409 juta token, dan 14.584 dari 31.984 kosakatanya adalah kosakata baru dari Twitter. Tabel 1.2 menunjukkan bahwa hasilnya pada NER belum lebih tinggi daripada model asalnya, karena pada *tweet* informal IndoBERTweet yang dilatih lanjut dan IndoBERT asalnya sama-sama memperoleh F1 sebesar 86,9. Angka pada makalah itu juga tidak disertai simpangan baku, sehingga penelitian ini membandingkan kembali IndoBERT versi IndoLEM dan IndoBERTweet pada data keluhan penipuan.
 
 **Tabel 1.2 F1 NER pada *Tweet* Berbahasa Indonesia (Koto et al., 2021)**
 
 | Model | Formal | Informal |
 |---|---|---|
-| IndoBERT asal IndoBERTweet | 88,0 | 86,9 |
+| IndoBERT (IndoLEM), asal IndoBERTweet | 88,0 | 86,9 |
 | IndoBERTweet, dilatih dari awal (1 juta langkah) | 88,1 | 85,4 |
 | IndoBERTweet, dilatih lanjut (200 ribu langkah) | 87,7 | 86,9 |
 
@@ -86,9 +86,9 @@ $$\mathbf{r}_w = \left[\max_p \mathbf{u}^{(k_1)}_p; \max_p \mathbf{u}^{(k_2)}_p;
 
 Pada Persamaan (1.1) dan (1.2), $f$ adalah fungsi aktivasi, $\mathbf{W}^{(k)}$ dan $\mathbf{b}^{(k)}$ adalah bobot dan bias yang dilatih, sedangkan $\mathbf{r}_w$ adalah vektor huruf untuk kata $w$. Beberapa lebar filter dapat dipakai sekaligus supaya pola huruf yang pendek dan panjang sama-sama terbaca.
 
-Pada bahasa Indonesia, bukti terdekat berasal dari Kurniawan & Louvan (2018) yang meneliti NER pada teks percakapan. Model dengan fitur karakter pada penelitian tersebut mengungguli model yang hanya memakai vektor kata sampai sekitar 4 poin F1, dan sampai sekitar 15 poin untuk entitas yang memuat kata di luar kosakata. Fitur karakternya dibentuk dengan LSTM, sehingga manfaat CharCNN pada teks informal berbahasa Indonesia belum dapat disimpulkan dari hasil itu.
+Pada bahasa Indonesia, bukti terdekat berasal dari Kurniawan & Louvan (2018) yang meneliti NER pada teks percakapan. Model dengan fitur karakter pada penelitian tersebut mengungguli model yang hanya memakai vektor kata sampai sekitar 4 poin F1, dan sampai sekitar 15 poin untuk entitas yang memuat kata di luar kosakata. Fitur karakternya dibentuk dengan LSTM, sehingga manfaat CharCNN pada teks informal berbahasa Indonesia diuji tersendiri pada penelitian ini.
 
-Manfaat CharCNN di atas *encoder* berbasis *transformer* tampaknya lebih kecil daripada di atas BLSTM, karena Zheng et al. (2024) memperoleh F1 89,57 ketika memadukan CharCNN dengan DistilBioBERT pada korpus BC5CDR-Disease, sedangkan DistilBioBERT saja memperoleh 89,29. Selisih 0,28 poin itu berasal dari teks biomedis formal berbahasa Inggris, sehingga manfaatnya pada keluhan penipuan akan diuji melalui ablasi. CharCNN juga memiliki batas, karena huruf dibaca per kata sehingga *buka* dan *lapak* menghasilkan dua vektor yang terpisah.
+Di atas *encoder* berbasis *transformer*, kenaikan F1 yang dilaporkan lebih kecil. Zheng et al. (2024) memperoleh F1 89,57 ketika memadukan CharCNN dengan DistilBioBERT pada korpus BC5CDR-Disease, sedangkan DistilBioBERT saja memperoleh 89,29. Selisih 0,28 poin itu berasal dari teks biomedis formal berbahasa Inggris, sehingga manfaatnya pada keluhan penipuan akan diuji melalui ablasi. CharCNN juga memiliki batas, karena huruf dibaca per kata sehingga *buka* dan *lapak* menghasilkan dua vektor yang terpisah.
 
 ### 1.2.5 Leksikon pada NER dan Leksikon Toleran
 
@@ -100,7 +100,7 @@ Pencocokan leksikon yang persis akan melewatkan nama yang ditulis dengan ejaan b
 
 $$J(a, b) = \frac{|G(a) \cap G(b)|}{|G(a) \cup G(b)|} \tag{1.3}$$
 
-Pada Persamaan (1.3), $G(a)$ dan $G(b)$ adalah himpunan trigram dari teks $a$ dan entri $b$ yang sudah dinormalkan, dan keduanya dianggap cocok jika $J(a,b)$ mencapai nilai ambang. Nilai awal ambangnya 0,7, sedangkan nilai akhirnya akan ditetapkan pada data validasi. Hasil perhitungan untuk beberapa ejaan yang dibuat sebagai contoh disajikan pada Tabel 1.3.
+Pada Persamaan (1.3), $G(a)$ dan $G(b)$ adalah himpunan trigram dari teks $a$ dan entri $b$ yang sudah dinormalkan, dan keduanya dianggap cocok jika $J(a,b)$ mencapai nilai ambang. Nilai ambang tersebut dipilih berdasarkan F1 *micro* pada data validasi. Hasil perhitungan untuk beberapa ejaan yang dibuat sebagai contoh, dengan ambang 0,7, disajikan pada Tabel 1.3.
 
 **Tabel 1.3 Contoh Kemiripan Trigram pada Variasi Nama Platform**
 
@@ -111,7 +111,7 @@ Pada Persamaan (1.3), $G(a)$ dan $G(b)$ adalah himpunan trigram dari teks $a$ da
 | *shopie* | *shopee* | *shopie* / *shope* | 0,400 | Tidak |
 | *tokped* | *tokopedia* | *tokped* / *tokopedia* | 0,222 | Tidak |
 
-Tabel 1.3 menunjukkan bahwa Leksikon Toleran dapat mengenali nama yang dipisah spasi dan huruf yang digandakan, tetapi belum dapat mengenali singkatan dan sebagian salah ketik di tengah kata. Bentuk seperti *shopie* dan *tokped* karena itu diharapkan dikenali lewat CharCNN dan konteks kalimat, sehingga kedua komponen ini dipakai bersama untuk menangani jenis ejaan yang berbeda.
+Tabel 1.3 menunjukkan bahwa Leksikon Toleran dapat mengenali nama yang dipisah spasi dan huruf yang digandakan, tetapi tidak mengenali singkatan dan sebagian salah ketik di tengah kata. Bentuk seperti *shopie* dan *tokped* karena itu diserahkan kepada CharCNN dan konteks kalimat, sehingga kedua komponen ini dipakai bersama untuk menangani jenis ejaan yang berbeda.
 
 ### 1.2.6 Dekoder Berbasis *Span* dan Efficient GlobalPointer
 
@@ -137,7 +137,7 @@ Pemilihan dekoder ini didasarkan pada kemampuannya menangani entitas bertumpuk d
 
 ### 1.2.7 MGBERT-Pointer sebagai Kerangka Rujukan
 
-MGBERT-Pointer adalah model NER bahasa Mandarin yang diusulkan oleh L. Zhang et al. (2024). Model ini menyisipkan *Multi-Granularity Adapter* di antara lapisan pertama dan kedua BERT, lalu memakai Efficient GlobalPointer sebagai dekoder. Adaptornya terdiri atas *Character Adapter* yang memakai konvolusi atas karakter kalimat, *Entity Adapter* yang menerima triplet entitas, dan *Lexicon Adapter* yang memakai leksikon eksternal. Penulisnya mengakui bahwa model ini cukup rumit dan masih memuat informasi yang berulang. Pengujiannya dilakukan pada empat *dataset* bahasa Mandarin yang berlabel BIO, sehingga kemampuannya pada entitas bertumpuk belum diukur langsung.
+MGBERT-Pointer adalah model NER bahasa Mandarin yang diusulkan oleh L. Zhang et al. (2024). Model ini menyisipkan *Multi-Granularity Adapter* di antara lapisan pertama dan kedua BERT, lalu memakai Efficient GlobalPointer sebagai dekoder. Adaptornya terdiri atas *Character Adapter* yang memakai konvolusi atas karakter kalimat, *Entity Adapter* yang menerima triplet entitas, dan *Lexicon Adapter* yang memakai leksikon eksternal. Penulisnya mengakui bahwa model ini cukup rumit dan masih memuat informasi yang berulang. Pengujiannya dilakukan pada empat *dataset* bahasa Mandarin yang berlabel BIO, sehingga makalah tersebut tidak mengukur kemampuannya pada entitas bertumpuk.
 
 Kerangka ini dipilih karena adaptornya dapat diganti satu per satu dan dekodernya mendukung entitas bertumpuk. Perubahan yang dilakukan untuk teks keluhan penipuan dirangkum pada Tabel 1.4. *Entity Adapter* tidak dipakai karena makalahnya tidak menjelaskan asal triplet entitas untuk teks baru yang belum berlabel, padahal jika triplet itu diambil dari label yang benar, jawaban akan bocor ke dalam masukan model.
 
@@ -184,11 +184,11 @@ Tabel 1.5 memetakan penelitian terdahulu terhadap empat karakteristik teks pada 
 | X. Zhang et al. (2025) | Mandarin, teks medis | Tidak, teks formal | Fitur karakter dan kata | Tidak dilaporkan | Ya |
 | Penelitian ini | Indonesia, keluhan penipuan online | Diuji | Diuji | Diuji | Diuji |
 
-Berdasarkan Tabel 1.5, setiap penelitian menangani sebagian karakteristik, dan nominal tidak baku adalah karakteristik yang paling jarang dibahas. L. Zhang et al. (2024) menjadi penelitian yang paling dekat karena sudah menggabungkan fitur karakter, leksikon, dan Efficient GlobalPointer, sedangkan perbedaannya terletak pada bahasa, cara membaca huruf, dan cara mencocokkan leksikon. Karena setiap komponennya sudah dikenal, posisi penelitian ini adalah menguji gabungan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer pada teks informal berbahasa Indonesia, lalu mengukur sumbangan setiap komponen terhadap F1. Pemetaan ini berasal dari penelusuran literatur yang masih terbatas.
+Berdasarkan Tabel 1.5, setiap penelitian menangani sebagian karakteristik, dan nominal tidak baku adalah karakteristik yang paling jarang dibahas. L. Zhang et al. (2024) menjadi penelitian yang paling dekat karena sudah menggabungkan fitur karakter, leksikon, dan Efficient GlobalPointer, sedangkan perbedaannya terletak pada bahasa, cara membaca huruf, dan cara mencocokkan leksikon. Karena setiap komponennya sudah dikenal, posisi penelitian ini adalah menguji gabungan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer pada teks informal berbahasa Indonesia, lalu mengukur sumbangan setiap komponen terhadap F1.
 
 ## 1.3 Rumusan Masalah
 
-Bagaimana meningkatkan akurasi ekstraksi entitas pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk, sedangkan arsitektur yang ada baru menangani sebagian dari karakteristik tersebut?
+Bagaimana pengaruh penambahan CharCNN dan Leksikon Toleran pada IndoBERTweet dengan dekoder Efficient GlobalPointer terhadap akurasi ekstraksi entitas pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk?
 
 ## 1.4 Hipotesis Penelitian
 
@@ -196,11 +196,11 @@ Penambahan CharCNN dan Leksikon Toleran pada IndoBERTweet dengan dekoder Efficie
 
 ## 1.5 Tujuan Penelitian
 
-Penelitian ini bertujuan untuk merancang dan mengevaluasi arsitektur ekstraksi entitas yang menggabungkan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer dalam satu model untuk meningkatkan akurasi pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk.
+Penelitian ini bertujuan untuk merancang arsitektur ekstraksi entitas yang menggabungkan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer dalam satu model, serta mengukur pengaruh penambahan CharCNN dan Leksikon Toleran terhadap akurasinya pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk.
 
 ## 1.6 Manfaat Penelitian
 
-Penelitian ini diharapkan memberikan manfaat sebagai berikut:
+Manfaat dari penelitian ini adalah sebagai berikut:
 
 1. Manfaat teoretis: penelitian ini memberikan hasil pengujian atas gabungan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer pada teks informal berbahasa Indonesia, termasuk sumbangan CharCNN dan Leksikon Toleran terhadap F1. Hasil tersebut dapat menjadi rujukan bagi penelitian NER bahasa Indonesia yang menangani kata tidak baku dan entitas bertumpuk.
 2. Manfaat praktis: model dan *dataset* yang dihasilkan dapat dipakai untuk mengubah keluhan penipuan online menjadi data terstruktur yang memuat pelaku, nominal, platform, modus, dan objek penipuan. Data tersebut dapat membantu pihak yang menangani pengaduan untuk memetakan modus penipuan dan platform yang sering dicatut.

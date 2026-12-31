@@ -11,7 +11,7 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 3 | Wintaka et al. (2019) | Crossref | SOTA_V3 | F1 formal 86,13 dan informal 81,17; abstrak, diperiksa ulang 31 Des |
 | 4 | Arifman et al. (2026) | Halaman MDPI | SCImago, 21 Okt | Rp309,5 miliar, Rp83,6 miliar, 27,01% (mengutip OJK); bahasa informal dan slang |
 | 5 | Koning et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 11,8% dari 608 kejadian; abstrak. Data panel Belanda, disebut di naskah |
-| 6 | Priyadarshana & Ranathunga (2022) | Halaman penerbit | **CEK** | Fitur karakter, media sosial Sinhala, nominal tidak dilaporkan; naskah penuh. Menggantikan Niman et al. (2023), yang dihapus karena klaimnya hanya pernyataan latar di abstrak |
+| 6 | Priyadarshana & Ranathunga (2022) | Halaman penerbit | SCImago, 31 Des (Q3, 2023) | Fitur karakter, media sosial Sinhala, nominal tidak dilaporkan; naskah penuh. Menggantikan Niman et al. (2023), yang dihapus karena klaimnya hanya pernyataan latar di abstrak |
 | 7 | Schraagen et al. (2017) | Dokumen SOTA_V3 | SOTA_V3 | NER pada aduan pidana daring kepada polisi Belanda; nama penulis dan abstrak diperiksa ulang 31 Des |
 | 8 | Cheng et al. (2026) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 54.763 ulasan dan 33,2% (hasil klasifikasi BERT); naskah penuh. Google Play dan tiga toko aplikasi Tiongkok, bukan data Indonesia. Angka 55,0% dihapus karena hanya berasal dari 429 ulasan Google Play |
 | 9 | Dave & Chowanda (2024) | Crossref | SCImago, 21 Okt | F1 0,73; turun 0,04 setelah 552 kalimat; NER domain khusus minim |
@@ -36,7 +36,7 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 28 | Kurniawan & Louvan (2018) | Crossref | **CEK** | Kenaikan sekitar 4 dan 15 poin F1; naskah penuh arXiv. Fitur karakternya LSTM |
 | 29 | Loukas et al. (2022) | Crossref | SCImago, 21 Okt (ACL 2022) | F1 75,1, 77,3, dan 79,4; naskah penuh arXiv |
 | 30 | Wibowo et al. (2021) | Crossref | **CEK** | OOV 14,6% dan 1,5%; 204 dari 2.036 pasangan (157 + 26 + 21); naskah penuh |
-| 31 | Hripcsak & Rothschild (2005), Bab 2 | Crossref | **CEK** | Kesepakatan dengan F1; dari protokol anotasi, naskah tidak dibuka ulang |
+| 31 | Hripcsak & Rothschild (2005), Bab 2 | Crossref | Terindeks (JAMIA, cakupan 1994 sampai 2025) | Kesepakatan dengan F1; dari protokol anotasi, naskah tidak dibuka ulang |
 | 32 | Efron & Tibshirani (1994), Bab 2 | Crossref | **CEK** (buku) | Metode *bootstrap*; naskah tidak dibuka |
 
 "SCImago, 21 Okt" dan "SOTA_V3" berarti status diambil dari pemeriksaan sebelumnya di dokumen proyek, tidak diulang hari ini.
