@@ -189,6 +189,10 @@ Berdasarkan Tabel 1.5, setiap penelitian menangani sebagian karakteristik, dan n
 
 Bagaimana meningkatkan akurasi ekstraksi entitas pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk, sedangkan arsitektur yang ada baru menangani sebagian dari karakteristik tersebut?
 
+## 1.4 Hipotesis Penelitian
+
+Penambahan CharCNN dan Leksikon Toleran pada IndoBERTweet dengan dekoder Efficient GlobalPointer diduga menghasilkan F1 *micro* yang lebih tinggi daripada model yang sama tanpa kedua komponen tersebut dalam mengekstraksi entitas dari teks keluhan penipuan online.
+
 ## 1.5 Tujuan Penelitian
 
 Penelitian ini bertujuan untuk merancang dan mengevaluasi arsitektur ekstraksi entitas yang menggabungkan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer dalam satu model untuk meningkatkan akurasi pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk.
