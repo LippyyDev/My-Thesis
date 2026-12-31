@@ -136,7 +136,7 @@ Pada Persamaan (2.1), $\mathbf{P}_c$ dan $\mathbf{P}_l$ adalah matriks proyeksi,
 
 ### 2.5.3 Skenario Percobaan
 
-Percobaan ini terdiri atas delapan model yang disajikan pada Tabel 2.4. Setiap komponen ditambahkan atau diganti satu per satu terhadap *baseline*, sehingga pengaruh dari setiap komponen tersebut dapat dilihat secara terpisah sebelum digabungkan pada model yang diusulkan.
+Percobaan ini terdiri atas delapan model yang diberi kode M1 sampai M8, dengan huruf M sebagai singkatan dari model, seperti yang disajikan pada Tabel 2.4. Setiap komponen ditambahkan atau diganti satu per satu terhadap *baseline*, sehingga pengaruh dari setiap komponen tersebut dapat dilihat secara terpisah sebelum digabungkan pada model yang diusulkan.
 
 **Tabel 2.4 Skenario Percobaan**
 
@@ -163,15 +163,15 @@ Ukuran utama penelitian ini adalah F1 *micro* dengan pencocokan ketat pada Persa
 
 **Tabel 2.5 Format Penyajian Hasil Pengujian**
 
-| Kode | Presisi | *Recall* | F1 *micro* | F1 *macro* |
+| Model | Presisi | *Recall* | F1 *micro* | F1 *macro* |
 |---|:---:|:---:|:---:|:---:|
-| M1 | | | | |
-| M2 | | | | |
-| M3 | | | | |
-| M4 | | | | |
-| M5 | | | | |
-| M6 | | | | |
-| M7 | | | | |
-| M8 | | | | |
+| M1 (IndoBERT) | | | | |
+| M2 (*baseline*) | | | | |
+| M3 (CRF) | | | | |
+| M4 (+CharCNN) | | | | |
+| M5 (+Leksikon Toleran) | | | | |
+| M6 (+leksikon persis) | | | | |
+| M7 (+normalisasi) | | | | |
+| M8 (usulan) | | | | |
 
 Hipotesis penelitian diuji dengan membandingkan M8 dan M2, yaitu dengan menghitung selisih F1 *micro* keduanya melalui *paired bootstrap* pada tingkat dokumen. Pada cara ini, dokumen uji diambil ulang secara acak dengan pengembalian, lalu selisih kedua model dihitung kembali pada setiap pengulangan (Efron & Tibshirani, 1994). Hipotesis diterima jika rata-rata selisihnya positif dan interval kepercayaan 95% tidak memuat nol. Aturan ini ditetapkan sebelum percobaan dijalankan dan tidak diubah setelah hasilnya diketahui, sedangkan perbandingan antarmodel lainnya dilaporkan sebagai analisis pendukung.
