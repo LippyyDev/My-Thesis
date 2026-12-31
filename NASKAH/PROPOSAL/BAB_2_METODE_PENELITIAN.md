@@ -6,23 +6,26 @@ Penelitian ini merupakan penelitian kuantitatif dengan metode eksperimen, yaitu 
 
 ## 2.2 Waktu dan Lokasi Penelitian
 
-Penelitian ini direncanakan berlangsung dari Januari sampai Maret 2027 di Departemen Teknik Informatika, Fakultas Teknik, Universitas Hasanuddin. Data dikumpulkan secara daring, sedangkan pelatihan model dijalankan pada Kaggle dan Google Colaboratory dengan rencana kegiatan yang disajikan pada Tabel 2.1.
+Penelitian ini direncanakan berlangsung dari Januari sampai Maret 2027 di Departemen Teknik Informatika, Fakultas Teknik, Universitas Hasanuddin. Data dikumpulkan secara daring, sedangkan pelatihan model dijalankan pada Kaggle dan Google Colaboratory. Sebagian kegiatan awal sudah dikerjakan sebagai prapenelitian sampai Desember 2026, sehingga kegiatan tersebut ditampilkan dalam kolom tersendiri pada Tabel 2.1.
 
-**Tabel 2.1 Rencana Jadwal Penelitian Tahun 2027**
+**Tabel 2.1 Rencana Jadwal Penelitian**
 
-| Kegiatan | Januari | Februari | Maret |
-|---|:---:|:---:|:---:|
-| Studi literatur dan prapenelitian | ✓ | | |
-| Pengumpulan dan pembersihan data | ✓ | | |
-| Penyusunan leksikon dan pembagian data | ✓ | | |
-| Anotasi dan pemeriksaan label | ✓ | ✓ | |
-| Perancangan dan implementasi model | | ✓ | |
-| Pengujian dan evaluasi | | ✓ | ✓ |
-| Analisis hasil dan penyusunan laporan | | | ✓ |
+| Kegiatan | Prapenelitian (sampai Desember 2026) | Januari 2027 | Februari 2027 | Maret 2027 |
+|---|:---:|:---:|:---:|:---:|
+| Studi literatur | ✓ | ✓ | | |
+| Pengumpulan, pembersihan, dan penyamaran data Play Store dan X | ✓ | ✓ | | |
+| Pengumpulan, pembersihan, dan penyamaran data Facebook | | ✓ | | |
+| Penyusunan leksikon | ✓ | | | |
+| Pembagian data | ✓ (Play Store dan X) | ✓ (Facebook) | | |
+| Penyusunan panduan dan label awal untuk uji coba anotasi | ✓ | | | |
+| Uji kesepakatan, anotasi, dan pemeriksaan label | | ✓ | ✓ | |
+| Perancangan dan implementasi model | | | ✓ | |
+| Pengujian dan evaluasi | | | ✓ | ✓ |
+| Analisis hasil dan penyusunan laporan | | | | ✓ |
 
 ## 2.3 Tahapan Penelitian
 
-Penelitian ini dikerjakan melalui delapan tahap yang berurutan, seperti yang ditunjukkan pada Gambar 2.1.
+Penelitian ini dikerjakan melalui delapan tahap yang berurutan, seperti yang ditunjukkan pada Gambar 2.1. Pada tahap keenam terdapat putaran perbaikan, karena panduan anotasi akan direvisi jika kesepakatan antarpelabel belum tercapai.
 
 ![](GAMBAR/GAMBAR_2_1_TAHAPAN_PENELITIAN.png)
 
@@ -30,7 +33,7 @@ Penelitian ini dikerjakan melalui delapan tahap yang berurutan, seperti yang dit
 
 ### 2.3.1 Studi Literatur dan Prapenelitian
 
-Peneliti mengkaji penelitian tentang NER pada teks informal, entitas bertumpuk, fitur karakter, leksikon, dan dekoder berbasis *span*. Hasil kajian tersebut dipakai untuk menentukan celah penelitian dan rancangan awal model, kemudian dilanjutkan dengan prapenelitian yang dilakukan pada sebagian kecil data untuk memeriksa apakah empat karakteristik pada rumusan masalah memang ditemukan pada keluhan penipuan online.
+Peneliti mengkaji penelitian tentang NER pada teks informal, entitas bertumpuk, fitur karakter, leksikon, dan dekoder berbasis *span*. Hasil kajian tersebut dipakai untuk menentukan celah penelitian dan rancangan awal model, kemudian dilanjutkan dengan prapenelitian yang dilakukan pada sebagian kecil data untuk memeriksa apakah empat karakteristik pada rumusan masalah memang ditemukan pada keluhan penipuan online. Pada prapenelitian ini juga disiapkan data awal dari Play Store dan X, leksikon, pembagian kedua data tersebut, serta label awal dari model kecerdasan buatan untuk uji coba anotasi.
 
 ### 2.3.2 Pengumpulan Data
 
@@ -42,17 +45,23 @@ Pada tahap ini, teks yang sama atau hampir sama akan dikelompokkan sebagai dupli
 
 ### 2.3.4 Penyusunan Leksikon Toleran
 
-Leksikon disusun dari sumber di luar data penelitian, yaitu daftar penyelenggara pinjaman daring dari Otoritas Jasa Keuangan, daftar bank, dan nama aplikasi di Google Play Store. Nama yang baru ditemukan saat membaca data keluhan tidak akan ditambahkan ke dalam leksikon, supaya isi leksikon tidak menyesuaikan diri dengan data uji. Setiap entri diberi tanda apakah namanya khas atau berupa kata umum, misalnya *dana*, supaya model dapat membedakan kecocokan yang kuat dan yang meragukan, kemudian isi leksikon ini dikunci sebelum data dibagi.
+Leksikon disusun dari sumber di luar data penelitian, yaitu daftar penyelenggara pinjaman daring dari Otoritas Jasa Keuangan, daftar bank peserta BI-FAST dari Bank Indonesia, kode bank pada dokumentasi Xendit, nama penyedia transportasi daring yang disebut dalam berita tentang evaluasi Kementerian Perhubungan, dan nama aplikasi di Google Play Store yang ulasannya dikumpulkan. Peneliti sudah membaca sebagian data keluhan pada prapenelitian, sehingga nama yang hanya diketahui dari data tersebut tidak ditambahkan ke dalam leksikon supaya isinya tidak menyesuaikan diri dengan data uji. Setiap entri diberi tanda apakah namanya khas atau berupa kata umum menurut daftar kata KBBI, misalnya *dana*, supaya model dapat membedakan kecocokan yang kuat dan yang meragukan, kemudian isi leksikon ini dikunci sebelum data dibagi. Setelah itu, yang masih dapat disetel hanya ambang kemiripan pada Persamaan (1.3), yaitu dengan nilai awal 0,7 dan nilai akhir yang ditetapkan pada data validasi.
 
 ### 2.3.5 Pembagian Data
 
-Data dibagi menjadi 70% data latih, 15% data validasi, dan 15% data uji dengan proporsi setiap sumber yang dijaga agar tetap serupa. Pembagian ini dilakukan menurut kelompok duplikat, sehingga teks yang hampir sama tidak akan tersebar ke data latih dan data uji. Data uji hanya dipakai satu kali untuk setiap model, yaitu setelah seluruh pengaturan ditetapkan dengan data validasi.
+Data dibagi menjadi 70% data latih, 15% data validasi, dan 15% data uji dengan proporsi setiap sumber yang dijaga agar tetap serupa. Pembagian ini dilakukan menurut kelompok duplikat, sehingga teks yang hampir sama tidak akan tersebar ke data latih dan data uji.
 
-### 2.3.6 Anotasi Data
+Pembagian data Play Store dan X sudah dikunci pada prapenelitian dan tidak akan diubah. Data Facebook yang dikumpulkan setelahnya dibagi secara terpisah dengan proporsi yang sama, lalu ditambahkan ke setiap bagian. Jika suatu teks Facebook hampir sama dengan teks yang sudah ada, teks tersebut mengikuti bagian tempat kelompok lamanya berada. Dengan cara ini, dokumen yang sudah dipakai untuk uji coba anotasi tidak akan berpindah ke data uji.
 
-Anotasi mengikuti lima tipe entitas pada Tabel 1.1 dan sebuah panduan anotasi yang memuat definisi, batas rentang, dan contoh setiap tipe. Label awal dibuat oleh model kecerdasan buatan berdasarkan panduan tersebut, kemudian diperiksa oleh manusia. Pemeriksaan ini mencakup seluruh dokumen pada data uji, sedangkan pada data latih hanya dilakukan pada sampel acak. Persentase label yang dikoreksi oleh pemeriksa akan dilaporkan sebagai ukuran mutu label, sehingga keterbatasan data latih dapat dinilai secara terbuka.
+Data uji baru dipakai setelah seluruh pengaturan model ditetapkan dengan data validasi. Setiap model dilatih dengan tiga benih acak (*random seed*), dan hasil dari setiap benih dinilai satu kali pada data uji tanpa dipakai lagi untuk mengubah model maupun pengaturannya.
 
-Keandalan panduan diukur lebih dahulu pada tahap percobaan (*pilot*), yaitu ketika peneliti dan pemeriksa kedua melabeli dokumen yang sama secara terpisah tanpa melihat label dari model kecerdasan buatan. Kesepakatannya dihitung dengan F1, karena pada penandaan rentang teks jumlah kasus negatifnya tidak dapat ditentukan sehingga koefisien kappa sulit untuk dipakai (Hripcsak & Rothschild, 2005). Suatu tipe entitas dinyatakan lulus jika F1 mencapai 0,80, sedangkan aturan untuk tipe yang nilainya di bawah batas tersebut akan diperbaiki sebelum anotasi dilanjutkan. Dokumen untuk tahap ini hanya diambil dari luar data uji supaya aturan anotasi tidak disesuaikan dengan data yang akan dinilai.
+### 2.3.6 Penyusunan Panduan dan Anotasi Data
+
+Tahap ini dimulai dengan penyusunan panduan anotasi yang memuat definisi, batas rentang, dan contoh untuk lima tipe entitas pada Tabel 1.1. Panduan tersebut kemudian diuji pada tahap percobaan (*pilot*), yaitu ketika peneliti dan pemeriksa kedua melabeli dokumen yang sama secara terpisah tanpa melihat label dari model kecerdasan buatan. Dokumen untuk percobaan ini hanya diambil dari luar data uji, supaya aturan anotasi tidak disesuaikan dengan data yang akan dinilai. Kesepakatan keduanya dihitung dengan F1, karena pada penandaan rentang teks jumlah kasus negatifnya tidak dapat ditentukan sehingga koefisien kappa sulit untuk dipakai (Hripcsak & Rothschild, 2005).
+
+Batas kelulusan ditetapkan sebelum kesepakatan dihitung dan berlaku untuk setiap tipe entitas. Suatu tipe dinyatakan lulus jika F1 mencapai 0,80, sedangkan tipe dengan F1 dari 0,67 sampai di bawah 0,80 dinyatakan lulus bersyarat sehingga aturannya diperbaiki tanpa mengulang seluruh percobaan. Jika F1 di bawah 0,67, aturan untuk tipe tersebut diperbaiki dan percobaan diulang pada dokumen yang baru, paling banyak dua putaran. Tipe yang tetap tidak mencapai batas setelah dua putaran akan dipertahankan, dan nilai kesepakatannya dilaporkan apa adanya.
+
+Setelah panduan dikunci, label awal untuk seluruh data dibuat oleh model kecerdasan buatan berdasarkan panduan tersebut, kemudian diperiksa oleh manusia. Pemeriksaan ini mencakup seluruh dokumen pada data uji, sedangkan pada data latih hanya dilakukan pada sampel acak. Persentase label yang dikoreksi oleh pemeriksa akan dilaporkan sebagai ukuran mutu label, sehingga keterbatasan data latih dapat dinilai secara terbuka.
 
 ### 2.3.7 Perancangan dan Implementasi Model
 
@@ -113,7 +122,7 @@ Pada arsitektur yang diusulkan (Gambar 2.2), teks keluhan lebih dahulu dipecah m
 
 $$\tilde{\mathbf{h}}_i^{(1)} = \mathbf{h}_i^{(1)} + \mathbf{P}_c \mathbf{r}_{w(i)} + m_i \mathbf{P}_l \mathbf{v}_i \tag{2.1}$$
 
-Pada Persamaan (2.1), $\mathbf{P}_c$ dan $\mathbf{P}_l$ adalah matriks proyeksi, sedangkan $m_i$ bernilai 1 jika token $i$ cocok dengan leksikon dan 0 jika tidak. Vektor $\mathbf{v}_i$ memuat informasi tentang entri yang cocok, jenis kecocokannya, dan tanda nama khas atau kata umum. Kedua matriks proyeksi diberi nilai awal nol, sehingga pada awal pelatihan model bekerja sama seperti IndoBERTweet yang tidak memakai fitur tambahan. Selama pelatihan, sebagian nilai $m_i$ dijadikan nol secara acak supaya model tidak terlalu bergantung pada leksikon.
+Pada Persamaan (2.1), $\mathbf{P}_c$ dan $\mathbf{P}_l$ adalah matriks proyeksi, sedangkan $m_i$ bernilai 1 jika token $i$ cocok dengan leksikon dan 0 jika tidak. Vektor $\mathbf{v}_i$ memuat informasi tentang entri yang cocok, jenis kecocokannya, dan tanda nama khas atau kata umum. Kedua matriks proyeksi diberi nilai awal nol, sehingga pada awal pelatihan model bekerja sama seperti IndoBERTweet yang tidak memakai fitur tambahan. Selama pelatihan, sebagian nilai $m_i$ dijadikan nol secara acak supaya model tidak terlalu bergantung pada leksikon, dengan peluang yang ditetapkan pada data validasi.
 
 **Dekoder dan pelatihan.** Skor setiap *span* dihitung dengan Persamaan (1.6), dan *span* dengan skor di atas nol dikeluarkan sebagai entitas, sedangkan pelatihannya memakai fungsi *loss* pada Persamaan (1.7). *Learning rate* dipilih dari nilai $1 \times 10^{-5}$, $2 \times 10^{-5}$, $3 \times 10^{-5}$, dan $5 \times 10^{-5}$ berdasarkan F1 *micro* pada data validasi, dan pelatihan dihentikan ketika F1 tersebut tidak lagi meningkat, dengan jumlah percobaan penyetelan yang dibuat sama untuk semua model supaya perbandingannya adil.
 
@@ -134,7 +143,7 @@ Percobaan ini terdiri atas delapan model yang disajikan pada Tabel 2.4. Setiap k
 | M7 | Normalisasi teks + M2 | Membandingkan penanganan di dalam model dengan normalisasi |
 | M8 | M2 + CharCNN + Leksikon Toleran | Model yang diusulkan |
 
-Pada M3, entitas bertumpuk diratakan dengan mengambil rentang yang paling luar karena CRF hanya mengenal satu label per token, tetapi penilaiannya tetap memakai label asli yang bertumpuk. Jika M1 lebih baik daripada M2 pada data validasi, IndoBERT akan dipakai sebagai *encoder* pada M3 sampai M8 dan nama model disesuaikan. Setiap model akan dilatih dengan tiga benih acak (*random seed*), lalu hasilnya dilaporkan sebagai rata-rata dan simpangan baku.
+Pada M3, entitas bertumpuk diratakan dengan mengambil rentang yang paling luar karena CRF hanya mengenal satu label per token, tetapi penilaiannya tetap memakai label asli yang bertumpuk. Jika M1 lebih baik daripada M2 pada data validasi, IndoBERT akan dipakai sebagai *encoder* pada M3 sampai M8 dan nama model disesuaikan. Hasil dari tiga benih acak pada setiap model akan dilaporkan sebagai rata-rata dan simpangan baku.
 
 ### 2.5.4 Evaluasi Hasil
 
