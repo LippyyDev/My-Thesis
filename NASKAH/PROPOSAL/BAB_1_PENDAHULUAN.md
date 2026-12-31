@@ -196,3 +196,10 @@ Penambahan CharCNN dan Leksikon Toleran pada IndoBERTweet dengan dekoder Efficie
 ## 1.5 Tujuan Penelitian
 
 Penelitian ini bertujuan untuk merancang dan mengevaluasi arsitektur ekstraksi entitas yang menggabungkan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer dalam satu model untuk meningkatkan akurasi pada teks keluhan penipuan online yang memuat kata tidak baku, variasi penulisan nama, ungkapan nominal tidak baku, dan entitas bertumpuk.
+
+## 1.6 Manfaat Penelitian
+
+Penelitian ini diharapkan memberikan manfaat sebagai berikut:
+
+1. Manfaat teoretis: penelitian ini memberikan hasil pengujian atas gabungan IndoBERTweet, CharCNN, Leksikon Toleran, dan Efficient GlobalPointer pada teks informal berbahasa Indonesia, termasuk sumbangan CharCNN dan Leksikon Toleran terhadap F1. Hasil tersebut dapat menjadi rujukan bagi penelitian NER bahasa Indonesia yang menangani kata tidak baku dan entitas bertumpuk.
+2. Manfaat praktis: model dan *dataset* yang dihasilkan dapat dipakai untuk mengubah keluhan penipuan online menjadi data terstruktur yang memuat pelaku, nominal, platform, modus, dan objek penipuan. Data tersebut dapat membantu pihak yang menangani pengaduan untuk memetakan modus penipuan dan platform yang sering dicatut.
