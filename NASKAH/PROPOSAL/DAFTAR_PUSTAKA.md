@@ -10,13 +10,21 @@ Cohen, W. W., & Sarawagi, S. (2004). Exploiting dictionaries in named entity ext
 
 Dave, E., & Chowanda, A. (2024). IPerFEX-2023: Indonesian personal financial entity extraction using indoBERT-BiGRU-CRF model. *Journal of Big Data*, *11*(1), 139. https://doi.org/10.1186/s40537-024-00987-6
 
+Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. In *Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (Vol. 1, pp. 4171–4186). https://doi.org/10.18653/v1/N19-1423
+
+Guo, T., & Zhang, Z. (2024). LB-BMBC: MHBiaffine-CNN to capture span scores with BERT injected with lexical information for Chinese NER. *International Journal of Computational Intelligence Systems*, *17*(1), 144. https://doi.org/10.1007/s44196-024-00521-9
+
 Koning, L., Junger, M., & Veldkamp, B. (2025). Reporting fraud victimization to the police: Factors that affect whether victims report. *Psychology, Crime & Law*, *32*(9), 1269–1297. https://doi.org/10.1080/1068316X.2025.2468347
 
 Koto, F., Lau, J. H., & Baldwin, T. (2021). IndoBERTweet: A pretrained language model for Indonesian Twitter with effective domain-specific vocabulary initialization. In *Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing* (pp. 10660–10668). https://doi.org/10.18653/v1/2021.emnlp-main.833
 
 Li, J., Sun, A., Han, J., & Li, C. (2022). A survey on deep learning for named entity recognition. *IEEE Transactions on Knowledge and Data Engineering*, *34*(1), 50–70. https://doi.org/10.1109/TKDE.2020.2981314
 
+Liu, W., Fu, X., Zhang, Y., & Xiao, W. (2021). Lexicon enhanced Chinese sequence labeling using BERT adapter. In *Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing* (pp. 5847–5858). https://doi.org/10.18653/v1/2021.acl-long.454
+
 Liu, X., Zhao, J., Yao, J., Zheng, H., & Wang, Z. (2024). Sequential lexicon enhanced bidirectional encoder representations from transformers: Chinese named entity recognition using sequential lexicon enhanced BERT. *PeerJ Computer Science*, *10*, e2344. https://doi.org/10.7717/peerj-cs.2344
+
+Ma, X., & Hovy, E. (2016). End-to-end sequence labeling via bi-directional LSTM-CNNs-CRF. In *Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics* (Vol. 1, pp. 1064–1074). https://doi.org/10.18653/v1/P16-1101
 
 Niman, S., Parulian, T. S., & Rothhaar, T. (2023). Online love fraud and the experiences of Indonesian women: A qualitative study. *International Journal of Public Health Science*, *12*(3), 1200. https://doi.org/10.11591/ijphs.v12i3.22617
 
@@ -28,7 +36,17 @@ Schraagen, M., Brinkhuis, M., & Bex, F. (2017). Evaluation of named entity recog
 
 Seow, W. L., Chaturvedi, I., Hogarth, A., Mao, R., & Cambria, E. (2025). A review of named entity recognition: From learning methods to modelling paradigms and tasks. *Artificial Intelligence Review*, *58*(10), 315. https://doi.org/10.1007/s10462-025-11321-8
 
+Su, J., Murtadha, A., Pan, S., Hou, J., Sun, J., Huang, W., Wen, B., & Liu, Y. (2022). *Global Pointer: Novel efficient span-based approach for named entity recognition*. arXiv. https://arxiv.org/abs/2208.03054
+
+Wang, Y., Tong, H., Zhu, Z., & Li, Y. (2022). Nested named entity recognition: A survey. *ACM Transactions on Knowledge Discovery from Data*, *16*(6), 1–29. https://doi.org/10.1145/3522593
+
+Wilie, B., Vincentio, K., Winata, G. I., Cahyawijaya, S., Li, X., Lim, Z. Y., Soleman, S., Mahendra, R., Fung, P., Bahar, S., & Purwarianti, A. (2020). IndoNLU: Benchmark and resources for evaluating Indonesian natural language understanding. In *Proceedings of the 1st Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 10th International Joint Conference on Natural Language Processing* (pp. 843–857). https://doi.org/10.18653/v1/2020.aacl-main.85
+
 Wintaka, D. C., Bijaksana, M. A., & Asror, I. (2019). Named-entity recognition on Indonesian tweets using bidirectional LSTM-CRF. *Procedia Computer Science*, *157*, 221–228. https://doi.org/10.1016/j.procs.2019.08.161
+
+Yang, E., Kim, Y.-B., Sarikaya, R., & Kim, Y.-S. (2016). Drop-out conditional random fields for Twitter with huge mined gazetteer. In *Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (pp. 282–288). https://doi.org/10.18653/v1/N16-1032
+
+Yu, J., Bohnet, B., & Poesio, M. (2020). Named entity recognition as dependency parsing. In *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics* (pp. 6470–6476). https://doi.org/10.18653/v1/2020.acl-main.577
 
 Yulianti, E., Bhary, N., Abdurrohman, J., Dwitilas, F. W., Nuranti, E. Q., & Husin, H. S. (2024). Named entity recognition on Indonesian legal documents: A dataset and study using transformer-based models. *International Journal of Electrical and Computer Engineering*, *14*(5), 5489–5501. https://doi.org/10.11591/ijece.v14i5.pp5489-5501
 

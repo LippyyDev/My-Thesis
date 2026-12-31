@@ -1,4 +1,4 @@
-# Verifikasi Sumber Bab 1 (Latar Belakang)
+# Verifikasi Sumber Bab 1
 
 **Tanggal**: 31 Desember 2026. Berkas kerja, tidak ikut dikumpulkan.
 
@@ -19,12 +19,21 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 11 | Zainuddin et al. (2025) | Crossref | SCImago, 21 Okt | F1 85,11; abstrak |
 | 12 | Budi & Suryono (2023) | Crossref | SOTA_V3 | Domain penipuan tidak tercakup; data tinjauan hanya sampai 2021 |
 | 13 | Plank et al. (2020) | Crossref | **CEK** | Entitas bertumpuk dan normalisasi leksikal bahasa Denmark |
-| 14 | Zhang et al. (2024) | Crossref | SCImago, 21 Okt | Struktur MGBERT-Pointer, empat *dataset* Mandarin, redundansi |
-| 15 | Zhang et al. (2025) | Crossref | SCImago (Q3, 2023; terdaftar lagi 2025) | RoBERTa, fusi karakter dan kata, EGP, teks medis Mandarin; abstrak |
-| 16 | Koto et al. (2021) | Crossref | **CEK** | F1 NER *tweet* informal 85,4 dan 86,9; tabel di repositori resmi |
-| 17 | Zheng et al. (2024) | Crossref | SCImago, 21 Okt | CharCNN di atas DistilBioBERT |
-| 18 | Cohen & Sarawagi (2004) | Crossref | **CEK** | Kemiripan *string* dengan kamus pada NER; dari RENCANA rev8.6 |
-| 19 | Liu et al. (2024) | Crossref | SCImago, 21 Okt | Konflik kata leksikon; dari SOTA_V3 |
+| 14 | L. Zhang et al. (2024) | Crossref | SCImago, 21 Okt | Struktur MGBERT-Pointer, empat *dataset* Mandarin, redundansi |
+| 15 | X. Zhang et al. (2025) | Crossref | SCImago (Q3, 2023; terdaftar lagi 2025) | RoBERTa, fusi karakter dan kata, EGP, teks medis Mandarin; abstrak |
+| 16 | Koto et al. (2021) | Crossref | **CEK** | Tabel NER, kosakata, dan ukuran korpus; naskah penuh arXiv |
+| 17 | Zheng et al. (2024) | Crossref | SCImago, 21 Okt | F1 89,57 dan 89,29 pada BC5CDR-Disease; naskah penuh PMC |
+| 18 | Cohen & Sarawagi (2004) | Crossref | **CEK** | Kemiripan entitas dengan kamus pada NER; abstrak |
+| 19 | X. Liu et al. (2024) | Crossref | SCImago, 21 Okt | Konflik kata leksikon; dari SOTA_V3 |
+| 20 | Devlin et al. (2019) | Crossref | **CEK** | Representasi dua arah dan WordPiece; pengetahuan umum, naskah tidak dibuka ulang |
+| 21 | Guo & Zhang (2024) | RENCANA rev8.6 | SCImago, 21 Okt | Koefisien gamma pada injeksi leksikon; dari RENCANA rev8.6 |
+| 22 | W. Liu et al. (2021) | Halaman ACL Anthology | **CEK** | *Lexicon Adapter* di lapisan bawah BERT; abstrak |
+| 23 | Ma & Hovy (2016) | Crossref | **CEK** | CharCNN; F1 87,00 menjadi 89,36; naskah penuh arXiv |
+| 24 | Su et al. (2022) | arXiv | **BUKAN SCOPUS** | Persamaan GlobalPointer, EGP, *loss*, GENIA 74,64 dan 73,02 dari naskah penuh; People's Daily dan CMeEE dari RENCANA rev8.6. Daftar penulis mengikuti proposal lama |
+| 25 | Wang et al. (2022) | Crossref | **CEK** | Definisi entitas bertumpuk; naskah tidak dibuka |
+| 26 | Wilie et al. (2020) | Crossref | **CEK** | Indo4B, ukuran IndoBERT, rata-rata pelabelan urutan; naskah penuh arXiv |
+| 27 | Yang et al. (2016) | Halaman ACL Anthology | **CEK** | F1 64,67 menjadi 69,38; naskah penuh |
+| 28 | Yu et al. (2020) | Crossref | **CEK** | *Biaffine*, delapan korpus, kenaikan sampai 2,2 poin; abstrak |
 
 "SCImago, 21 Okt" dan "SOTA_V3" berarti status diambil dari pemeriksaan sebelumnya di dokumen proyek, tidak diulang hari ini.
 
@@ -37,9 +46,29 @@ Semua angka berasal dari RENCANA_SINGKAT_TESIS.md rev8.6 (Bagian 3 dan Lampiran 
 | Sumber | Alasan |
 |---|---|
 | APJII (2024), Pusiknas Polri (2025), Kemenkominfo (2024), Kurnia et al. (2022) | Laporan lembaga atau berita, bukan terbitan Scopus |
-| Su et al. (2022), GlobalPointer | *Preprint* arXiv. Tetap perlu dikutip di Kajian Teori sebagai sumber asli metode |
 | Klaim OOV, LC-Gate, 28,6% entitas tumpang tindih | Sudah gugur atau diganti di RENCANA rev8.6 |
 
 ## Koreksi yang disarankan untuk RENCANA_SINGKAT_TESIS.md
 
 Bagian 4.5 menulis Zhang et al. (2025, *Informatica*) sebagai "RoBERTa + fusi karakter-kata + kamus + EGP". Menurut abstraknya, kamus medis dipakai untuk augmentasi data lewat *remote supervision*, bukan sebagai fitur di dalam model.
+
+Bagian 7 menulis bahwa Leksikon Toleran "diharapkan kuat" untuk salah ketik seperti *shopie*. Hasil hitung trigram Jaccard pada ambang 0,7 tidak mendukungnya: *shopie* 0,400, *bukalapk* 0,625, *tokopdia* 0,444, dan *tokped* 0,222, semuanya tidak cocok.
+
+Bagian 3.3 dan 11 memakai F1 informal 85,4 untuk IndoBERTweet. Angka itu milik varian yang dilatih dari awal. Varian yang dilatih lanjut memperoleh 86,9, sama dengan IndoBERT asalnya.
+
+## Perbaikan Kajian Teori terhadap proposal lama
+
+| Isi lama | Tindakan | Alasan |
+|---|---|---|
+| NER, BIO, *span*, BERT, IndoBERT, injeksi leksikon, GlobalPointer, metrik F1 | Dipertahankan dan ditulis ulang | Masih relevan |
+| IndoBERT konsisten mengungguli mBERT dan XLM-R | Dikoreksi | Rata-rata pelabelan urutan: IndoBERT 77,47; mBERT 76,36; XLM-R 79,76 |
+| Indo4B hanya Wikipedia dan berita formal | Dikoreksi | Indo4B juga memuat data Twitter |
+| Kosakata IndoBERT 32.000 token | Dihapus | Makalahnya menyebut 30.522 |
+| Tabel OOV | Dihapus | *kena tipu* dan *dp kabur* tidak terpecah di tabel itu sendiri; prapenelitian juga tidak mendukung OOV |
+| *kena tipu* sebagai MODUS pada Gambar 1.1 | Gambar diganti | Bertentangan dengan panduan anotasi |
+| LC-Gate dan GRU | Dihapus | Sudah tidak dipakai |
+| 28,6% entitas tumpang tindih | Dihapus | Digantikan pilot anotasi ganda |
+| *Loss* BCE dengan *negative sampling* | Diganti Persamaan (1.7) | Tidak sesuai makalah GlobalPointer dan MGBERT-Pointer |
+| Rumus F1 *macro* berlabel F1 *micro* | Dikoreksi | Salah tulis |
+| GlobalPointer mengungguli *biaffine* dan CRF (68,10; 54,72) | Tidak dipakai | Satu korpus, hiperparameter dipilih pada data uji |
+| CharCNN, Leksikon Toleran, IndoBERTweet, Efficient GlobalPointer, MGBERT-Pointer, entitas bertumpuk | Ditambahkan | Komponen judul yang belum dibahas |
