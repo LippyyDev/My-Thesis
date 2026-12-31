@@ -34,9 +34,9 @@ Loukas, L., Fergadiotis, M., Chalkidis, I., Spyropoulou, E., Malakasiotis, P., A
 
 Ma, X., & Hovy, E. (2016). End-to-end sequence labeling via bi-directional LSTM-CNNs-CRF. In *Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics* (Vol. 1, pp. 1064–1074). https://doi.org/10.18653/v1/P16-1101
 
-Niman, S., Parulian, T. S., & Rothhaar, T. (2023). Online love fraud and the experiences of Indonesian women: A qualitative study. *International Journal of Public Health Science*, *12*(3), 1200. https://doi.org/10.11591/ijphs.v12i3.22617
-
 Plank, B., Jensen, K. N., & van der Goot, R. (2020). DaN+: Danish nested named entities and lexical normalization. In *Proceedings of the 28th International Conference on Computational Linguistics* (pp. 6649–6662). https://doi.org/10.18653/v1/2020.coling-main.583
+
+Priyadarshana, Y. H. P. P., & Ranathunga, L. (2022). HelaNER 2.0: A novel deep neural model for named entity boundary detection. *International Journal of Advanced Computer Science and Applications*, *13*(9), 121–130. https://doi.org/10.14569/IJACSA.2022.0130914
 
 Schraagen, M., Brinkhuis, M., & Bex, F. (2017). Evaluation of named entity recognition in Dutch online criminal complaints. *Computational Linguistics in the Netherlands Journal*, *7*, 3–16. https://clinjournal.org/clinj/article/view/65
 

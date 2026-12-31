@@ -10,10 +10,10 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 2 | Li et al. (2022) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | Teks informal lebih sulit; 17% entitas GENIA bertumpuk (Li et al. mengutip Katiyar & Cardie); cuplikan arXiv |
 | 3 | Wintaka et al. (2019) | Crossref | SOTA_V3 | F1 formal 86,13 dan informal 81,17; abstrak, diperiksa ulang 31 Des |
 | 4 | Arifman et al. (2026) | Halaman MDPI | SCImago, 21 Okt | Rp309,5 miliar, Rp83,6 miliar, 27,01% (mengutip OJK); bahasa informal dan slang |
-| 5 | Koning et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 11,8% dari 608 kejadian; abstrak. Bukan data Indonesia |
-| 6 | Niman et al. (2023) | Crossref | **CEK** | Laporan korban sering diabaikan; abstrak, berupa pernyataan latar, bukan hasil ukur |
+| 5 | Koning et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 11,8% dari 608 kejadian; abstrak. Data panel Belanda, disebut di naskah |
+| 6 | Priyadarshana & Ranathunga (2022) | Halaman penerbit | **CEK** | Fitur karakter, media sosial Sinhala, nominal tidak dilaporkan; naskah penuh. Menggantikan Niman et al. (2023), yang dihapus karena klaimnya hanya pernyataan latar di abstrak |
 | 7 | Schraagen et al. (2017) | Dokumen SOTA_V3 | SOTA_V3 | NER pada aduan pidana daring kepada polisi Belanda; nama penulis dan abstrak diperiksa ulang 31 Des |
-| 8 | Cheng et al. (2026) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 54.763 ulasan, 33,2%, 55,0%; naskah penuh. Topiknya aplikasi *red packet*, mayoritas pasar Tiongkok, bukan Indonesia |
+| 8 | Cheng et al. (2026) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 54.763 ulasan dan 33,2% (hasil klasifikasi BERT); naskah penuh. Google Play dan tiga toko aplikasi Tiongkok, bukan data Indonesia. Angka 55,0% dihapus karena hanya berasal dari 429 ulasan Google Play |
 | 9 | Dave & Chowanda (2024) | Crossref | SCImago, 21 Okt | F1 0,73; turun 0,04 setelah 552 kalimat; NER domain khusus minim |
 | 10 | Yulianti et al. (2024) | Crossref | SCImago, 21 Okt | F1 0,9295 (XLM-R *large*); naskah penuh, diperiksa ulang 31 Des. Bagian 6.1 makalah menulis 0,9292. Cakupan Scopus jurnal berhenti pada 2025, terbitan 2024 masuk |
 | 11 | Zainuddin et al. (2025) | Crossref | Tautan rekaman Scopus di Discover Unhas | F1 85,11; abstrak, diperiksa ulang 31 Des |
