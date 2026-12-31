@@ -1,6 +1,6 @@
 # DAFTAR PUSTAKA
 
-Memuat hanya sumber yang dikutip di `BAB_1_PENDAHULUAN.md`. Gaya sitasi mengikuti proposal lama (nama dan tahun).
+Memuat hanya sumber yang dikutip di Bab 1 dan Bab 2. Gaya sitasi mengikuti proposal lama (nama dan tahun).
 
 Arifman, F., Mantoro, T., & Handayani, D. O. D. (2026). A hybrid machine learning approach for classifying Indonesian cybercrime discourse using a localized threat taxonomy. *Information*, *17*(3), 301. https://doi.org/10.3390/info17030301
 
@@ -13,6 +13,10 @@ Cohen, W. W., & Sarawagi, S. (2004). Exploiting dictionaries in named entity ext
 Dave, E., & Chowanda, A. (2024). IPerFEX-2023: Indonesian personal financial entity extraction using indoBERT-BiGRU-CRF model. *Journal of Big Data*, *11*(1), 139. https://doi.org/10.1186/s40537-024-00987-6
 
 Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. In *Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (Vol. 1, pp. 4171–4186). https://doi.org/10.18653/v1/N19-1423
+
+Efron, B., & Tibshirani, R. J. (1994). *An introduction to the bootstrap*. Chapman & Hall/CRC. https://doi.org/10.1201/9780429246593
+
+Hripcsak, G., & Rothschild, A. S. (2005). Agreement, the F-measure, and reliability in information retrieval. *Journal of the American Medical Informatics Association*, *12*(3), 296–298. https://doi.org/10.1197/jamia.M1733
 
 Koning, L., Junger, M., & Veldkamp, B. (2025). Reporting fraud victimization to the police: Factors that affect whether victims report. *Psychology, Crime & Law*, *32*(9), 1269–1297. https://doi.org/10.1080/1068316X.2025.2468347
 

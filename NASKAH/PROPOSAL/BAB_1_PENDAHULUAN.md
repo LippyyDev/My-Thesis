@@ -133,7 +133,7 @@ Setiap tipe baru menambah $2vd$ parameter pada GlobalPointer dan hanya $4d$ para
 
 **Gambar 1.3 Ilustrasi Matriks *Span* pada Efficient GlobalPointer**
 
-Pemilihan dekoder ini didasarkan pada kemampuannya menangani entitas bertumpuk dan jumlah parameternya, karena keunggulan akurasinya sendiri kecil. Pada korpus GENIA yang memuat entitas bertumpuk, GlobalPointer memperoleh F1 74,64 dan BERT-CRF 73,02 (Su et al., 2022). F1 Efficient GlobalPointer juga berdekatan dengan GlobalPointer, misalnya 66,54 berbanding 65,98 pada CMeEE. Oleh karena itu, Efficient GlobalPointer tetap dibandingkan dengan CRF, GlobalPointer, dan *biaffine* pada tahap pengujian.
+Pemilihan dekoder ini didasarkan pada kemampuannya menangani entitas bertumpuk dan jumlah parameternya, karena keunggulan akurasinya sendiri kecil. Pada korpus GENIA yang memuat entitas bertumpuk, GlobalPointer memperoleh F1 74,64 dan BERT-CRF 73,02 (Su et al., 2022). F1 Efficient GlobalPointer juga berdekatan dengan GlobalPointer, misalnya 66,54 berbanding 65,98 pada CMeEE. Oleh karena itu, Efficient GlobalPointer tetap dibandingkan dengan CRF pada tahap pengujian.
 
 ### 1.2.7 MGBERT-Pointer sebagai Kerangka Rujukan
 

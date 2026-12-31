@@ -36,6 +36,8 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 28 | Kurniawan & Louvan (2018) | Crossref | **CEK** | Kenaikan sekitar 4 dan 15 poin F1; naskah penuh arXiv. Fitur karakternya LSTM |
 | 29 | Loukas et al. (2022) | Crossref | SCImago, 21 Okt (ACL 2022) | F1 75,1, 77,3, dan 79,4; naskah penuh arXiv |
 | 30 | Wibowo et al. (2021) | Crossref | **CEK** | OOV 14,6% dan 1,5%; 204 dari 2.036 pasangan (157 + 26 + 21); naskah penuh |
+| 31 | Hripcsak & Rothschild (2005), Bab 2 | Crossref | **CEK** | Kesepakatan dengan F1; dari protokol anotasi, naskah tidak dibuka ulang |
+| 32 | Efron & Tibshirani (1994), Bab 2 | Crossref | **CEK** (buku) | Metode *bootstrap*; naskah tidak dibuka |
 
 "SCImago, 21 Okt" dan "SOTA_V3" berarti status diambil dari pemeriksaan sebelumnya di dokumen proyek, tidak diulang hari ini.
 

@@ -1,0 +1,143 @@
+# BAB II METODE PENELITIAN
+
+## 2.1 Jenis Penelitian
+
+Penelitian ini merupakan penelitian kuantitatif dengan metode eksperimen, yaitu dengan membandingkan beberapa susunan model ekstraksi entitas pada data, pembagian data, dan cara penilaian yang sama, sehingga perbedaan F1 yang muncul dapat dihubungkan dengan komponen yang ditambahkan atau diganti. Karena data yang dibutuhkan belum tersedia dalam bentuk berlabel, penelitian ini juga mencakup penyusunan *dataset* sebelum eksperimen dijalankan.
+
+## 2.2 Waktu dan Lokasi Penelitian
+
+Penelitian ini direncanakan berlangsung dari Januari sampai Maret 2027 di Departemen Teknik Informatika, Fakultas Teknik, Universitas Hasanuddin. Data dikumpulkan secara daring, sedangkan pelatihan model dijalankan pada Kaggle dan Google Colaboratory dengan rencana kegiatan yang disajikan pada Tabel 2.1.
+
+**Tabel 2.1 Rencana Jadwal Penelitian Tahun 2027**
+
+| Kegiatan | Januari | Februari | Maret |
+|---|:---:|:---:|:---:|
+| Studi literatur dan prapenelitian | ✓ | | |
+| Pengumpulan dan pembersihan data | ✓ | | |
+| Penyusunan leksikon dan pembagian data | ✓ | | |
+| Anotasi dan pemeriksaan label | ✓ | ✓ | |
+| Perancangan dan implementasi model | | ✓ | |
+| Pengujian dan evaluasi | | ✓ | ✓ |
+| Analisis hasil dan penyusunan laporan | | | ✓ |
+
+## 2.3 Tahapan Penelitian
+
+Penelitian ini dikerjakan melalui delapan tahap yang berurutan, seperti yang ditunjukkan pada Gambar 2.1.
+
+![](GAMBAR/GAMBAR_2_1_TAHAPAN_PENELITIAN.png)
+
+**Gambar 2.1 Tahapan Penelitian**
+
+### 2.3.1 Studi Literatur dan Prapenelitian
+
+Peneliti mengkaji penelitian tentang NER pada teks informal, entitas bertumpuk, fitur karakter, leksikon, dan dekoder berbasis *span*. Hasil kajian tersebut dipakai untuk menentukan celah penelitian dan rancangan awal model, kemudian dilanjutkan dengan prapenelitian yang dilakukan pada sebagian kecil data untuk memeriksa apakah empat karakteristik pada rumusan masalah memang ditemukan pada keluhan penipuan online.
+
+### 2.3.2 Pengumpulan Data
+
+Data dikumpulkan dari tiga sumber, yaitu ulasan aplikasi di Google Play Store, unggahan di X, dan unggahan di Facebook yang dapat diakses oleh publik. Ulasan yang diambil adalah ulasan berbintang satu dan dua, karena keluhan lebih mungkin ditemukan pada nilai yang rendah. Adapun unggahan di X dan Facebook akan dicari dengan kata kunci yang berkaitan dengan penipuan online, dan seluruh hasilnya disimpan bersama nama sumber serta tanggal pengambilannya.
+
+### 2.3.3 Pembersihan dan Penyamaran Data
+
+Pada tahap ini, teks yang sama atau hampir sama akan dikelompokkan sebagai duplikat, sedangkan teks yang terlalu pendek dan teks di luar bahasa Indonesia dibuang. Keluhan penipuan lalu dipilih dengan aturan yang mensyaratkan adanya cerita kejadian, pihak yang menipu, dan kerugian atau upaya yang mengarah pada kerugian, sedangkan ketepatan aturan tersebut akan diukur pada sampel acak yang diperiksa oleh manusia. Data pribadi seperti nama, nomor telepon, dan nomor rekening disamarkan dengan format yang setara sebelum teks dianotasi. Kata tidak baku sengaja tidak dinormalisasi, karena bentuk aslinya merupakan bagian dari masalah yang diteliti.
+
+### 2.3.4 Penyusunan Leksikon Toleran
+
+Leksikon disusun dari sumber di luar data penelitian, yaitu daftar penyelenggara pinjaman daring dari Otoritas Jasa Keuangan, daftar bank, dan nama aplikasi di Google Play Store. Nama yang baru ditemukan saat membaca data keluhan tidak akan ditambahkan ke dalam leksikon, supaya isi leksikon tidak menyesuaikan diri dengan data uji. Setiap entri diberi tanda apakah namanya khas atau berupa kata umum, misalnya *dana*, supaya model dapat membedakan kecocokan yang kuat dan yang meragukan, kemudian isi leksikon ini dikunci sebelum data dibagi.
+
+### 2.3.5 Pembagian Data
+
+Data dibagi menjadi 70% data latih, 15% data validasi, dan 15% data uji dengan proporsi setiap sumber yang dijaga agar tetap serupa. Pembagian ini dilakukan menurut kelompok duplikat, sehingga teks yang hampir sama tidak akan tersebar ke data latih dan data uji. Data uji hanya dipakai satu kali untuk setiap model, yaitu setelah seluruh pengaturan ditetapkan dengan data validasi.
+
+### 2.3.6 Anotasi Data
+
+Anotasi mengikuti lima tipe entitas pada Tabel 1.1 dan sebuah panduan anotasi yang memuat definisi, batas rentang, dan contoh setiap tipe. Label awal dibuat oleh model kecerdasan buatan berdasarkan panduan tersebut, kemudian diperiksa oleh manusia. Pemeriksaan ini mencakup seluruh dokumen pada data uji, sedangkan pada data latih hanya dilakukan pada sampel acak. Persentase label yang dikoreksi oleh pemeriksa akan dilaporkan sebagai ukuran mutu label, sehingga keterbatasan data latih dapat dinilai secara terbuka.
+
+Keandalan panduan diukur lebih dahulu pada tahap percobaan (*pilot*), yaitu ketika peneliti dan pemeriksa kedua melabeli dokumen yang sama secara terpisah tanpa melihat label dari model kecerdasan buatan. Kesepakatannya dihitung dengan F1, karena pada penandaan rentang teks jumlah kasus negatifnya tidak dapat ditentukan sehingga koefisien kappa sulit untuk dipakai (Hripcsak & Rothschild, 2005). Suatu tipe entitas dinyatakan lulus jika F1 mencapai 0,80, sedangkan aturan untuk tipe yang nilainya di bawah batas tersebut akan diperbaiki sebelum anotasi dilanjutkan. Dokumen untuk tahap ini hanya diambil dari luar data uji supaya aturan anotasi tidak disesuaikan dengan data yang akan dinilai.
+
+### 2.3.7 Perancangan dan Implementasi Model
+
+Arsitektur dirancang berdasarkan MGBERT-Pointer (L. Zhang et al., 2024) dengan perubahan pada Tabel 1.4. Peneliti kemudian menulis model tersebut dengan bahasa Python dan pustaka PyTorch, lalu memeriksa setiap komponen secara terpisah sebelum digabungkan menjadi model yang utuh seperti yang diuraikan pada Bagian 2.5.
+
+### 2.3.8 Pengujian, Analisis, dan Penyusunan Laporan
+
+Semua model dilatih dan diuji sesuai dengan skenario pada Bagian 2.5.3, lalu hasilnya dianalisis untuk menjawab hipotesis penelitian. Kesalahan model terbaik juga akan dikelompokkan menjadi batas rentang yang keliru, tipe yang keliru, entitas yang terlewat, dan entitas yang seharusnya tidak ada. Seluruh hasil, termasuk hasil yang tidak mendukung hipotesis, dituliskan di dalam laporan tesis.
+
+## 2.4 Instrumen Penelitian
+
+### 2.4.1 Perangkat Keras
+
+Perangkat keras yang dipakai terdiri atas laptop untuk pengolahan data dan penulisan kode, serta GPU pada layanan komputasi awan untuk pelatihan model, seperti yang dirinci pada Tabel 2.2, sedangkan perangkat lunak yang dipakai disajikan pada Tabel 2.3.
+
+**Tabel 2.2 Perangkat Keras Penelitian**
+
+| No | Komponen | Spesifikasi |
+|---|---|---|
+| 1 | Laptop | Lenovo LOQ 15IRX9 |
+| 2 | Prosesor | Intel Core i5-13450HX |
+| 3 | RAM | 28 GB DDR5 |
+| 4 | GPU pelatihan | GPU yang tersedia di Kaggle dan Google Colaboratory, misalnya NVIDIA Tesla T4 16 GB |
+
+### 2.4.2 Perangkat Lunak
+
+**Tabel 2.3 Perangkat Lunak Penelitian**
+
+| No | Perangkat lunak | Fungsi |
+|---|---|---|
+| 1 | Python | Bahasa pemrograman utama |
+| 2 | PyTorch | Pembuatan dan pelatihan model |
+| 3 | Hugging Face Transformers | Pemakaian IndoBERT dan IndoBERTweet |
+| 4 | Pandas dan NumPy | Pengolahan data |
+| 5 | Matplotlib | Pembuatan grafik |
+| 6 | Kaggle dan Google Colaboratory | Pelatihan dan pengujian model |
+| 7 | GitHub | Penyimpanan kode dan pencatatan versi |
+
+### 2.4.3 Data
+
+Data penelitian ini berupa teks keluhan penipuan online dari tiga sumber yang telah disebutkan pada Bagian 2.3.2. Setiap dokumen berisi teks yang sudah disamarkan, nama sumber, kelompok duplikat, dan daftar entitas beserta posisi awal, posisi akhir, dan tipenya. Jumlah dokumen akhir akan dilaporkan setelah tahap pembersihan dan anotasi selesai.
+
+## 2.5 Perancangan Sistem
+
+### 2.5.1 Gambaran Umum Arsitektur
+
+Pada arsitektur yang diusulkan (Gambar 2.2), teks keluhan lebih dahulu dipecah menjadi *subword* dan diproses oleh lapisan pertama IndoBERTweet. Keluaran dari lapisan ini kemudian diperkaya dengan informasi dari CharCNN dan Leksikon Toleran, lalu diteruskan ke lapisan kedua sampai kedua belas. Setelah itu, Efficient GlobalPointer memberikan skor untuk setiap *span* dan mengeluarkan entitas beserta tipenya.
+
+![](GAMBAR/GAMBAR_2_2_ARSITEKTUR_USULAN.png)
+
+**Gambar 2.2 Arsitektur Model yang Diusulkan**
+
+### 2.5.2 Perancangan Model
+
+**Masukan.** Teks yang melebihi panjang masukan *encoder* dipotong menjadi beberapa jendela yang saling tumpang tindih, kemudian posisi entitas dari setiap jendela dikembalikan ke posisi pada teks asli dan entitas yang sama digabungkan. Ukuran jendela tersebut akan ditetapkan pada data validasi dan dibuat sama untuk semua model.
+
+**Penggabungan fitur.** CharCNN menghasilkan vektor huruf $\mathbf{r}_{w(i)}$ untuk kata tempat token $i$ berada, sesuai dengan Persamaan (1.1) dan (1.2). Leksikon Toleran mencocokkan potongan satu sampai tiga kata dengan entri leksikon memakai Persamaan (1.3), lalu menghasilkan vektor $\mathbf{v}_i$ untuk token yang cocok. Keduanya ditambahkan ke keluaran lapisan pertama $\mathbf{h}_i^{(1)}$:
+
+$$\tilde{\mathbf{h}}_i^{(1)} = \mathbf{h}_i^{(1)} + \mathbf{P}_c \mathbf{r}_{w(i)} + m_i \mathbf{P}_l \mathbf{v}_i \tag{2.1}$$
+
+Pada Persamaan (2.1), $\mathbf{P}_c$ dan $\mathbf{P}_l$ adalah matriks proyeksi, sedangkan $m_i$ bernilai 1 jika token $i$ cocok dengan leksikon dan 0 jika tidak. Vektor $\mathbf{v}_i$ memuat informasi tentang entri yang cocok, jenis kecocokannya, dan tanda nama khas atau kata umum. Kedua matriks proyeksi diberi nilai awal nol, sehingga pada awal pelatihan model bekerja sama seperti IndoBERTweet yang tidak memakai fitur tambahan. Selama pelatihan, sebagian nilai $m_i$ dijadikan nol secara acak supaya model tidak terlalu bergantung pada leksikon.
+
+**Dekoder dan pelatihan.** Skor setiap *span* dihitung dengan Persamaan (1.6), dan *span* dengan skor di atas nol dikeluarkan sebagai entitas, sedangkan pelatihannya memakai fungsi *loss* pada Persamaan (1.7). *Learning rate* dipilih dari nilai $1 \times 10^{-5}$, $2 \times 10^{-5}$, $3 \times 10^{-5}$, dan $5 \times 10^{-5}$ berdasarkan F1 *micro* pada data validasi, dan pelatihan dihentikan ketika F1 tersebut tidak lagi meningkat, dengan jumlah percobaan penyetelan yang dibuat sama untuk semua model supaya perbandingannya adil.
+
+### 2.5.3 Skenario Percobaan
+
+Percobaan ini terdiri atas delapan model yang disajikan pada Tabel 2.4. Setiap komponen ditambahkan atau diganti satu per satu terhadap *baseline*, sehingga pengaruh dari setiap komponen tersebut dapat dilihat secara terpisah sebelum digabungkan pada model yang diusulkan.
+
+**Tabel 2.4 Skenario Percobaan**
+
+| Kode | Model | Tujuan |
+|---|---|---|
+| M1 | IndoBERT + Efficient GlobalPointer | Pembanding *encoder* |
+| M2 | IndoBERTweet + Efficient GlobalPointer | *Baseline* untuk M3 sampai M8 |
+| M3 | IndoBERTweet + CRF | Pembanding dekoder |
+| M4 | M2 + CharCNN | Mengukur pengaruh CharCNN |
+| M5 | M2 + Leksikon Toleran | Mengukur pengaruh Leksikon Toleran |
+| M6 | M2 + leksikon dengan pencocokan persis | Membandingkan pencocokan toleran dan persis |
+| M7 | Normalisasi teks + M2 | Membandingkan penanganan di dalam model dengan normalisasi |
+| M8 | M2 + CharCNN + Leksikon Toleran | Model yang diusulkan |
+
+Pada M3, entitas bertumpuk diratakan dengan mengambil rentang yang paling luar karena CRF hanya mengenal satu label per token, tetapi penilaiannya tetap memakai label asli yang bertumpuk. Jika M1 lebih baik daripada M2 pada data validasi, IndoBERT akan dipakai sebagai *encoder* pada M3 sampai M8 dan nama model disesuaikan. Setiap model akan dilatih dengan tiga benih acak (*random seed*), lalu hasilnya dilaporkan sebagai rata-rata dan simpangan baku.
+
+### 2.5.4 Evaluasi Hasil
+
+Ukuran utama penelitian ini adalah F1 *micro* dengan pencocokan ketat pada Persamaan (1.8). Adapun presisi, *recall*, F1 *macro*, dan F1 untuk setiap tipe entitas dilaporkan sebagai ukuran pendukung. F1 juga akan dihitung pada empat kelompok yang mewakili karakteristik teks, yaitu teks dengan kata tidak baku, nama yang ditulis dengan ejaan berbeda, nominal tidak baku, dan entitas bertumpuk. Untuk melihat risiko leksikon, *recall* dihitung terpisah pada nama yang tidak ada di dalam leksikon.
+
+Hipotesis penelitian diuji dengan membandingkan M8 dan M2, yaitu dengan menghitung selisih F1 *micro* keduanya melalui *paired bootstrap* pada tingkat dokumen. Pada cara ini, dokumen uji diambil ulang secara acak dengan pengembalian, lalu selisih kedua model dihitung kembali pada setiap pengulangan (Efron & Tibshirani, 1994). Hipotesis diterima jika rata-rata selisihnya positif dan interval kepercayaan 95% tidak memuat nol. Aturan ini ditetapkan sebelum percobaan dijalankan dan tidak diubah setelah hasilnya diketahui, sedangkan perbandingan antarmodel lainnya dilaporkan sebagai analisis pendukung.
