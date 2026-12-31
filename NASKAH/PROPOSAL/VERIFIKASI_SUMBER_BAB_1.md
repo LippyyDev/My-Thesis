@@ -8,7 +8,7 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 |---|---|---|---|---|
 | 1 | Seow et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | Definisi NER; dibaca dari sebagian naskah penuh |
 | 2 | Li et al. (2022) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | Teks informal lebih sulit; 17% entitas GENIA bertumpuk (Li et al. mengutip Katiyar & Cardie); cuplikan arXiv |
-| 3 | Wintaka et al. (2019) | Crossref | SOTA_V3 | F1 formal 86,13 dan informal 81,17; abstrak, diperiksa ulang 31 Des |
+| 3 | W. Liu & Cui (2023) | Crossref | SCImago, 21 Okt (Q3, 2023) | F1 61,61 (WNUT16), 63,04 (WNUT17), 91,03 (OntoNotes 5.0); halaman penerbit. Menggantikan Wintaka et al. (2019) |
 | 4 | Arifman et al. (2026) | Halaman MDPI | SCImago, 21 Okt | Rp309,5 miliar, Rp83,6 miliar, 27,01% (mengutip OJK); bahasa informal dan slang |
 | 5 | Koning et al. (2025) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | 11,8% dari 608 kejadian; abstrak. Data panel Belanda, disebut di naskah |
 | 6 | Priyadarshana & Ranathunga (2022) | Halaman penerbit | SCImago, 31 Des (Q3, 2023) | Fitur karakter, media sosial Sinhala, nominal tidak dilaporkan; naskah penuh. Menggantikan Niman et al. (2023), yang dihapus karena klaimnya hanya pernyataan latar di abstrak |
@@ -27,17 +27,15 @@ Scopus tidak dapat diakses langsung dari sesi ini. Kolom Scopus memakai SCImago 
 | 19 | X. Liu et al. (2024) | Crossref | SCImago, 21 Okt | 20,57% (LEBERT) menjadi 2,80% (SLEBERT) pada data latih OntoNotes; naskah penuh, diperiksa ulang 31 Des |
 | 20 | Devlin et al. (2019) | Crossref | **CEK** | Representasi dua arah dan WordPiece; pengetahuan umum, naskah tidak dibuka ulang |
 | 21 | W. Liu et al. (2021) | Halaman ACL Anthology | **CEK** | *Lexicon Adapter* di lapisan bawah BERT; abstrak |
-| 22 | Ma & Hovy (2016) | Crossref | **CEK** | CharCNN; F1 87,00 menjadi 89,36; naskah penuh arXiv |
-| 23 | Su et al. (2022) | arXiv | **BUKAN SCOPUS** | Persamaan, *loss*, GENIA 74,64 dan 73,02, CMeEE 66,54 dan 65,98, serta daftar penulis; naskah penuh, diperiksa ulang 31 Des |
-| 24 | Wang et al. (2022) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | Definisi entitas bertumpuk; naskah penuh belum dibuka |
-| 25 | Wilie et al. (2020) | Crossref | **CEK** | Indo4B, ukuran IndoBERT, rata-rata pelabelan urutan; naskah penuh arXiv |
-| 26 | Yang et al. (2016) | Halaman ACL Anthology | **CEK** | F1 64,67 menjadi 69,38; naskah penuh |
-| 27 | Yu et al. (2020) | Crossref | **CEK** | *Biaffine*, delapan korpus, kenaikan sampai 2,2 poin; abstrak |
-| 28 | Kurniawan & Louvan (2018) | Crossref | **CEK** | Kenaikan sekitar 4 dan 15 poin F1; naskah penuh arXiv. Fitur karakternya LSTM |
-| 29 | Loukas et al. (2022) | Crossref | SCImago, 21 Okt (ACL 2022) | F1 75,1, 77,3, dan 79,4; naskah penuh arXiv |
-| 30 | Wibowo et al. (2021) | Crossref | **CEK** | OOV 14,6% dan 1,5%; 204 dari 2.036 pasangan (157 + 26 + 21); naskah penuh |
-| 31 | Hripcsak & Rothschild (2005), Bab 2 | Crossref | Terindeks (JAMIA, cakupan 1994 sampai 2025) | Kesepakatan dengan F1; dari protokol anotasi, naskah tidak dibuka ulang |
-| 32 | Efron & Tibshirani (1994), Bab 2 | Crossref | **CEK** (buku) | Metode *bootstrap*; naskah tidak dibuka |
+| 22 | Su et al. (2022) | arXiv | **BUKAN SCOPUS** | Persamaan, *loss*, GENIA 74,64 dan 73,02, CMeEE 66,54 dan 65,98, serta daftar penulis; naskah penuh, diperiksa ulang 31 Des |
+| 23 | Wang et al. (2022) | Crossref | SCImago, 31 Des (kuartil tidak terbaca) | Definisi entitas bertumpuk; naskah penuh belum dibuka |
+| 24 | Yang et al. (2016) | Halaman ACL Anthology | **CEK** | F1 64,67 menjadi 69,38; naskah penuh |
+| 25 | He et al. (2025) | Crossref | Terindeks (metrik SJR 2025; SCImago tidak dibuka langsung) | *Span* boleh tumpang tindih, enam *dataset* Inggris dan Mandarin; cuplikan halaman penerbit, naskah penuh tidak terbuka saat dicek. Menggantikan Yu et al. (2020) |
+| 26 | Kurniawan & Louvan (2018) | Crossref | **CEK** | Kenaikan sekitar 4 dan 15 poin F1; naskah penuh arXiv. Fitur karakternya LSTM |
+| 27 | Loukas et al. (2022) | Crossref | SCImago, 21 Okt (ACL 2022) | F1 75,1, 77,3, dan 79,4; naskah penuh arXiv |
+| 28 | Wibowo et al. (2021) | Crossref | **CEK** | OOV 14,6% dan 1,5%; 204 dari 2.036 pasangan (157 + 26 + 21); naskah penuh |
+| 29 | Bear Don't Walk et al. (2024), Bab 2 | Crossref | SCImago, 31 Des (Q1) | F1 lebih sesuai daripada kappa untuk label *span*; cuplikan halaman penerbit. Menggantikan Hripcsak & Rothschild (2005) |
+| 30 | Grande et al. (2026), Bab 2 | Crossref | SCImago, 31 Des (Q2) | *Paired bootstrap* per dokumen, 2.000 ulangan, rata-rata tiga benih; halaman penerbit. Menggantikan Efron & Tibshirani (1994) |
 
 "SCImago, 21 Okt" dan "SOTA_V3" berarti status diambil dari pemeriksaan sebelumnya di dokumen proyek, tidak diulang hari ini.
 
