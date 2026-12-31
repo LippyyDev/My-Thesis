@@ -118,11 +118,11 @@ Fase pengujian memakai model yang sudah dikunci untuk mengekstraksi entitas dari
 
 ### 2.5.2 Perancangan Model
 
-Arsitektur model yang diusulkan ditunjukkan pada Gambar 2.3 dengan satu kalimat contoh yang diikuti dari masukan sampai keluaran. Teks keluhan lebih dahulu dipecah menjadi *subword* dan diproses oleh lapisan pertama IndoBERTweet. Keluaran dari lapisan ini kemudian diperkaya dengan informasi dari CharCNN dan Leksikon Toleran, lalu diteruskan ke lapisan kedua sampai kedua belas. Setelah itu, Efficient GlobalPointer memberikan skor untuk setiap *span* dan mengeluarkan entitas beserta tipenya.
+Gambar 2.3 menunjukkan perbandingan antara MGBERT-Pointer (L. Zhang et al., 2024) sebagai arsitektur rujukan pada baris atas dan arsitektur usulan pada baris bawah. Label *baseline* pada gambar tersebut merujuk pada arsitektur asal rancangan ini, sedangkan *baseline* dalam percobaan adalah M2 pada Tabel 2.4. Pada arsitektur usulan, teks keluhan lebih dahulu dipecah menjadi *subword* dan diproses oleh lapisan pertama IndoBERTweet. Keluaran dari lapisan ini kemudian diperkaya dengan informasi dari CharCNN dan Leksikon Toleran, lalu diteruskan ke lapisan kedua sampai kedua belas. Setelah itu, Efficient GlobalPointer memberikan skor untuk setiap *span* dan mengeluarkan entitas beserta tipenya.
 
-![](GAMBAR/GAMBAR_2_3_ARSITEKTUR_USULAN.png)
+![](GAMBAR/GAMBAR_2_3_PERBANDINGAN_ARSITEKTUR.png)
 
-**Gambar 2.3 Arsitektur Model yang Diusulkan**
+**Gambar 2.3 Perbandingan Arsitektur MGBERT-Pointer dan Arsitektur Usulan**
 
 **Masukan.** Teks yang melebihi panjang masukan *encoder* dipotong menjadi beberapa jendela yang saling tumpang tindih, kemudian posisi entitas dari setiap jendela dikembalikan ke posisi pada teks asli dan entitas yang sama digabungkan. Ukuran jendela tersebut akan ditetapkan pada data validasi dan dibuat sama untuk semua model.
 
