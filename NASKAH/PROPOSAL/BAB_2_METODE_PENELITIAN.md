@@ -151,10 +151,27 @@ Percobaan ini terdiri atas delapan model yang disajikan pada Tabel 2.4. Setiap k
 | M7 | Normalisasi teks + M2 | Membandingkan penanganan di dalam model dengan normalisasi |
 | M8 | M2 + CharCNN + Leksikon Toleran | Model yang diusulkan |
 
-Pada M3, entitas bertumpuk diratakan dengan mengambil rentang yang paling luar karena CRF hanya mengenal satu label per token, tetapi penilaiannya tetap memakai label asli yang bertumpuk. Jika M1 lebih baik daripada M2 pada data validasi, IndoBERT akan dipakai sebagai *encoder* pada M3 sampai M8 dan nama model disesuaikan. Hasil dari tiga benih acak pada setiap model akan dilaporkan sebagai rata-rata dan simpangan baku.
+Model pada Tabel 2.4 dibandingkan secara berpasangan, supaya pengaruh dari setiap perubahan dapat dilihat melalui selisih F1. Perbandingan M2 dengan M1 menunjukkan *encoder* yang lebih sesuai untuk teks keluhan penipuan, sedangkan perbandingan M2 dengan M3 menunjukkan pengaruh dekoder. Pengaruh CharCNN dilihat dari selisih M4 terhadap M2, dan pengaruh Leksikon Toleran dilihat dari selisih M5 terhadap M2. Selisih M5 terhadap M6 kemudian menunjukkan apakah pencocokan yang toleran lebih baik daripada pencocokan yang persis.
+
+Model usulan M8 dibandingkan dengan M2 untuk menguji hipotesis penelitian. Perbandingan M8 dengan M4 dan M5 dipakai untuk melihat apakah gabungan kedua komponen lebih baik daripada setiap komponen yang dipakai sendiri. Adapun perbandingan M8 dengan M7 menunjukkan apakah kata tidak baku lebih baik ditangani di dalam model atau dinormalisasi lebih dahulu sebagai tahap yang terpisah.
+
+Pada M3, entitas bertumpuk diratakan dengan mengambil rentang yang paling luar karena CRF hanya mengenal satu label per token, tetapi penilaiannya tetap memakai label asli yang bertumpuk. Jika M1 lebih baik daripada M2 pada data validasi, IndoBERT akan dipakai sebagai *encoder* pada M3 sampai M8 dan nama model disesuaikan.
 
 ### 2.5.4 Evaluasi Hasil
 
-Ukuran utama penelitian ini adalah F1 *micro* dengan pencocokan ketat pada Persamaan (1.8). Adapun presisi, *recall*, F1 *macro*, dan F1 untuk setiap tipe entitas dilaporkan sebagai ukuran pendukung. F1 juga akan dihitung pada empat kelompok yang mewakili karakteristik teks, yaitu teks dengan kata tidak baku, nama yang ditulis dengan ejaan berbeda, nominal tidak baku, dan entitas bertumpuk. Untuk melihat risiko leksikon, *recall* dihitung terpisah pada nama yang tidak ada di dalam leksikon.
+Ukuran utama penelitian ini adalah F1 *micro* dengan pencocokan ketat pada Persamaan (1.8). Adapun presisi, *recall*, F1 *macro*, dan F1 untuk setiap tipe entitas dilaporkan sebagai ukuran pendukung. F1 juga akan dihitung pada empat kelompok yang mewakili karakteristik teks, yaitu teks dengan kata tidak baku, nama yang ditulis dengan ejaan berbeda, nominal tidak baku, dan entitas bertumpuk. Untuk melihat risiko leksikon, *recall* dihitung terpisah pada nama yang tidak ada di dalam leksikon. Hasil setiap model akan disajikan dengan format pada Tabel 2.5, yaitu berupa rata-rata dan simpangan baku dari tiga benih acak.
+
+**Tabel 2.5 Format Penyajian Hasil Pengujian**
+
+| Kode | Presisi | *Recall* | F1 *micro* | F1 *macro* |
+|---|:---:|:---:|:---:|:---:|
+| M1 | | | | |
+| M2 | | | | |
+| M3 | | | | |
+| M4 | | | | |
+| M5 | | | | |
+| M6 | | | | |
+| M7 | | | | |
+| M8 | | | | |
 
 Hipotesis penelitian diuji dengan membandingkan M8 dan M2, yaitu dengan menghitung selisih F1 *micro* keduanya melalui *paired bootstrap* pada tingkat dokumen. Pada cara ini, dokumen uji diambil ulang secara acak dengan pengembalian, lalu selisih kedua model dihitung kembali pada setiap pengulangan (Efron & Tibshirani, 1994). Hipotesis diterima jika rata-rata selisihnya positif dan interval kepercayaan 95% tidak memuat nol. Aturan ini ditetapkan sebelum percobaan dijalankan dan tidak diubah setelah hasilnya diketahui, sedangkan perbandingan antarmodel lainnya dilaporkan sebagai analisis pendukung.
